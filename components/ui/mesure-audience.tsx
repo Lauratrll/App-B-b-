@@ -11,6 +11,18 @@ import { Analytics } from "@vercel/analytics/next";
 
 const CLE_SANS_MESURE = "beserene_sans_mesure";
 
+// L'accueil n'est pas compté : passage obligé, pas un contenu (Laura, 30/11/2026).
+const PAGES_NON_COMPTEES = new Set(["/dashboard"]);
+
+function pageNonComptee(url: string): boolean {
+  try {
+    const chemin = new URL(url, window.location.origin).pathname;
+    return PAGES_NON_COMPTEES.has(chemin.replace(/\/+$/, ""));
+  } catch {
+    return false;
+  }
+}
+
 function appareilExclu(): boolean {
   try {
     return window.localStorage.getItem(CLE_SANS_MESURE) === "1";
@@ -21,7 +33,11 @@ function appareilExclu(): boolean {
 
 export function MesureAudience() {
   return (
-    <Analytics beforeSend={(event) => (appareilExclu() ? null : event)} />
+    <Analytics
+      beforeSend={(event) =>
+        appareilExclu() || pageNonComptee(event.url) ? null : event
+      }
+    />
   );
 }
 

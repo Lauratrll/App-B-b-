@@ -1064,6 +1064,7 @@ Phrase à déconstruire : porter son bébé est bon, ce n'est pas une mauvaise h
 ## 18/11 (suite 2) — Mesure d'audience : Vercel Analytics, globale et anonyme
 - (Laura) **Aucun suivi relié à une personne** (RGPD) : pas de table de visites par compte. Seule mesure : **Vercel Web Analytics** (sans cookie, chiffres globaux : visiteurs, pages vues, pages les plus lues, appareils, pays). Composant `<Analytics />` dans `app/layout.tsx`. À activer une fois dans Vercel (projet → onglet Analytics → Enable). Ne donne pas le temps passé par page.
 - (Laura) **Les comptes admin ne sont pas comptés** : dès qu'un admin ouvre l'app, son appareil est marqué (`beserene_sans_mesure` dans le stockage local) et plus rien n'est envoyé à Vercel depuis cet appareil. Code : `components/ui/mesure-audience.tsx`.
+- (Laura, 30/11) **L'accueil `/dashboard` n'est plus compté** : passage obligé, pas un contenu. Conséquence : un parent qui ouvre l'app sans aller plus loin que l'accueil n'apparaît pas. Réglage : `PAGES_NON_COMPTEES` dans `components/ui/mesure-audience.tsx`. Exclusion des admins testée en ligne le 30/11 (marque présente : rien n'est envoyé).
 - (Laura) **Mesure par âge de bébé : reportée.** Vercel gratuit ne le permet pas (pas de données en plus, 1 mois d'historique, 50 000 visites/mois). Piste retenue si on y revient : compteur anonyme dans Supabase (totaux par jour × mois de bébé × module, sans identifiant) + page admin âge × module.
 
 ## 18/11 (suite) — Motricité : 4 situations à danger dominant supprimées
