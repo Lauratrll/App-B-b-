@@ -513,7 +513,7 @@ Champ **facultatif**, ajouté **uniquement quand c'est nécessaire**, pour rendr
 **Règles (voir `SKILL_contenu.md` § Sourcing des affirmations sensibles pour le détail) :**
 - Sources **obligatoirement françaises et institutionnelles** : Haute Autorité de Santé, Assurance Maladie (ameli.fr), Santé publique France, ANSES, Inserm, mpedia.fr (AFPA), 1000-premiers-jours.fr, sociétés savantes, UFSBD. **Aucune source étrangère** sur un sujet sensible (défendabilité en droit français), et **aucun organisme financé par une filière** : le CERIN a été retiré du corpus le 08/09/2026 pour cette raison.
 - **Réellement vérifiées et correctement attribuées** : on cite l'auteur/l'organisme, on ne s'approprie pas la méthode d'un professionnel, on n'invente jamais une référence.
-- **Une seule ligne discrète**, affichée en petit en bas de la fiche. Format : chaîne unique commençant par « Source : … ».
+- **Repliée en bas de la fiche (30/11/2026)** : un lien « Sources » souligné, à toucher pour ouvrir les références. Format des données inchangé : chaîne unique commençant par « Source : … », références séparées par « ; ».
 - Ex. : « Source : ne pas forcer, respecter l'appétit de l'enfant — repères pédiatriques mpedia.fr (AFPA) ; courbe de croissance : HAS. »
 
 ---

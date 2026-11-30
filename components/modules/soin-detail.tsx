@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import type { ConseilSoin } from "@/lib/content";
+import { SourcesFiche } from "@/components/ui/sources-repliees";
 import {
   PLAYFAIR,
   INK,
@@ -1003,12 +1004,10 @@ export function SoinDetail({ conseil, prenom = "" }: { conseil: ConseilSoin; pre
       {numero === 4 ? <B4 c={c} /> : null}
       {numero === 5 ? <B5 c={c} prenom={prenom} /> : null}
 
-      {/* Source : ligne discrète, optionnelle (même style que Guide-moi !) */}
+      {/* Sources : lien souligné, références repliées (même composant que Guide-moi !) */}
       {str(c.source) ? (
         <div style={{ marginTop: 18, paddingTop: 8, borderTop: "0.5px solid #E4DDD6" }}>
-          <div style={{ fontSize: 9, fontStyle: "italic", color: "#8A9E98", lineHeight: 1.4 }}>
-            {str(c.source)}
-          </div>
+          <SourcesFiche texte={str(c.source)} />
         </div>
       ) : null}
     </div>

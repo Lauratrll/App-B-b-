@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { ProtocoleGuide, SectionLibre } from "@/lib/content";
+import { SourcesFiche } from "@/components/ui/sources-repliees";
 import { GUIDE_MUTED, parseSituation } from "@/components/modules/guide-design";
 
 // ----------------------------------------------------------------------------
@@ -480,7 +481,7 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
         </>
       )}
 
-      {/* 9. Source — ligne discrete, optionnelle, hors encart */}
+      {/* 9. Sources : lien souligné, références repliées (30/11) */}
       {p.source && (
         <div
           style={{
@@ -489,17 +490,7 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
             borderTop: "0.5px solid #E4DDD6",
           }}
         >
-          <div
-            style={{
-              fontSize: 9,
-              fontWeight: 400,
-              fontStyle: "italic",
-              color: "#8A9E98",
-              lineHeight: 1.4,
-            }}
-          >
-            {p.source}
-          </div>
+          <SourcesFiche texte={p.source} />
         </div>
       )}
     </div>

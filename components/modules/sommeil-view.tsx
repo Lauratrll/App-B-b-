@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import type { CoucherModule } from "@/lib/content";
 import type { Genre } from "@/lib/auth";
+import { SourcesRepliees } from "@/components/ui/sources-repliees";
 import type {
   SommeilBloc,
   SommeilMois,
@@ -398,35 +399,7 @@ export function Volet({
 }
 
 export function Sources({ texte, p }: { texte: string; p: (t?: string) => string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div style={{ margin: "4px 0 10px" }}>
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-expanded={open}
-        style={{
-          all: "unset",
-          cursor: "pointer",
-          fontSize: 10,
-          fontWeight: 600,
-          color: "#8A9E98",
-          textDecoration: "underline",
-        }}
-      >
-        {open ? "Masquer les sources" : "Sources"}
-      </button>
-      {open ? (
-        <div style={{ fontSize: 10, color: "#6E7B72", lineHeight: 1.5, marginTop: 5 }}>
-          {texte.split(/\s;\s/).map((s, i) => (
-            <div key={i} style={{ marginBottom: 3 }}>
-              <Inline texte={p(s)} />
-            </div>
-          ))}
-        </div>
-      ) : null}
-    </div>
-  );
+  return <SourcesRepliees entrees={texte.split(/\s;\s/).map((s, i) => <Inline key={i} texte={p(s)} />)} />;
 }
 
 export function TitreSection({ titre, color, grand }: { titre: string; color: string; grand?: boolean }) {

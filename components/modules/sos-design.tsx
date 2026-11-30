@@ -1,4 +1,5 @@
 import React from "react";
+import { SourcesFiche } from "@/components/ui/sources-repliees";
 import sosData from "@/content/sos-faut-il-consulter/sos.json";
 
 // ----------------------------------------------------------------------------
@@ -501,7 +502,7 @@ export function SosBlocView({ bloc, mois }: { bloc: SosBloc; mois?: number }) {
           </p>
         ) : null}
       </div>
-      {bloc.source ? <p style={sourceStyle}>{bloc.source}</p> : null}
+      {bloc.source ? <SourcesFiche texte={bloc.source} /> : null}
     </>
   );
 }
