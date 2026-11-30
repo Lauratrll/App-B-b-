@@ -63,7 +63,15 @@ function Case({
         alignItems: "center",
       }}
     >
-      <div style={{ flex: 1, minWidth: 0, paddingLeft: droite ? "7%" : "2%" }}>
+      <div
+        style={{
+          flex: 1,
+          minWidth: 0,
+          // En miroir : texte à gauche quand l'objet est à droite, et inversement (Laura, 30/11).
+          textAlign: droite ? "left" : "right",
+          padding: droite ? "0 0 0 7%" : "0 7% 0 0",
+        }}
+      >
         <div style={{ ...CAPITALES, fontSize: "clamp(9px, 1.25dvh, 10.5px)", lineHeight: 1.2 }}>{c.nom}</div>
         <div
           style={{
