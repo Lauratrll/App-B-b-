@@ -20,13 +20,20 @@ const PHRASES_BAS = [
   "Chaque bébé et chaque famille a son rythme.",
 ];
 
-// Les cases descendent du bleu du soir à l'abricot : le ciel, en aplats.
-const CASES: { cle: keyof SommeilReperes; nom: string; fond: string; encre: string }[] = [
-  { cle: "sommeil_24h", nom: "Sommeil sur 24h", fond: "#4C7499", encre: "#FFFFFF" },
-  { cle: "siestes", nom: "Siestes", fond: "#A9BEDC", encre: "#22374C" },
-  { cle: "duree_eveil_moyenne", nom: "Fenêtre d'éveil", fond: "#C6B5D6", encre: "#33274A" },
-  { cle: "cycle", nom: "Cycle de sommeil", fond: "#EDB9B3", encre: "#5A2A28" },
-  { cle: "coucher", nom: "Coucher", fond: "#F5CFA4", encre: "#5A3517" },
+type CaseRepere = { cle: keyof SommeilReperes; nom: string; fond: string; titre: string; valeur: string };
+
+// Du bleu du soir à l'abricot, avec des teintes déjà validées dans l'app (Laura, 30/11).
+const CASES: CaseRepere[] = [
+  // Bleu clair de la page « Le rythme de bébé » (le bleu nuit était trop foncé).
+  { cle: "sommeil_24h", nom: "Sommeil sur 24h", fond: "#74A8BA", titre: "#3A3228", valeur: "#3A3228" },
+  // Accueil, auréole de la case Sommeil.
+  { cle: "siestes", nom: "Siestes", fond: "#A3C2D9", titre: "#285470", valeur: "#3A3228" },
+  // Violet de la Réflexologie.
+  { cle: "duree_eveil_moyenne", nom: "Fenêtre d'éveil", fond: "#C7B6D3", titre: "#46405A", valeur: "#3A3228" },
+  // Rosé de l'accueil et de Guide-moi.
+  { cle: "cycle", nom: "Cycle de sommeil", fond: "#EABDB1", titre: "#8A4030", valeur: "#3A3228" },
+  // Abricot de Vivre la saison (accueil).
+  { cle: "coucher", nom: "Coucher", fond: "#F0CB9E", titre: "#7E4E22", valeur: "#3A3228" },
 ];
 
 const CAPITALES: CSSProperties = { fontWeight: 700, textTransform: "uppercase", letterSpacing: ".07em" };
@@ -39,7 +46,7 @@ function Case({
   dernier,
   hauteur,
 }: {
-  c: (typeof CASES)[number];
+  c: CaseRepere;
   valeur: string;
   rang: number;
   dernier: boolean;
@@ -56,7 +63,7 @@ function Case({
         // Largeur proche des cartes de Guide-moi (Laura, 30/11).
         margin: droite ? "0 9% 0 17%" : "0 17% 0 9%",
         background: c.fond,
-        color: c.encre,
+        color: c.valeur,
         borderRadius: droite ? "0 999px 999px 0" : "999px 0 0 999px",
         display: "flex",
         flexDirection: droite ? "row" : "row-reverse",
@@ -67,12 +74,12 @@ function Case({
         style={{
           flex: 1,
           minWidth: 0,
-          // En miroir : texte à gauche quand l'objet est à droite, et inversement (Laura, 30/11).
-          textAlign: droite ? "left" : "right",
-          padding: droite ? "0 0 0 13.5%" : "0 13.5% 0 0",
+          // Texte ferré du côté de l'illustration, sans la coller (Laura, 30/11).
+          textAlign: droite ? "right" : "left",
+          padding: droite ? "0 6.5% 0 3%" : "0 3% 0 6.5%",
         }}
       >
-        <div style={{ ...CAPITALES, fontSize: "clamp(9px, 1.25dvh, 10.5px)", lineHeight: 1.2 }}>{c.nom}</div>
+        <div style={{ ...CAPITALES, color: c.titre, fontSize: "clamp(9px, 1.25dvh, 10.5px)", lineHeight: 1.2 }}>{c.nom}</div>
         <div
           style={{
             fontFamily: PLAYFAIR,

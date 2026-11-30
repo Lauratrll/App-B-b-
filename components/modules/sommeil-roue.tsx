@@ -225,7 +225,8 @@ export const COULEURS_ROUE = {
 };
 
 // Roue des Repères clés : un graphique net, sans décor (Laura, 30/11/2026).
-export const COULEURS_CADRAN = { nuit: "#41698C", sieste: "#86B0CB", eveil: "#FFF3DF" };
+// Nuit éclaircie (Laura, 30/11) : bleu déjà présent sur la page « Le rythme de bébé ».
+export const COULEURS_CADRAN = { nuit: "#5F93AB", sieste: COULEURS_ROUE.sieste, eveil: COULEURS_ROUE.eveil };
 
 const minutes = (t: string) => {
   const [h, m] = t.split(":").map(Number);
