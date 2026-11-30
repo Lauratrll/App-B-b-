@@ -294,6 +294,12 @@ const TEINTE: Record<Saisie, string> = { reveil: "#FCEDE4", endormi: "#D3E7EC", 
 // 12/11 (Laura) : bouton Réveillé / Endormi mis en retrait. Le bleu de la case d’heure (#D3E7EC) se perdait
 // sur le fond de page (#D3E5F2) : Endormi prend un bleu-vert un peu plus soutenu (choix de Claude).
 const RETRAIT = { reveil: "#FCEDE4", endormi: "#BEDCE2" } as const;
+// 30/11 (Laura) : Réveillé / Endormi, trois états [fond, auréole haut gauche, auréole bas droite].
+// Au repos : les deux en couleur. Choisi : un cran plus soutenu. L'autre : pâli.
+const ETATS = {
+  reveil: { repos: ["#F8DBC9", "#EEC7B0", "#F2D4C2"], choisi: ["#EEC7B0", "#E3AFA0", "#E7B99F"], pale: [RETRAIT.reveil, "#FCEDE4", "#F8E0D4"] },
+  endormi: { repos: ["#9EC9D1", "#74A8BA", "#89BDC8"], choisi: ["#74A8BA", "#5F93AB", "#5F93AB"], pale: [RETRAIT.endormi, "#BEDCE2", "#B6D6DD"] },
+} as const;
 // 12/11 (Laura) : contour du bouton choisi dans une teinte plus foncée de sa propre couleur (plus le bleu profond).
 const CONTOUR: Record<Saisie, string> = { reveil: "#D9A285", endormi: "#4F8D9C", lait: C.laitPicto, selle: C.sellePicto };
 const PLEIN: Record<Saisie, string> = { reveil: C.eveil, endormi: C.nuit, lait: C.lait, selle: C.selle };
@@ -1030,30 +1036,33 @@ export function RythmeOutil({
     </button>
   );
 
-  // 12/11 (Laura) : les deux boutons restent toujours actifs (avant, le 07/11 : seulement
-  // l'autre moment que le dernier noté, ce qui empêchait d'ajouter un oubli).
-  // Celui qui n'est pas le moment logique suivant perd sa couleur, mais reste cliquable.
-  const dernierNote = tries.length ? tries[tries.length - 1].t : null;
-  const logique = (t: "reveil" | "endormi") => dernierNote !== t;
-
-  const boutonMoment = (t: "reveil" | "endormi"): React.CSSProperties => ({
-    flex: 1,
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-    padding: "12px 10px",
-    borderRadius: 16,
-    border: ajout === t ? `2px solid ${CONTOUR[t]}` : "2px solid transparent",
-    // 12/11 (Laura) : le bouton mis en retrait garde une teinte légère de sa couleur (pas le blanc des cadres).
-    background: ajout !== t && !logique(t) ? RETRAIT[t] : t === "reveil" ? C.eveil : C.nuit,
-    color: TEXT,
-    fontFamily: PLAYFAIR,
-    fontSize: 16,
-    fontWeight: 600,
-    cursor: "pointer",
-    boxShadow: RELIEF,
-  });
+  // 12/11 (Laura) : les deux boutons restent toujours actifs. 30/11 : tous les deux en couleur au repos
+  // (avant : celui qui n'était pas le moment logique suivant perdait sa couleur).
+  // 30/11 (Laura) : plus de contour sur le bouton choisi, des auréoles comme les cases de l'accueil (ETATS).
+  const boutonMoment = (t: "reveil" | "endormi"): React.CSSProperties => {
+    const choisi = ajout === t;
+    const pale = !choisi && (ajout === "reveil" || ajout === "endormi");
+    const [fond, a, b] = ETATS[t][choisi ? "choisi" : pale ? "pale" : "repos"];
+    return {
+      flex: 1,
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: 8,
+      padding: "14px 12px",
+      borderRadius: 16,
+      border: "none",
+      backgroundColor: fond,
+      backgroundImage: `radial-gradient(circle at 0% 0%, ${a} 0, ${a}00 80%), radial-gradient(circle at 100% 100%, ${b} 0, ${b}00 62%)`,
+      color: TEXT,
+      fontFamily: PLAYFAIR,
+      fontSize: 16,
+      fontWeight: 600,
+      cursor: "pointer",
+      boxShadow: RELIEF,
+      opacity: pale ? 0.85 : 1,
+    };
+  };
 
   const fleche: React.CSSProperties = {
     width: 40,
@@ -1145,10 +1154,10 @@ export function RythmeOutil({
 
         {/* Saisie d’un moment. */}
         <div style={{ ...ALIGNE, display: "flex", gap: 10 }}>
-          <button type="button" style={boutonMoment("reveil")} onClick={() => ouvrirAjout("reveil")}>
+          <button type="button" aria-pressed={ajout === "reveil"} style={boutonMoment("reveil")} onClick={() => ouvrirAjout("reveil")}>
             <IconeSoleil /> Réveillé{e}
           </button>
-          <button type="button" style={boutonMoment("endormi")} onClick={() => ouvrirAjout("endormi")}>
+          <button type="button" aria-pressed={ajout === "endormi"} style={boutonMoment("endormi")} onClick={() => ouvrirAjout("endormi")}>
             <IconeLune /> Endormi{e}
           </button>
         </div>
