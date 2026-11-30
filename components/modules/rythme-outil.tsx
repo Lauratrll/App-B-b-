@@ -42,8 +42,9 @@ import { deDevant } from "@/lib/utils";
 const TEXT = "#3A3228";
 const DOUX = "#4E5E6A"; // gris bleuté (07/11, avec le fond bleu ciel)
 const PLAYFAIR = "var(--font-playfair), Georgia, serif";
-const FOND = "#D3E5F2"; // bleu ciel de la gamme Réflexologie (Laura, 07/11 : remplace le vert)
-const FOND_JOURNEES = "#C6DAE8"; // 12/11 : un cran plus soutenu (« Bleu ciel » de la réflexologie, fond de carte)
+// 30/11 (Laura) : même dégradé de ciel que Repères clés (avant : bleu ciel uni #D3E5F2).
+const FOND = "linear-gradient(180deg, #D3E2EE 0%, #EBE4EE 55%, #FBEBDD 100%)";
+const FOND_JOURNEES = "#D3E2EE"; // 30/11 (Laura) : le bleu du haut du dégradé (avant #C6DAE8)
 const VERT_TEXTE = "#2F6081"; // bleu profond de la même famille (nom gardé)
 const CARTE = "rgba(255,255,255,.55)";
 // 12/11 (Laura) : boutons, saisie et cadres de détail sur la même largeur (16 px de retrait de chaque côté).
@@ -52,8 +53,8 @@ const ALIGNE: React.CSSProperties = { width: "calc(100% - 2 * clamp(0px, (100vw 
 
 export const COULEURS_RYTHME = {
   base: "rgba(255,255,255,.75)",
-  nuit: "#89BDC8", // slot Réveils nocturnes : la nuit précédente, après minuit
-  nuitSoir: "#74A8BA", // 12/11 (Laura) : la nuit qui commence le soir, avant minuit, un cran plus soutenue (choix de Claude ; 1er essai #5F93AB trop loin)
+  nuit: "#74A8BA", // 30/11 : bleu de la case « Sommeil sur 24h » de Repères clés (avant #89BDC8) ; la nuit après minuit
+  nuitSoir: "#5F93AB", // 30/11 : nuit de la roue de Repères clés ; la nuit qui commence le soir, un cran plus soutenue (avant #74A8BA)
   sieste: "#B6D6DD", // slot Fin de journée
   eveil: "#F8DBC9", // 12/11 (Laura) : adouci, couleur du slot 3 de Guide-moi (avant : pêche #F0B8A8)
   // 12/11 (Laura) : prises de lait = rosé du slot 2 de Guide-moi ; selles = vert du slot 5 ;
