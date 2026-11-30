@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import Link from "next/link";
 import type { SommeilMois, SommeilReperes } from "@/lib/sommeil";
 import { NavBack } from "@/components/ui/nav-context";
+import { TenirSurUnEcran } from "@/components/ui/tenir-sur-un-ecran";
 import { OBJETS_REPERES } from "@/components/modules/sommeil-reperes-objets";
 import { LegendeRoue, RoueSommeil, aUneRoue } from "@/components/modules/sommeil-roue";
 
@@ -117,10 +118,11 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
       }}
     >
       <NavBack href="/coucher" label="Sommeil" />
+      <TenirSurUnEcran>
       <h1
         style={{
           fontFamily: PLAYFAIR,
-          fontSize: "clamp(19px, 3dvh, 26px)",
+          fontSize: "clamp(18px, 2.8dvh, 25px)",
           fontWeight: 600,
           fontVariantNumeric: "lining-nums",
           color: "#3A3228",
@@ -149,7 +151,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
             <div style={{ ...CAPITALES, fontSize: "clamp(8.5px, 1.15dvh, 10px)", marginBottom: "clamp(1px, .5dvh, 5px)" }}>
               Éveil / sommeil sur 24h
             </div>
-            <RoueSommeil mois={sommeil.mois} taille="clamp(114px, 32dvh - 68px, 222px)" />
+            <RoueSommeil mois={sommeil.mois} taille="clamp(108px, 30dvh - 62px, 214px)" />
           </>
         ) : null}
         <p style={{ margin: roue ? "clamp(1px, .5dvh, 5px) 0 clamp(2px, .6dvh, 6px)" : 0, textAlign: "center" }}>{PHRASE_ROUE}</p>
@@ -164,7 +166,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
             valeur={String(r[c.cle])}
             rang={i}
             dernier={i === cases.length - 1}
-            hauteur={roue ? "clamp(38px, 10.1dvh - 19px, 82px)" : "clamp(52px, 13dvh - 17px, 100px)"}
+            hauteur={roue ? "clamp(37px, 9.4dvh - 16px, 78px)" : "clamp(50px, 12dvh - 16px, 94px)"}
           />
         ))}
       </ul>
@@ -203,7 +205,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
           display: "block",
           margin: "clamp(6px, 2.4dvh - 6px, 16px) 10% 0",
           borderRadius: 999,
-          padding: "clamp(6px, 1.9dvh - 5px, 11px) 12px",
+          padding: "clamp(6px, 1.7dvh - 4px, 10px) 12px",
           background: "#FFFDF9",
           border: "1px solid #CFC3B4",
           color: "#3A3228",
@@ -217,6 +219,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
       >
         Enregistrer le rythme de mon bébé
       </Link>
+      </TenirSurUnEcran>
     </div>
   );
 }
