@@ -10,8 +10,6 @@
 // Le bouton « Construire ma roue » viendra plus tard, ailleurs.
 // ----------------------------------------------------------------------------
 
-import type React from "react";
-
 type Journee = { coucher: string; sommeils: [string, string][] };
 
 const JOURNEES: Record<number, Journee> = {
@@ -226,7 +224,8 @@ export const COULEURS_ROUE = {
   coucher: "#D4604A",
 };
 
-const HEURE: React.CSSProperties = { fontSize: 12, fontWeight: 600, fill: "#5C7480" };
+// Cadran jour / nuit des Repères clés (Laura, 30/11/2026).
+export const COULEURS_CADRAN = { nuit: "#41698C", sieste: "#86B0CB", eveil: "#FFF3DF" };
 
 const minutes = (t: string) => {
   const [h, m] = t.split(":").map(Number);
@@ -236,115 +235,128 @@ const minutes = (t: string) => {
 // Sommeil de nuit : commence le soir (dès 19 h) ou avant 7 h du matin.
 const estNuit = (debut: number) => debut >= 19 * 60 || debut < 7 * 60;
 
-function point(cx: number, cy: number, r: number, f: number): [number, number] {
+const C = 100;
+const RO = 78;
+const RI = 55;
+const COIN = 2.5;
+
+function point(r: number, f: number): string {
   const a = f * 2 * Math.PI;
-  return [cx + r * Math.sin(a), cy - r * Math.cos(a)];
+  return `${(C + r * Math.sin(a)).toFixed(2)},${(C - r * Math.cos(a)).toFixed(2)}`;
 }
 
-function arc(cx: number, cy: number, ro: number, ri: number, f0: number, f1: number) {
-  const span = f1 - f0;
-  const big = span > 0.5 ? 1 : 0;
-  const a = point(cx, cy, ro, f0);
-  const b = point(cx, cy, ro, f1);
-  const c = point(cx, cy, ri, f1);
-  const d = point(cx, cy, ri, f0);
-  return `M${a} A${ro},${ro} 0 ${big} 1 ${b} L${c} A${ri},${ri} 0 ${big} 0 ${d} Z`;
+// Segment aux coins arrondis : le tracé est rentré de COIN, le contour le rend à sa taille exacte.
+function segment(f0: number, f1: number) {
+  const ro = RO - COIN;
+  const ri = RI + COIN;
+  const p = (r: number) => COIN / r / (2 * Math.PI);
+  const grand = f1 - f0 > 0.5 ? 1 : 0;
+  return `M${point(ro, f0 + p(ro))} A${ro},${ro} 0 ${grand} 1 ${point(ro, f1 - p(ro))} L${point(ri, f1 - p(ri))} A${ri},${ri} 0 ${grand} 0 ${point(ri, f0 + p(ri))} Z`;
 }
 
 export function aUneRoue(mois: number) {
   return Boolean(JOURNEES[mois]);
 }
 
-export function RoueSommeil({ mois, taille = 215 }: { mois: number; taille?: number | string }) {
+export function RoueSommeil({ mois, taille }: { mois: number; taille: string }) {
   const j = JOURNEES[mois];
   if (!j) return null;
-  const cx = 130;
-  const cy = 138;
-  const ro = 88;
-  const ri = 54;
-
+  const heure = (x: number, y: number, t: string, ancre: "start" | "middle" | "end") => (
+    <text x={x} y={y} textAnchor={ancre} fontSize={12} fontWeight={700} fill="#4A5D6E">
+      {t}
+    </text>
+  );
   return (
     <svg
-      viewBox="0 32 260 222"
+      viewBox="-10 2 220 194"
       role="img"
-      aria-label={`Roue du sommeil sur 24 heures, journée type à ${mois} mois : la nuit et les siestes en bleu, l'éveil en clair.`}
-      style={{ display: "block", width: "100%", maxWidth: taille, height: "auto", margin: "0 auto" }}
+      aria-label={`Éveil et sommeil sur 24 heures, journée type à ${mois} mois : la nuit et les siestes en bleu, l'éveil en clair.`}
+      style={{ display: "block", width: taille, height: "auto", flexShrink: 0 }}
     >
-      {/* Anneau d'éveil : ce qui reste entre deux sommeils. */}
-      <circle
-        cx={cx}
-        cy={cy}
-        r={(ro + ri) / 2}
-        fill="none"
-        stroke={COULEURS_ROUE.eveil}
-        strokeWidth={ro - ri}
-      />
+      <defs>
+        <clipPath id="cadran-disque">
+          <circle cx={C} cy={C} r={43} />
+        </clipPath>
+      </defs>
+      <circle cx={C} cy={C} r={RO + 2.5} fill="#FFFFFF" />
+      <circle cx={C} cy={C} r={(RO + RI) / 2} fill="none" stroke={COULEURS_CADRAN.eveil} strokeWidth={RO - RI} />
       {j.sommeils.map(([a, b], i) => {
         const d = minutes(a);
         let f = minutes(b);
         if (f <= d) f += 1440;
+        const couleur = estNuit(d) ? COULEURS_CADRAN.nuit : COULEURS_CADRAN.sieste;
         return (
           <path
             key={i}
-            d={arc(cx, cy, ro, ri, d / 1440, f / 1440)}
-            fill={estNuit(d) ? COULEURS_ROUE.nuit : COULEURS_ROUE.sieste}
-            stroke={estNuit(d) ? COULEURS_ROUE.nuit : COULEURS_ROUE.sieste}
-            strokeWidth={0.4}
+            d={segment(d / 1440, f / 1440)}
+            fill={couleur}
+            stroke={couleur}
+            strokeWidth={2 * COIN}
+            strokeLinejoin="round"
           />
         );
       })}
-      {/* Repères d'heure (29/10) : 0 h en haut, 12 h en bas, pour valider la compréhension. */}
-      {/* 29/10 : lune et soleil retirés, les 4 repères d'heure suffisent. */}
-      <text x={cx} y={cy - ro - 7} textAnchor="middle" style={HEURE}>0h</text>
-      <text x={cx + ro + 8} y={cy + 3.5} textAnchor="start" style={HEURE}>6h</text>
-      <text x={cx} y={cy + ro + 17} textAnchor="middle" style={HEURE}>12h</text>
-      <text x={cx - ro - 8} y={cy + 3.5} textAnchor="end" style={HEURE}>18h</text>
-      {/* 29/10 : le titre du schéma au centre (le mois est déjà dans le grand titre). */}
-      <text
-        x={cx}
-        y={cy - 3}
-        textAnchor="middle"
-        style={{ fontSize: 10, fontWeight: 700, letterSpacing: ".02em", fill: "#3A3228", textTransform: "uppercase" }}
-      >
-        <tspan x={cx}>Éveil / Sommeil</tspan>
-        <tspan x={cx} dy={14}>sur 24h</tspan>
-      </text>
+      {/* Une graduation par heure, plus marquée à 0, 6, 12 et 18 h. */}
+      {Array.from({ length: 24 }, (_, i) => (
+        <path
+          key={i}
+          d={`M${point(46, i / 24)} L${point(i % 6 ? 48.5 : 51, i / 24)}`}
+          stroke={i % 6 ? "#B9AFA4" : "#4A5D6E"}
+          strokeWidth={i % 6 ? 1 : 1.8}
+          strokeLinecap="round"
+        />
+      ))}
+      {/* Au centre : la nuit en haut (minuit), le jour en bas (midi). */}
+      <g clipPath="url(#cadran-disque)">
+        <rect x={52} y={52} width={96} height={50} fill="#35587A" />
+        <rect x={52} y={100} width={96} height={48} fill="#F8D9AE" />
+        <path d="M97 63 A15 15 0 1 0 112 82 A13 13 0 0 1 97 63Z" fill="#F5CF7A" />
+        <path d="M91 65 A15 15 0 0 0 110 85 A18 18 0 0 1 91 65Z" fill="#E6B457" />
+        <circle cx={76} cy={82} r={1.7} fill="#FFF4E3" />
+        <circle cx={120} cy={68} r={1.5} fill="#FFF4E3" />
+        <circle cx={128} cy={84} r={1.9} fill="#FFF4E3" />
+        {Array.from({ length: 8 }, (_, i) => (
+          <path
+            key={i}
+            transform={`rotate(${i * 45 + 22.5} 100 125)`}
+            d="M100 109 V106"
+            stroke="#E6A04C"
+            strokeWidth={3}
+            strokeLinecap="round"
+          />
+        ))}
+        <circle cx={100} cy={125} r={12} fill="#F0B04F" />
+        <path d="M100 113 A12 12 0 0 1 100 137 A16 16 0 0 0 100 113Z" fill="#E6A04C" />
+        <path
+          d="M48 109 V99 C53 92 63 92 67 98 C71 90 84 90 88 98 C92 93 101 93 105 99 C109 90 123 90 127 98 C132 92 142 93 152 100 V109 C144 104 136 104 131 108 C126 103 116 103 111 108 C105 104 95 104 90 108 C84 103 74 103 69 108 C63 104 55 104 48 109Z"
+          fill="#FFF4E3"
+        />
+      </g>
+      {heure(C, C - RO - 7, "0h", "middle")}
+      {heure(C + RO + 7, C + 4, "6h", "start")}
+      {heure(C, C + RO + 16, "12h", "middle")}
+      {heure(C - RO - 7, C + 4, "18h", "end")}
     </svg>
   );
 }
 
-export function LegendeRoue({ serree }: { serree?: boolean } = {}) {
+export function LegendeRoue() {
   const items: [string, string][] = [
-    ["Nuit", COULEURS_ROUE.nuit],
-    ["Siestes", COULEURS_ROUE.sieste],
-    ["Éveil", COULEURS_ROUE.eveil],
+    ["Nuit", COULEURS_CADRAN.nuit],
+    ["Siestes", COULEURS_CADRAN.sieste],
+    ["Éveil", COULEURS_CADRAN.eveil],
   ];
   return (
-    <div
-      style={{
-        display: "flex",
-        flexWrap: "wrap",
-        justifyContent: "center",
-        gap: "6px 14px",
-        margin: serree ? "clamp(2px, 1dvh, 10px) 0 2px" : "10px 0 4px",
-        fontSize: 10.5,
-        color: "#3A3228",
-      }}
-    >
+    <span style={{ display: "flex", justifyContent: "center", gap: 14 }}>
       {items.map(([nom, c]) => (
-        <span key={nom} style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
+        <span key={nom} style={{ display: "inline-flex", alignItems: "center", gap: 4, whiteSpace: "nowrap" }}>
           <span
             aria-hidden
-            style={{
-              width: 11,
-              height: 11,
-              borderRadius: 3,
-              background: c,
-            }}
+            style={{ width: 9, height: 9, borderRadius: "50%", background: c, boxShadow: "0 0 0 1px rgba(74,93,110,.25)" }}
           />
           {nom}
         </span>
       ))}
-    </div>
+    </span>
   );
 }

@@ -2,12 +2,12 @@
 
 import type React from "react";
 import Link from "next/link";
-import type { SommeilMois, SommeilPartie, SommeilReperes } from "@/lib/sommeil";
+import type { SommeilMois, SommeilPartie } from "@/lib/sommeil";
 import type { Genre } from "@/lib/auth";
 import { LuneEtoile, TEXT, labelStyle, personaliser } from "@/components/modules/coucher-view";
 import { NavBack } from "@/components/ui/nav-context";
 import { teinteAuDessus } from "@/lib/couleurs";
-import { COULEURS_ROUE, LegendeRoue, RoueSommeil, aUneRoue } from "@/components/modules/sommeil-roue";
+import { ReperesCles } from "@/components/modules/sommeil-reperes";
 import {
   Blocs,
   Inline,
@@ -47,11 +47,6 @@ const CARTE: Record<string, string> = {
 
 // Slots qui changent chaque mois : pas de tranche d'âge affichée.
 const MENSUELS = new Set(["reperes-cles", "comprendre-son-sommeil", "mon-rituel", "theme-du-mois"]);
-const PHRASES_REPERES = [
-  "Exemple d'une journée type, pas un objectif.",
-  "Il y a des petits et des gros dormeurs.",
-  "Chaque bébé et chaque famille a son rythme.",
-];
 
 // Tranche d'âge : « 2 à 5 mois » (cartes et pages des slots, Laura 29/10).
 const ageCarte = (s: SommeilMois) =>
@@ -314,162 +309,6 @@ function Grille({ sommeil }: { sommeil: SommeilMois }) {
   );
 }
 
-// ----------------------------------------------------------------------------
-// Repères clés (refonte 29/10, Laura) : tout tient sur un écran, sans défiler.
-// Titre « Repères clés » + « à 4 mois » à la ligne ; la phrase en sous-titre ;
-// la roue agrandie ; les repères en deux colonnes en quinconce, aux couleurs
-// de la roue (nuit, sieste, éveil) ; un bouton vers l'outil « rythme » (à venir).
-// ----------------------------------------------------------------------------
-
-type Forme = { fond: string; texte: string; d: string; marge: string };
-
-// Formes ovales asymétriques (viewBox 160 x 100, étirées à la taille de la case).
-const OVALES = [
-  "M28 9 C60 -4 118 2 146 24 C166 42 150 82 112 91 C70 102 20 91 8 60 C-2 36 8 18 28 9 Z",
-  "M40 5 C84 -5 140 9 152 40 C162 69 128 96 86 95 C42 93 4 84 6 51 C8 27 22 11 40 5 Z",
-  "M20 22 C44 2 104 -2 136 13 C164 25 158 65 130 84 C98 104 44 96 18 76 C-2 60 -2 36 20 22 Z",
-];
-// Fenêtre d'éveil : forme plus large et plus droite, pour que les horaires (« 2h30 à 3h45 ») tiennent.
-const OVALE_LARGE = "M22 8 C62 0 122 0 148 14 C162 26 162 72 148 86 C122 100 52 100 20 92 C2 86 -2 60 2 40 C5 20 10 12 22 8 Z";
-
-const NUIT = { fond: COULEURS_ROUE.nuit, texte: "#FFFFFF" };
-const SIESTE = { fond: COULEURS_ROUE.sieste, texte: TEXT };
-const EVEIL = { fond: COULEURS_ROUE.eveil, texte: TEXT };
-
-// Colonne de gauche : sommeil (nuit), fenêtre d'éveil (éveil), coucher (sieste).
-// Colonne de droite, décalée d'une demi-case : siestes (sieste), cycle (nuit).
-const GAUCHE: [keyof SommeilReperes, string, Forme][] = [
-  ["sommeil_24h", "Sommeil sur 24h", { ...NUIT, d: OVALES[0], marge: "14%" }],
-  ["duree_eveil_moyenne", "Fenêtre d'éveil", { ...EVEIL, d: OVALE_LARGE, marge: "7%" }],
-  ["coucher", "Coucher", { ...SIESTE, d: OVALES[2], marge: "12%" }],
-];
-const DROITE: [keyof SommeilReperes, string, Forme][] = [
-  ["siestes", "Siestes", { ...SIESTE, d: OVALES[1], marge: "14%" }],
-  ["cycle", "Cycle de sommeil", { ...NUIT, d: OVALES[2], marge: "10%" }],
-];
-
-const PICTO: Record<string, React.ReactNode> = {
-  sommeil_24h: <path d="M17 14.5A7.5 7.5 0 0 1 9.5 7 7.5 7.5 0 1 0 17 14.5z" />,
-  siestes: <path d="M7 18h10a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 7 9.5 4.25 4.25 0 0 0 7 18z" />,
-  duree_eveil_moyenne: (
-    <>
-      <circle cx="12" cy="12" r="3.6" />
-      {Array.from({ length: 8 }, (_, i) => {
-        const a = (i * Math.PI) / 4;
-        return (
-          <line
-            key={i}
-            x1={12 + 6.5 * Math.cos(a)}
-            y1={12 + 6.5 * Math.sin(a)}
-            x2={12 + 9 * Math.cos(a)}
-            y2={12 + 9 * Math.sin(a)}
-          />
-        );
-      })}
-    </>
-  ),
-  cycle: (
-    <>
-      <circle cx="12" cy="12" r="8" />
-      <path d="M12 7v5l3 2" />
-    </>
-  ),
-  coucher: <path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.6 6.7 19.4l1.2-6L3.4 9.3l6-.7z" />,
-};
-
-// 29/10 : tailles qui suivent la HAUTEUR de l'écran (dvh), bornées en bas et en haut, pour que
-// la page tienne sans défiler du petit téléphone (≈ 550 px visibles) au grand (≈ 850 px).
-const H_CASE = "clamp(46px, 9.5dvh, 86px)"; // hauteur d'un ovale ; le décalage en quinconce en dépend
-const ECART = 6;
-const T_PICTO = "clamp(12px, 2.2dvh, 18px)";
-
-function Bulle({ cle, libelle, valeur, forme }: { cle: string; libelle: string; valeur: string; forme: Forme }) {
-  return (
-    <div style={{ position: "relative", minWidth: 0, height: H_CASE }}>
-      <svg
-        viewBox="0 0 160 100"
-        preserveAspectRatio="none"
-        aria-hidden
-        style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
-      >
-        <path d={forme.d} fill={forme.fond} />
-      </svg>
-      <div
-        style={{
-          position: "relative",
-          height: "100%",
-          boxSizing: "border-box",
-          padding: `0 ${forme.marge}`,
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "center",
-          alignItems: "center",
-          textAlign: "center",
-          gap: 2,
-          color: forme.texte,
-        }}
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden style={{ width: T_PICTO, height: T_PICTO, flexShrink: 0 }}>
-          {PICTO[cle]}
-        </svg>
-        <div style={{ ...labelStyle, fontSize: "clamp(7.5px, 1.15dvh, 8.5px)", letterSpacing: ".05em", lineHeight: 1.2 }}>{libelle}</div>
-        <div style={{ fontFamily: PLAYFAIR, fontSize: "clamp(13px, 2.1dvh, 16.5px)", fontWeight: 700, lineHeight: 1.05, textWrap: "balance" }}>
-          {valeur}
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Colonne({ items, r, decalee }: { items: [keyof SommeilReperes, string, Forme][]; r: SommeilReperes; decalee?: boolean }) {
-  return (
-    <div
-      style={{
-        display: "flex",
-        flexDirection: "column",
-        gap: ECART,
-        minWidth: 0,
-        // Quinconce : la colonne de droite descend d'une demi-case.
-        paddingTop: decalee ? `calc((${H_CASE} + ${ECART}px) / 2)` : 0,
-      }}
-    >
-      {items
-        .filter(([k]) => r[k])
-        .map(([k, libelle, forme]) => (
-          <Bulle key={k} cle={k} libelle={libelle} valeur={String(r[k])} forme={forme} />
-        ))}
-    </div>
-  );
-}
-
-function BoutonRythme() {
-  // 06/11 : ouvre l'outil « Le rythme de bébé » (roue modifiable, journées gardées).
-  return (
-    <div style={{ textAlign: "center" }}>
-      <Link
-        href="/rythme"
-        style={{
-          display: "block",
-          width: "100%",
-          boxSizing: "border-box",
-          borderRadius: 999,
-          padding: "clamp(8px, 1.5dvh, 12px) 16px",
-          // 29/10 : le vert du slot Repères clés, pour le mettre en lumière.
-          background: CARTE["reperes-cles"],
-          border: `1px solid ${teinteAuDessus(CARTE["reperes-cles"])}`,
-          color: (THEME_SLOT["reperes-cles"] ?? THEME_DEFAUT).label,
-          fontFamily: PLAYFAIR,
-          fontSize: "clamp(13.5px, 2dvh, 15px)",
-          fontWeight: 600,
-          textDecoration: "none",
-        }}
-      >
-        Enregistrer le rythme de mon bébé
-      </Link>
-    </div>
-  );
-}
-
 // Bandeau en haut de chaque partie, le temps de finaliser les textes (Laura, 21/11/2026).
 // Pour le retirer partout : remplacer la phrase par `null`.
 const BANDEAU_EN_COURS: string | null = "En cours de travail";
@@ -495,50 +334,6 @@ function BandeauEnCours() {
   );
 }
 
-function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
-  const r = sommeil.reperes ?? {};
-  return (
-    <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: "0 16px 8px" }}>
-      <BandeauEnCours />
-      <NavBack href="/coucher" label="Sommeil" />
-      <div aria-hidden style={{ flex: 1 }} />
-      <header style={{ textAlign: "center", marginBottom: "clamp(4px, 1.8dvh, 16px)" }}>
-        <h1
-          style={{
-            fontFamily: PLAYFAIR,
-            fontSize: "clamp(18px, 2.8dvh, 22px)",
-            fontWeight: 600,
-            color: TEXT,
-            lineHeight: 1.15,
-            margin: "0 0 6px",
-          }}
-        >
-          Repères clés à {sommeil.mois} mois
-        </h1>
-        <p style={{ ...labelStyle, color: EUCAL, letterSpacing: ".15em", lineHeight: 1.5, margin: 0 }}>
-          {PHRASES_REPERES.map((ph, i) => (
-            <span key={i} style={{ display: "block" }}>
-              {ph}
-            </span>
-          ))}
-        </p>
-      </header>
-      {aUneRoue(sommeil.mois) ? (
-        <div style={{ marginBottom: 2 }}>
-          <RoueSommeil mois={sommeil.mois} taille="clamp(138px, 29dvh, 250px)" />
-          <LegendeRoue serree />
-        </div>
-      ) : null}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: ECART, margin: "clamp(4px, 1dvh, 8px) 0 clamp(8px, 1.8dvh, 16px)" }}>
-        <Colonne items={GAUCHE} r={r} />
-        <Colonne items={DROITE} r={r} decalee />
-      </div>
-      <BoutonRythme />
-      <div aria-hidden style={{ flex: 1 }} />
-    </div>
-  );
-}
-
 function Slot({
   sommeil,
   partie,
@@ -550,7 +345,7 @@ function Slot({
 }) {
   const theme = THEME_SLOT[partie.id] ?? THEME_DEFAUT;
   const estTheme = partie.id === "theme-du-mois";
-  // Repères clés : page à part, qui tient sur un écran (refonte 29/10).
+  // Repères clés : page à part, qui tient sur un écran (infographie du 30/11).
   if (partie.id === "reperes-cles") return <ReperesCles sommeil={sommeil} />;
   return (
     <div style={{ padding: "4px 16px 80px" }}>
