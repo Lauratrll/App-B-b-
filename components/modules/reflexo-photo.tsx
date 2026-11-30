@@ -2,8 +2,9 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import { PLAYFAIR } from "@/components/modules/reflexo-design";
 
-// Noir pur sur la photo, pour la lisibilité (Laura, 21/11/2026).
-const TITRE_SUR_PHOTO = "#000000";
+// Sur la photo : à mi-chemin entre le noir pur (trop tranché) et le texte de l'app
+// #3A3228 (peu lisible ici). Laura, 21/11/2026.
+const TITRE_SUR_PHOTO = "#1D1914";
 
 // Photo en haut de la page 1 de la Réflexologie (Laura, 21/11/2026), bord à bord,
 // moins haute que celle de l'accueil, coupée juste sous les yeux du papa. Le titre

@@ -130,7 +130,11 @@ function themeDuMois(mois: number): ThemeDuMoisData | null {
   return {
     mot: m.mot,
     texte: m.texte,
-    introCourte: themesDuMois.introduction?.version_courte ?? "",
+    // Sous-titre identique chaque mois, deux versions selon l'âge (21/11).
+    introCourte:
+      (mois <= 6
+        ? themesDuMois.introduction?.sous_titre?.M0_a_M6
+        : themesDuMois.introduction?.sous_titre?.M7_a_M23) ?? "",
   };
 }
 
