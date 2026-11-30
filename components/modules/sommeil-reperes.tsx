@@ -66,17 +66,19 @@ function Case({
         color: c.valeur,
         borderRadius: droite ? "0 999px 999px 0" : "999px 0 0 999px",
         display: "flex",
-        flexDirection: droite ? "row" : "row-reverse",
+        justifyContent: droite ? "flex-end" : "flex-start",
         alignItems: "center",
       }}
     >
       <div
         style={{
-          flex: 1,
-          minWidth: 0,
-          // Texte ferré du côté de l'illustration, sans la coller (Laura, 30/11).
-          textAlign: droite ? "right" : "left",
-          padding: droite ? "0 6.5% 0 3%" : "0 3% 0 6.5%",
+          // Tous les textes centrés sur un seul axe, le milieu de l'écran (Laura, 30/11).
+          // La case va de 17 à 91 % (ou de 9 à 83 %) : le milieu est à 33/74 (ou 41/74) de sa largeur.
+          position: "absolute",
+          left: droite ? "44.6%" : "55.4%",
+          transform: "translateX(-50%)",
+          textAlign: "center",
+          whiteSpace: "nowrap",
         }}
       >
         <div style={{ ...CAPITALES, color: c.titre, fontSize: "clamp(9px, 1.25dvh, 10.5px)", lineHeight: 1.2 }}>{c.nom}</div>
@@ -85,7 +87,7 @@ function Case({
             fontFamily: PLAYFAIR,
             fontWeight: 700,
             fontVariantNumeric: "lining-nums",
-            fontSize: long ? "clamp(16px, 2.5dvh, 21px)" : "clamp(18.5px, 3.05dvh, 25.5px)",
+            fontSize: long ? "clamp(15px, 2.4dvh, 20px)" : "clamp(18px, 2.9dvh, 24px)",
             lineHeight: 1.15,
             marginTop: "clamp(1px, .4dvh, 4px)",
             whiteSpace: "nowrap",
@@ -97,7 +99,7 @@ function Case({
       <svg
         viewBox="-64 -50 130 100"
         aria-hidden
-        style={{ height: "min(88%, 59px)", width: "auto", aspectRatio: "1.3", flexShrink: 0, margin: droite ? "0 6% 0 0" : "0 0 0 6%" }}
+        style={{ height: "min(88%, 59px)", width: "auto", aspectRatio: "1.3", flexShrink: 0, margin: droite ? "0 3.5% 0 0" : "0 0 0 3.5%" }}
       >
         {OBJETS_REPERES[c.cle]}
       </svg>
