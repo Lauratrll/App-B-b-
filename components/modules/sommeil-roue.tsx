@@ -224,7 +224,7 @@ export const COULEURS_ROUE = {
   coucher: "#D4604A",
 };
 
-// Cadran jour / nuit des Repères clés (Laura, 30/11/2026).
+// Roue des Repères clés : un graphique net, sans décor (Laura, 30/11/2026).
 export const COULEURS_CADRAN = { nuit: "#41698C", sieste: "#86B0CB", eveil: "#FFF3DF" };
 
 const minutes = (t: string) => {
@@ -237,7 +237,7 @@ const estNuit = (debut: number) => debut >= 19 * 60 || debut < 7 * 60;
 
 const C = 100;
 const RO = 78;
-const RI = 55;
+const RI = 51;
 const COIN = 2.5;
 
 function point(r: number, f: number): string {
@@ -273,11 +273,6 @@ export function RoueSommeil({ mois, taille }: { mois: number; taille: string }) 
       aria-label={`Éveil et sommeil sur 24 heures, journée type à ${mois} mois : la nuit et les siestes en bleu, l'éveil en clair.`}
       style={{ display: "block", width: taille, height: "auto", flexShrink: 0 }}
     >
-      <defs>
-        <clipPath id="cadran-disque">
-          <circle cx={C} cy={C} r={43} />
-        </clipPath>
-      </defs>
       <circle cx={C} cy={C} r={RO + 2.5} fill="#FFFFFF" />
       <circle cx={C} cy={C} r={(RO + RI) / 2} fill="none" stroke={COULEURS_CADRAN.eveil} strokeWidth={RO - RI} />
       {j.sommeils.map(([a, b], i) => {
@@ -296,42 +291,17 @@ export function RoueSommeil({ mois, taille }: { mois: number; taille: string }) 
           />
         );
       })}
-      {/* Une graduation par heure, plus marquée à 0, 6, 12 et 18 h. */}
-      {Array.from({ length: 24 }, (_, i) => (
-        <path
-          key={i}
-          d={`M${point(46, i / 24)} L${point(i % 6 ? 48.5 : 51, i / 24)}`}
-          stroke={i % 6 ? "#B9AFA4" : "#4A5D6E"}
-          strokeWidth={i % 6 ? 1 : 1.8}
-          strokeLinecap="round"
-        />
-      ))}
-      {/* Au centre : la nuit en haut (minuit), le jour en bas (midi). */}
-      <g clipPath="url(#cadran-disque)">
-        <rect x={52} y={52} width={96} height={50} fill="#35587A" />
-        <rect x={52} y={100} width={96} height={48} fill="#F8D9AE" />
-        <path d="M97 63 A15 15 0 1 0 112 82 A13 13 0 0 1 97 63Z" fill="#F5CF7A" />
-        <path d="M91 65 A15 15 0 0 0 110 85 A18 18 0 0 1 91 65Z" fill="#E6B457" />
-        <circle cx={76} cy={82} r={1.7} fill="#FFF4E3" />
-        <circle cx={120} cy={68} r={1.5} fill="#FFF4E3" />
-        <circle cx={128} cy={84} r={1.9} fill="#FFF4E3" />
-        {Array.from({ length: 8 }, (_, i) => (
-          <path
-            key={i}
-            transform={`rotate(${i * 45 + 22.5} 100 125)`}
-            d="M100 109 V106"
-            stroke="#E6A04C"
-            strokeWidth={3}
-            strokeLinecap="round"
-          />
-        ))}
-        <circle cx={100} cy={125} r={12} fill="#F0B04F" />
-        <path d="M100 113 A12 12 0 0 1 100 137 A16 16 0 0 0 100 113Z" fill="#E6A04C" />
-        <path
-          d="M48 109 V99 C53 92 63 92 67 98 C71 90 84 90 88 98 C92 93 101 93 105 99 C109 90 123 90 127 98 C132 92 142 93 152 100 V109 C144 104 136 104 131 108 C126 103 116 103 111 108 C105 104 95 104 90 108 C84 103 74 103 69 108 C63 104 55 104 48 109Z"
-          fill="#FFF4E3"
-        />
-      </g>
+      {/* Au centre, seulement le titre : une illustration brouillait la lecture (Laura, 30/11). */}
+      <text
+        x={C}
+        textAnchor="middle"
+        fill="#3A3228"
+        style={{ fontSize: 11, fontWeight: 700, letterSpacing: ".05em", textTransform: "uppercase" }}
+      >
+        <tspan x={C} y={89}>Éveil /</tspan>
+        <tspan x={C} y={104}>Sommeil</tspan>
+        <tspan x={C} y={119}>sur 24h</tspan>
+      </text>
       {heure(C, C - RO - 7, "0h", "middle")}
       {heure(C + RO + 7, C + 4, "6h", "start")}
       {heure(C, C + RO + 16, "12h", "middle")}

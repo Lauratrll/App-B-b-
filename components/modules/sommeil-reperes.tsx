@@ -69,7 +69,7 @@ function Case({
           minWidth: 0,
           // En miroir : texte à gauche quand l'objet est à droite, et inversement (Laura, 30/11).
           textAlign: droite ? "left" : "right",
-          padding: droite ? "0 0 0 7%" : "0 7% 0 0",
+          padding: droite ? "0 0 0 13.5%" : "0 13.5% 0 0",
         }}
       >
         <div style={{ ...CAPITALES, fontSize: "clamp(9px, 1.25dvh, 10.5px)", lineHeight: 1.2 }}>{c.nom}</div>
@@ -78,7 +78,7 @@ function Case({
             fontFamily: PLAYFAIR,
             fontWeight: 700,
             fontVariantNumeric: "lining-nums",
-            fontSize: long ? "clamp(16px, 2.6dvh, 23px)" : "clamp(19px, 3.2dvh, 28px)",
+            fontSize: long ? "clamp(16px, 2.5dvh, 21px)" : "clamp(18.5px, 3.05dvh, 25.5px)",
             lineHeight: 1.15,
             marginTop: "clamp(1px, .4dvh, 4px)",
             whiteSpace: "nowrap",
@@ -90,7 +90,7 @@ function Case({
       <svg
         viewBox="-64 -50 130 100"
         aria-hidden
-        style={{ height: "min(88%, 64px)", width: "auto", aspectRatio: "1.3", flexShrink: 0, margin: droite ? "0 4% 0 0" : "0 2% 0 3%" }}
+        style={{ height: "min(88%, 59px)", width: "auto", aspectRatio: "1.3", flexShrink: 0, margin: droite ? "0 6% 0 0" : "0 0 0 6%" }}
       >
         {OBJETS_REPERES[c.cle]}
       </svg>
@@ -120,8 +120,8 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
         justifyContent: "center",
         // Le ciel va d'un bord à l'autre : on annule les marges du <main> (24, 20, 16 px).
         margin: "-24px -20px -16px",
-        // En bas : les boutons ronds dépassent au-dessus de la barre.
-        padding: "clamp(4px, 2.4dvh - 7px, 20px) 0 clamp(26px, 4dvh, 34px)",
+        // Barre simple en bas (pas de boutons ronds ici) : même marge en haut et en bas.
+        padding: "clamp(8px, 2.6dvh - 4px, 24px) 0",
         background: "linear-gradient(180deg, #D3E2EE 0%, #EBE4EE 55%, #FBEBDD 100%)",
       }}
     >
@@ -142,7 +142,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
         Repères clés à {sommeil.mois} mois
       </h1>
 
-      {/* La roue, centrée (Laura, 30/11) : son titre au-dessus, la phrase puis la légende dessous. */}
+      {/* La roue, centrée (Laura, 30/11) : son titre au centre, la phrase puis la légende dessous. */}
       <div
         style={{
           display: "flex",
@@ -155,12 +155,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
         }}
       >
         {roue ? (
-          <>
-            <div style={{ ...CAPITALES, fontSize: "clamp(8.5px, 1.15dvh, 10px)", marginBottom: "clamp(1px, .5dvh, 5px)" }}>
-              Éveil / sommeil sur 24h
-            </div>
-            <RoueSommeil mois={sommeil.mois} taille="clamp(108px, 30dvh - 62px, 214px)" />
-          </>
+          <RoueSommeil mois={sommeil.mois} taille="clamp(122px, 31dvh - 34px, 248px)" />
         ) : null}
         <p style={{ margin: roue ? "clamp(1px, .5dvh, 5px) 0 clamp(2px, .6dvh, 6px)" : 0, textAlign: "center" }}>{PHRASE_ROUE}</p>
         {roue ? <LegendeRoue /> : null}
@@ -211,7 +206,7 @@ export function ReperesCles({ sommeil }: { sommeil: SommeilMois }) {
         href="/rythme"
         style={{
           display: "block",
-          margin: "clamp(6px, 2.4dvh - 6px, 16px) 10% 0",
+          margin: "clamp(11px, 3.2dvh - 6px, 24px) 10% 0",
           borderRadius: 999,
           padding: "clamp(6px, 1.7dvh - 4px, 10px) 12px",
           background: "#FFFDF9",
