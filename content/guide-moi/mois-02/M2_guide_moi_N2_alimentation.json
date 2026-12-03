@@ -12,8 +12,7 @@
       "categorie": "alim",
       "situation": "Le rythme qui change / Il espace ses prises d'un coup",
       "titre": "Un signe de maturité, pas de baisse",
-      "explication": "Il a sauté la tétée de 11h, il a dormi d'une traite, et tu as passé la matinée à te demander si quelque chose n'allait pas. Vers 2 mois, beaucoup de bébés se mettent à téter moins souvent, mais plus longuement et plus efficacement. On croit à une baisse d'appétit ou à un manque de lait, alors qu'il s'agit le plus souvent de l'inverse : l'estomac s'est agrandi, la succion est devenue plus efficace, la digestion s'organise.",
-      "ancrage": "Un rythme qui change n'est pas un rythme qui se dégrade. Ce sont les couches, l'éveil et la courbe de poids qui disent si tout va bien, pas le compteur de tétées.",
+      "explication": "Il a sauté la tétée de 11h, il a dormi d'une traite, et tu as passé la matinée à te demander si quelque chose n'allait pas. Entre 1 et 3 mois, une légère diminution du nombre de tétées est attendue¹. Les tétées sont en général plus courtes, car la succion devient plus efficace, et l'intervalle le plus long s'allonge, surtout la nuit entre 2 et 4 mois¹. Ce qui compte, ce n'est pas le nombre de tétées : le critère le plus significatif d'un allaitement efficace, c'est la bonne prise de poids¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -21,7 +20,7 @@
         "etapes": [
           "Compter les couches : plusieurs couches bien mouillées par jour reste l'indicateur le plus simple.",
           "Observer l'éveil : bébé tonique, qui se réveille pour réclamer et se détend après la prise.",
-          "Écouter les déglutitions : un « k-a » régulier signe un transfert de lait réel.",
+          "Écouter les déglutitions : une déglutition régulière signe une succion qui nourrit¹.",
           "Suivre ses signaux, pas l'horloge : proposer aux signes d'éveil, sans imposer d'intervalle.",
           "Laisser dormir : on réveille pour « rattraper » une prise uniquement sur indication médicale."
         ]
@@ -38,37 +37,34 @@
         ]
       },
       "pour_aller_plus_loin": [
-        "Se méfier de la panique du chiffre : moins de prises ne veut pas dire moins de lait bu.",
         "Vérifier la tendance : une pesée en PMI ou chez le pédiatre tranche mieux que dix hypothèses.",
         "Ne rien changer dans l'urgence : ni complément, ni changement de préparation sans avis médical.",
-        "Accepter la variabilité : certains jours il boira plus, d'autres moins, c'est normal."
+        "Accepter la variabilité : certains jours il boira plus, d'autres moins."
       ],
-      "principe": "Un nourrisson devient efficace avant de devenir régulier. Moins de prises pour la même quantité de lait, c'est un progrès, pas une baisse d'appétit.",
+      "principe": "Un nourrisson devient efficace avant de devenir régulier : moins de prises pour la même quantité de lait, c'est un progrès.",
       "erreurs_a_eviter": [
         "Réveiller bébé pour lui imposer un nombre de prises quotidien, sans indication médicale.",
-        "Donner un complément « pour être sûr ». Cela réduit la stimulation et peut faire baisser la production.",
-        "Conclure au manque de lait parce qu'il tète moins souvent : un complément donné à tort fait baisser la production.",
-        "Comparer son rythme à celui d'un autre bébé : la fourchette est très large."
+        "Donner un complément « pour être sûr » : diminuer les tétées peut faire baisser la lactation².",
+        "Comparer son rythme à celui d'un autre bébé : le rythme varie beaucoup d'un bébé à l'autre."
       ],
       "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, si sa courbe casse, s'il mouille très peu ses couches, s'il est difficile à réveiller pour les prises, s'il paraît anormalement mou ou refuse plusieurs prises consécutives → pédiatre, sage-femme ou PMI sans attendre.",
-      "source": "Source : ameli.fr (Assurance Maladie), alimentation de l'enfant de 0 à 3 ans : les premiers mois, du lait uniquement."
+      "source": "Source : ¹ sante.fr, « Rythme des tétées » (Service public d'information en santé) : durée, intervalles, déglutition, prise de poids ; ² sante.fr, mpedia (AFPA), « Allaitement et idées reçues » (2024)."
     },
     {
       "categorie": "alim",
       "situation": "Le biberon avant la reprise / Je reprends le travail",
       "titre": "Préparer le stock et le calendrier",
-      "explication": "La date de la reprise est notée sur le frigo, et depuis, chaque biberon refusé pèse un peu plus lourd. Ce qui rate une introduction de biberon, ce n'est pourtant presque jamais le bébé : c'est le calendrier. Commencée quelques jours avant la reprise, elle se joue sous pression et il le sent. Étalée sur plusieurs semaines, elle laisse la place aux refus, qui font partie du chemin. À 2 mois, il reste du temps pour construire les trois choses qui comptent : un rythme de propositions, une réserve de lait, et une journée type qui tienne debout sans toi.",
-      "ancrage": "Tu ne prépares pas seulement ton bébé, tu prépares une organisation. Ce que tu poses maintenant t'évitera de tout décider en urgence le premier lundi.",
+      "explication": "La date de la reprise est notée sur le frigo, et depuis, chaque biberon refusé pèse un peu plus lourd. Mieux vaut proposer la tétine du biberon plusieurs semaines avant, pour t'assurer que bébé l'accepte et lui laisser le temps de s'y habituer, sans pression. Une fois le premier biberon accepté, les suivants passent généralement bien¹. Ce qui se prépare aussi à l'avance, c'est l'organisation : une réserve de lait, une journée type, quelqu'un qui donne le biberon. Et poursuivre l'allaitement après la reprise reste tout à fait possible¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : poser le calendrier cette semaine",
         "etapes": [
-          "Compter à rebours : 3 à 4 semaines avant la date, c'est le confort ; une semaine, c'est déjà tendu.",
-          "Fixer un moment fixe par jour : toujours le même, court, une seule proposition et pas trois.",
-          "Le proposer redressé et sans le forcer : la tétine touche les lèvres, il ouvre la bouche lui-même.",
-          "Commencer à tirer un peu chaque jour : de petites quantités régulières valent mieux qu'une grosse séance.",
-          "Écrire la journée type : les heures de prise, les quantités, qui donne, à transmettre le jour venu."
+          "Compter à rebours : proposer le biberon dès plusieurs semaines avant la reprise, pour que bébé accepte la tétine ; la suite (tétées, tirage, lait) reste le choix de chaque maman.",
+          "Choisir un moment fixe par jour : toujours le même, court, une seule proposition.",
+          "Ne jamais le forcer : s'il refuse, on réessaie plus tard, et on ne l'oblige pas à finir¹.",
+          "Faire donner le biberon par quelqu'un d'autre que toi : le co-parent, un proche, celui ou celle qui le gardera.",
+          "Écrire la journée type : les heures de prise, les quantités conseillées par le pédiatre, qui donne, à transmettre le jour venu."
         ]
       },
       "geste_doux": {
@@ -76,35 +72,33 @@
         "couleur_texte": "#085041",
         "titre": "Hors du repas : constituer la réserve",
         "etapes": [
-          "Mains lavées, récipients propres : eau chaude et liquide vaisselle, rincés, séchés à l'air, sans stérilisation.",
+          "Mains lavées avant chaque tirage : c'est le premier geste d'hygiène¹.",
+          "Commencer par de petites réserves : environ 60 à 90 ml par portion, une fois la lactation installée, vers 1 mois¹.",
           "Étiqueter chaque contenant : la date du tirage, pour utiliser le plus ancien en premier.",
-          "Congeler en petites portions : on décongèle ce qui sera bu, et le lait décongelé ne se recongèle pas.",
-          "Réchauffer au bain-marie : jamais au micro-ondes, et on vérifie sur l'intérieur du poignet.",
-          "Rouler le biberon entre les paumes : à l'horizontale, pour mélanger sans faire de mousse."
+          "Réchauffer dans de l'eau tiède : quelques minutes, jusqu'à environ 37 °C, jamais au micro-ondes¹.",
+          "Mélanger en tournant doucement : sans secouer¹."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir les durées : 4 heures à température ambiante, 48 heures au réfrigérateur, 4 mois au congélateur.",
-        "Jeter ce qui est entamé : un biberon commencé ne se garde pas, et un lait réchauffé se boit dans la demi-heure.",
-        "Préserver les tétées que tu gardes : celles du matin et du soir tiennent souvent longtemps après la reprise.",
-        "En parler à la sage-femme ou à la PMI : elles connaissent le tire-lait, les droits au travail et le rythme à tenir."
+        "Retenir les durées : 4 heures à température ambiante, 48 heures au réfrigérateur, 4 mois au congélateur².",
+        "Jeter ce qui est entamé : le lait qu'il ne finit pas se jette après 1 heure¹.",
+        "Demander une ordonnance pour le tire-lait : la location est remboursée à 100 %, à renouveler lors des visites de suivi¹.",
+        "Connaître son droit : pendant un an après la naissance, tu peux allaiter ou tirer ton lait pendant les heures de travail, en deux pauses de 30 minutes¹."
       ],
-      "principe": "Une introduction réussie tient au temps qu'on lui donne, pas à la méthode qu'on emploie. Trois semaines d'essais tranquilles valent mieux que 3 jours de tentatives avant une date qui approche.",
+      "principe": "Un premier biberon accepté ouvre la voie aux suivants : la reprise se prépare par l'organisation, pas par la pression.",
       "erreurs_a_eviter": [
-        "Tout lancer la semaine d'avant : l'urgence se transmet au bébé, et le refus se durcit exactement quand il ne faut pas.",
-        "Constituer un gros stock d'un coup : la production s'ajuste mal et les congélations s'accumulent sans servir.",
-        "Recongeler du lait décongelé : la chaîne du froid est rompue, ce lait-là se jette.",
-        "Décider seule de tout arrêter parce que ça résiste : le sevrage se décide à froid, jamais dans la panique d'un mois de reprise."
+        "Tout stocker d'un coup : le stock se construit en petites portions, au fil des jours¹.",
+        "Recongeler du lait décongelé : ce lait-là se jette¹.",
+        "Décider seule de tout arrêter parce que ça résiste : l'allaitement peut se poursuivre après la reprise¹."
       ],
       "consulter_si": "Consulter si : bébé refuse toute prise pendant plusieurs heures et mouille peu ses couches, s'il perd du poids, s'il tousse ou s'étrangle pendant les prises, si tes seins deviennent douloureux, durs ou rouges pendant que tu tires, ou si la reprise te met dans une détresse que tu n'arrives pas à poser → sage-femme, consultante en lactation IBCLC, PMI ou médecin traitant.",
-      "source": "Source : recueil et conservation du lait maternel, 4 heures à température ambiante, 48 heures au réfrigérateur, 4 mois au congélateur, 1000-premiers-jours.fr ; réchauffage au bain-marie et biberon entamé à jeter, Assurance Maladie, ameli.fr."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Allaiter et travailler : quelle organisation ? » ; ² recueil et conservation du lait maternel, 1000-premiers-jours.fr (Santé publique France)."
     },
     {
       "categorie": "alim",
       "situation": "La faim permanente / Il semble avoir faim en continu",
       "titre": "Vraie faim ou besoin de téter",
-      "explication": "Il vient de boire, il repart au sein 10 minutes après, il s'endort dessus et se réveille dès qu'on le pose. Deux choses se mélangent ici, et elles n'appellent pas la même réponse. La première est une poussée : les besoins montent quelques jours, la demande monte avec, et la production suit. La seconde est le besoin de succion, qui est réel et qui n'a rien à voir avec la faim : téter apaise, et beaucoup de bébés en ont besoin bien au-delà de ce qu'ils avalent.",
-      "ancrage": "Tu n'as rien à trancher aujourd'hui. Regarder ce qu'il fait au sein te dira lequel des deux besoins il exprime, et la réponse n'est pas la même.",
+      "explication": "Il vient de boire, il repart au sein 10 minutes après, il s'endort dessus et se réveille dès qu'on le pose. Deux choses se mélangent ici. Lors des poussées de croissance, bébé boit plus souvent, le jour et la nuit, parfois toutes les heures¹ : ces tétées fréquentes augmentent la production de lait, c'est une étape passagère mais intense¹. L'autre besoin est le besoin de téter : l'allaitement ne sert pas qu'à nourrir, il réconforte aussi, et cela ne crée pas de mauvaises habitudes¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -122,33 +116,30 @@
         "couleur_texte": "#085041",
         "titre": "Répondre au besoin de succion",
         "etapes": [
-          "Ton doigt, ongle court et propre : pulpe vers le palais, il tète et s'apaise sans avaler d'air.",
           "Le portage contre toi : la position verticale et le mouvement remplacent souvent la succion.",
-          "Une pression ferme dans le dos : ta main à plat, immobile, entre les omoplates.",
-          "La tétine si elle te convient : l'allaitement est installé à 2 mois, c'est une option et pas une faute."
+          "Du contact peau à peau : quelques minutes, sans le remuer.",
+          "La tétine en dernier recours : elle se réserve aux moments où rien d'autre ne l'apaise, et se supprime progressivement vers 3 mois²."
         ]
       },
       "pour_aller_plus_loin": [
-        "Compter en jours : une phase de croissance dure en général 2 à 4 jours, rarement plus d'une semaine.",
-        "Noter la date de début : voir « 3 jours » plutôt que « depuis toujours » change complètement ce qu'on ressent.",
-        "Vérifier les repères objectifs : couches, déglutitions et courbe restent bons pendant une poussée."
+        "Accepter les tétées groupées : le soir surtout, c'est fréquent. Tes seins plus souples ne veulent pas dire moins de lait¹.",
+        "Demander de l'aide aux proches : pendant cette période intense, repas et courses font gagner du temps¹.",
+        "Vérifier les repères objectifs : une pesée et une observation de tétée par un professionnel tranchent mieux que le ressenti."
       ],
-      "principe": "Téter et se nourrir sont deux besoins différents, et le second n'annule pas le premier. Un bébé qui cherche à téter sans avaler ne réclame pas du lait : il réclame du calme.",
+      "principe": "Téter et se nourrir sont deux besoins différents, et le second n'annule pas le premier.",
       "erreurs_a_eviter": [
-        "Conclure au manque parce qu'il réclame : la demande n'a jamais mesuré la production.",
-        "Ajouter un biberon dans l'urgence : donné sans avis, il réduit la stimulation au moment où elle compte le plus.",
-        "Espacer les prises pour rétablir un rythme : cela freine exactement l'ajustement qui est en cours.",
-        "Refuser toute tétée de réconfort : la succion apaise, et un bébé apaisé finit par réclamer moins."
+        "Conclure au manque de lait parce qu'il réclame : les tétées plus rapprochées font monter la production¹.",
+        "Ajouter un biberon dans l'urgence : sans avis, cela réduit la stimulation au moment où elle compte le plus.",
+        "Refuser toute tétée de réconfort : le sein sert aussi à réconforter¹."
       ],
       "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, s'il mouille très peu ses couches, si tu dois le réveiller pour les prises, s'il paraît insatisfait après chaque tétée depuis plus d'une semaine, ou si les tétées sont douloureuses → sage-femme, consultante en lactation IBCLC, PMI ou pédiatre, pour une pesée et une observation de tétée.",
-      "source": "Source : besoin de succion et phases de croissance du nourrisson, repères pédiatriques mpedia.fr (AFPA) ; allaitement maternel, mise en œuvre et poursuite, Haute Autorité de Santé."
+      "source": "Source : ¹ INSPQ (Québec), « Fréquence et durée des tétées » ; ² sante.fr, mpedia (AFPA), « Pleurs de mon enfant, les comprendre et les calmer » (2025)."
     },
     {
       "categorie": "alim",
       "situation": "Le tirage du lait / Je ne sais pas comment m'organiser",
       "titre": "Un stock sans pression",
-      "explication": "Tu as ouvert le carton du tire-lait hier soir, tu as regardé les pièces sur la table, et tu as refermé. Tirer son lait est une organisation, pas une performance. Beaucoup de mères s'angoissent d'un stock jugé insuffisant, alors que les besoins réels sont souvent surestimés. Les repères sont simples : tirer régulièrement, à des moments fixes, en complément des tétées, et respecter des règles de conservation strictes. C'est un aliment, il se manipule comme tel.",
-      "ancrage": "Tu n'as rien à prouver, ni un stock à constituer pour rassurer les autres. C'est une facilité d'organisation, pas une épreuve de plus.",
+      "explication": "Tu as ouvert le carton du tire-lait hier soir, tu as regardé les pièces sur la table, et tu as refermé. Tirer son lait est une organisation, pas une performance. Les repères sont simples : se laver les mains avant chaque tirage, utiliser un tire-lait électrique double si possible, tirer à des moments fixes, et respecter des règles de conservation strictes¹. C'est un aliment, il se manipule comme tel.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -166,45 +157,43 @@
         "couleur_texte": "#085041",
         "titre": "Tirer sans se crisper",
         "etapes": [
-          "Un moment fixe : le matin, souvent plus productif, ou après une tétée.",
-          "S'installer au calme : quelques respirations lentes avant de commencer, la tension freine l'éjection.",
-          "Penser à bébé : sa photo, son odeur, un vêtement à lui, aident souvent le lait à venir.",
-          "Réchauffer avant : une compresse tiède sur le sein quelques minutes.",
+          "Un moment fixe : après une tétée, ou quand tu as le plus de lait.",
+          "S'installer au calme : quelques respirations lentes avant de commencer.",
+          "Penser à bébé : sa photo, son odeur, un vêtement à lui.",
+          "Faire une pause si le lait ne coule plus : après 10 minutes sans lait, déclencher le réflexe d'éjection à la main ou passer en mode stimulation¹.",
           "S'arrêter sans culpabilité : une séance peu productive n'annonce rien du tout."
         ]
       },
       "pour_aller_plus_loin": [
-        "Dimensionner le stock avec un professionnel : consultante en lactation (IBCLC), sage-femme ou PMI. Les quantités nécessaires sont souvent surestimées.",
-        "Se renseigner sur le tire-lait : il peut être pris en charge après avis d'un médecin, en pharmacie ou en location.",
-        "Organiser le trajet et le lieu de travail : un sac isotherme avec un pack de froid pour le transport, et des dispositions existent pour tirer son lait sur place, à voir avec la médecine du travail.",
+        "Dimensionner le stock avec un professionnel : consultante en lactation (IBCLC), sage-femme ou PMI.",
+        "Demander une ordonnance pour le tire-lait : maternité, médecin, gynécologue ou sage-femme. La location est remboursée à 100 %¹.",
+        "Organiser le transport : un sac isotherme avec des pains de froid, le lait ne devant pas dépasser 15 °C¹.",
         "Accepter le mixte : un allaitement partiel est un allaitement. Il n'y a rien à justifier."
       ],
-      "principe": "Le lait maternel est un aliment avant d'être un symbole : la chaîne du froid et les durées de conservation ne se négocient pas. Le reste, quantité, fréquence, taille du stock, s'ajuste à ton organisation.",
+      "principe": "Le lait maternel est un aliment avant d'être un symbole : la chaîne du froid et les durées de conservation ne se négocient pas.",
       "erreurs_a_eviter": [
-        "Recongeler un lait décongelé : la chaîne du froid est rompue, ce lait-là se jette.",
-        "Réchauffer le lait au micro-ondes : chauffage inégal et risque de brûlure ; on réchauffe au bain-marie tiède.",
-        "Conserver un biberon entamé pour plus tard : un biberon commencé se jette après la prise.",
-        "Se juger sur la quantité tirée : elle ne reflète pas ta production réelle au sein."
+        "Recongeler un lait décongelé : ce lait-là se jette¹.",
+        "Réchauffer le lait au micro-ondes : chauffage inégal et risque de brûlure¹.",
+        "Conserver un biberon entamé pour plus tard : le lait non fini se jette après 1 heure¹."
       ],
       "consulter_si": "Consulter si : ta production chute brutalement, si un sein devient rouge, dur et douloureux avec de la fièvre, si tu ressens des douleurs pendant le tirage, ou si bébé ne prend pas de poids avec le lait tiré → sage-femme, consultante en lactation (IBCLC), PMI ou médecin. En cas de doute sur la conservation d'un lait, ne pas le donner.",
-      "source": "Source : mpedia.fr (Association Française de Pédiatrie Ambulatoire), d'après les repères de l'Anses, tirer et conserver son lait."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Allaiter et travailler : quelle organisation ? » ; ² mpedia.fr (AFPA), d'après les repères de l'Anses, tirer et conserver son lait."
     },
     {
       "categorie": "alim",
       "situation": "Le doute sur les quantités / Il me semble boire moins",
       "titre": "Respecter le moment où il s'arrête",
-      "explication": "Il en laisse 30 ml, tu reposes le biberon, et la question tourne dans ta tête jusqu'à la prise suivante. Au biberon la quantité se voit, et c'est précisément ce qui rend le doute envahissant. Son appétit varie d'une prise à l'autre et d'un jour à l'autre, exactement comme le tien. Il dispose déjà d'un signal fiable pour dire qu'il a assez, et il l'exprime clairement : il lâche la tétine, tourne la tête, se détend. Forcer les dernières gorgées lui apprend à passer outre ce signal, et c'est une habitude qui se garde longtemps.",
-      "ancrage": "Un biberon non terminé n'est pas un repas raté. Ton bébé sait s'arrêter quand il a assez, et ce signal-là vaut la peine d'être protégé.",
+      "explication": "Il en laisse 30 ml, tu reposes le biberon, et la question tourne dans ta tête jusqu'à la prise suivante. Le nombre et le volume des biberons varient d'un jour à l'autre, même chez un même enfant : on respecte son appétit et on ne le force jamais à terminer¹. Il te le dit par ses gestes².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : pendant la prise",
         "etapes": [
-          "Repérer ses signes de fin : il lâche, tourne la tête, ouvre les mains, son corps se relâche.",
+          "Repérer ses signes de fin : il lâche la tétine, avale moins, tourne la tête, son corps se relâche².",
           "S'arrêter là : le biberon part, même s'il en reste, et sans commentaire.",
           "Faire une pause plutôt qu'insister : le redresser, proposer le rot, puis reproposer une fois.",
           "Regarder la journée entière : ce qu'il n'a pas pris à 10h, il le prend souvent à 13h.",
-          "Ne pas garder le reste : un biberon entamé ne se conserve pas pour la prise suivante."
+          "Ne pas garder le reste : un biberon préparé ne se garde pas plus d'une heure, on jette la fin¹."
         ]
       },
       "geste_doux": {
@@ -215,25 +204,22 @@
           "Le redresser bien droit : semi-assis contre toi, biberon presque à l'horizontale.",
           "Le laisser mener : c'est lui qui donne le rythme, les pauses, et le moment de reprendre.",
           "Le regarder plutôt que le biberon : les yeux sur son visage, la main libre contre son dos.",
-          "Une pièce calme : sans écran ni agitation, un bébé sollicité boit moins bien.",
           "Terminer vertical contre toi : quelques minutes sans stimulation avant de le reposer."
         ]
       },
       "pour_aller_plus_loin": [
-        "Vérifier la tétine : un débit trop lent le fatigue, un débit trop rapide le fait s'arrêter en s'étranglant.",
-        "Servir à température du corps : réchauffé au bain-marie, jamais au micro-ondes, qui chauffe de façon inégale.",
-        "Rouler le biberon entre les paumes : à l'horizontale, la poudre se dissout sans faire de mousse à avaler.",
+        "Bien préparer le biberon : doses rases, poudre non tassée, et on agite pour éviter les grumeaux¹.",
+        "Le servir tiède ou à température ambiante : s'il ne peut pas être réchauffé, il peut être bu ainsi¹.",
         "Demander des repères au professionnel : le pédiatre ou la PMI les adaptent à son poids, mieux qu'un tableau trouvé en ligne."
       ],
-      "principe": "Un enfant qui s'arrête de lui-même a écouté son corps, et c'est exactement ce qu'on veut lui laisser faire. Le volume d'un biberon isolé est le moins fiable de tous les repères.",
+      "principe": "Un enfant qui s'arrête de lui-même a écouté son corps, et c'est exactement ce qu'on veut lui laisser faire. Le volume d'un biberon isolé est le moins fiable des repères.",
       "erreurs_a_eviter": [
-        "Insister jusqu'à la dernière goutte pour ne pas gâcher : c'est ainsi qu'un signal de satiété se désapprend.",
+        "Insister jusqu'à la dernière goutte pour ne pas gâcher : un bébé ne doit pas être forcé à finir son biberon¹.",
         "Modifier soi-même la dose ou la dilution : la préparation ne se change jamais sans avis médical.",
-        "Le distraire pour qu'il avale davantage : il boit sans percevoir ce qu'il prend ni quand il a assez.",
-        "Comparer ses quantités à celles d'un autre bébé : les besoins varient beaucoup au même poids."
+        "Comparer ses quantités à celles d'un autre bébé : chacun a son appétit."
       ],
       "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, si sa courbe casse, s'il mouille très peu ses couches, s'il refuse plusieurs prises consécutives, si tu dois le réveiller pour manger, ou s'il paraît anormalement mou → pédiatre, sage-femme ou PMI, sans attendre.",
-      "source": "Source : respecter l'appétit de l'enfant et ne pas forcer un biberon, repères pédiatriques mpedia.fr (AFPA) ; préparation du biberon, température et réchauffage, Assurance Maladie, ameli.fr."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Entre 0 et 4 mois, quels sont les besoins alimentaires de mon bébé ? » et « Comment préparer un biberon ? » ; ² signes de satiété, Santé publique Ottawa-Est (EOHU, Ontario), « Conseils pour nourrir au biberon » (source canadienne, la France ne détaille pas ces signes)."
     }
   ]
 }

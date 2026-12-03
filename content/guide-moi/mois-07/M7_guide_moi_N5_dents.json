@@ -12,18 +12,17 @@
       "categorie": "dents",
       "situation": "La première dent / Gencive gonflée, nuits agitées",
       "titre": "Soulager sans produit",
-      "explication": "La gencive est gonflée, tendue, blanchâtre au sommet : la dent va percer. Cette phase est réellement inconfortable. Ce qui soulage : le froid, la pression douce, la présence. Et pour tout ce qui s'applique ou se met dans sa bouche, la bonne personne à qui demander est le pharmacien.",
-      "ancrage": "Le froid et la pression soulagent ; pour tout produit, demande avant d'appliquer.",
+      "explication": "La gencive est gonflée, tendue, blanchâtre au sommet : la dent va percer. Cette phase est **réellement inconfortable**, avec parfois des nuits agitées. **Le froid, la pression douce et ta présence** soulagent¹. Pour tout ce qui s'applique ou se met dans sa bouche, tu demandes au pharmacien : les gels à anesthésique local, par exemple, sont à éviter, bébé risque de les avaler¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : soulager la percée",
         "etapes": [
-          "Un anneau de dentition réfrigéré : sorti du réfrigérateur, jamais du congélateur.",
-          "Un linge propre et frais : humidifié, à mordiller sous surveillance.",
-          "Une pression du doigt propre : quelques secondes sur la gencive, sans forcer.",
-          "Proposer des aliments frais : purée sortie du réfrigérateur, le froid soulage.",
-          "Accepter quelques nuits difficiles : cela passe."
+          "Un anneau de dentition réfrigéré : sorti du réfrigérateur¹, jamais du congélateur³.",
+          "Un linge propre et humide : tu frottes doucement sa gencive¹.",
+          "Une pression du doigt lavé : quelques secondes sur la gencive, sans forcer¹.",
+          "Rien de cru à croquer : fruits et légumes crus risquent de rester coincés dans la gorge¹.",
+          "Accepter quelques nuits difficiles : cela passe, garde le même rituel du coucher."
         ]
       },
       "geste_doux": {
@@ -37,35 +36,33 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Demander au pharmacien avant tout produit : gels, granules ou sirops, il connaît ce qui convient à son âge.",
-        "Commencer le brossage : dès la première dent, avec une brosse adaptée et un dentifrice fluoré au dosage indiqué par le professionnel.",
-        "Garder un rituel de coucher inchangé : la stabilité rassure pendant une phase inconfortable."
+        "Demander au pharmacien avant tout produit : gel, granules ou sirop, lui sait ce qui convient à son âge.",
+        "Commencer le brossage dès la première dent : deux fois par jour, par toi, avec une trace de dentifrice fluoré²."
       ],
-      "principe": "Le froid et la pression soulagent : pour tout le reste, le pharmacien.",
+      "principe": "Le froid et la pression soulagent. Pour tout le reste, le pharmacien.",
       "erreurs_a_eviter": [
         "Donner un antalgique de ta propre initiative : la dose et le produit se décident avec un professionnel.",
-        "Mettre un anneau de dentition au congélateur : le froid extrême brûle.",
-        "Attribuer une fièvre, une diarrhée ou des pleurs intenses aux dents : une autre cause reste à chercher."
+        "Mettre l'anneau au congélateur : il se met au réfrigérateur, pas au congélateur³.",
+        "Mettre de l'alcool ou un gel sur sa gencive de ta propre initiative : bébé risque de l'avaler¹, le pharmacien te dira quoi choisir.",
+        "Mettre sur le compte des dents une fièvre ou une diarrhée : un lien avec la dentition n'est pas prouvé, une autre cause reste à chercher¹."
       ],
-      "consulter_si": "Consulter si : bébé refuse de boire, a une gencive qui saigne beaucoup, des plaques blanches dans la bouche, ou une fièvre qui dure → pédiatre ou médecin traitant.",
-      "source": "Source : Santé.fr, « Poussée dentaire » ; UFSBD (Union française pour la santé bucco-dentaire), le brossage dès la première dent."
+      "consulter_si": "Consulter si : bébé refuse de boire, a une gencive qui saigne beaucoup, des plaques blanches dans la bouche, ou une fièvre ou une diarrhée qui dure → pédiatre ou médecin traitant.",
+      "source": "Source : ¹ gestes qui soulagent, gels, alcool et aliments crus à éviter, fièvre et diarrhée pas prouvées liées à la dentition, sante.fr, « Poussée dentaire » (Service public d'information en santé, 2024) ; ² brossage dès la première dent, deux fois par jour, par un adulte, avec une trace de dentifrice fluoré avant 2 ans, UFSBD (Union française pour la santé bucco-dentaire), fiche « Fluor » (2024) ; ³ anneau au réfrigérateur et non au congélateur, ARS Nouvelle-Aquitaine, « Prendre soin des dents de mon enfant 0-3 ans »."
     },
     {
       "categorie": "dents",
       "situation": "La morsure qui recommence / Il mord, puis me guette",
       "titre": "Une réaction neutre, toujours la même",
-      "explication": "À cinq mois, la morsure était une gencive qui cherchait un appui. À sept mois, les dents sont sorties et quelque chose s'ajoute : il a découvert que mordre déclenche une réaction spectaculaire, un sursaut, un cri, un visage. Désormais il regarde ce qui se passe. À partir de là, plus la réaction est expressive, plus le geste se répète. Ce qui casse la boucle n'est pas la fermeté, c'est la platitude : le même geste neutre, la même phrase courte, la même interruption brève, à chaque fois. C'est la prévisibilité qui rend la morsure inintéressante.",
-      "ancrage": "Il ne cherche pas à te faire mal, il cherche à voir ce qui arrive. Ce que tu retires, ce n'est pas ton attention, c'est le spectacle.",
+      "explication": "À 5 mois, la morsure était une gencive qui cherchait un appui. À 7 mois, les dents sont sorties et **il a découvert qu'une réaction spectaculaire suit** : un sursaut, un cri, un visage. Il regarde ce qui se passe. Plus la réaction est expressive, plus le geste se répète. Ce qui casse la boucle n'est pas la fermeté, c'est **la platitude** : le même geste neutre, une formule brève, une interruption identique.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : couper l'effet",
         "etapes": [
-          "Décrocher d'abord : un doigt propre dans le coin de sa bouche, sans tirer sur le sein.",
+          "Décrocher d'abord : un doigt propre dans le coin de sa bouche, sans tirer.",
           "Garder un visage neutre : ni cri, ni rire, ni grimace, c'est le point difficile.",
-          "Une phrase courte, toujours la même : « on ne mord pas », d'un ton plat.",
-          "Interrompre une trentaine de secondes : le reposer, regarder ailleurs, puis reproposer.",
-          "Recommencer à l'identique : c'est la répétition sans variation qui éteint le geste."
+          "Dire toujours la même phrase courte : « on ne mord pas », d'un ton plat.",
+          "Interrompre brièvement : le reposer, regarder ailleurs, puis reproposer."
         ]
       },
       "geste_doux": {
@@ -73,26 +70,23 @@
         "couleur_texte": "#085041",
         "titre": "Soulager la gencive autrement",
         "etapes": [
-          "Un anneau réfrigéré avant la tétée : une gencive soulagée mord moins.",
-          "Un linge propre et frais : humidifié, à mordiller sous surveillance.",
-          "Une pression du doigt propre sur la gencive : quelques secondes, avant la prise.",
-          "Nourrir avant les pleurs : un bébé calme mord moins qu'un bébé énervé.",
-          "S'arrêter s'il se détourne : il indique qu'il n'a plus faim."
+          "Un anneau frais, à distance du moment où il mord : un peu avant la tétée, jamais pendant, et jamais sorti du congélateur³.",
+          "Un linge propre et humide : tu frottes doucement sa gencive.",
+          "Une pression du doigt propre sur la gencive : quelques secondes, avant la prise."
         ]
       },
       "pour_aller_plus_loin": [
-        "Repérer le moment : la morsure arrive presque toujours en fin de tétée, quand il n'a plus faim.",
-        "Faire vérifier ta poitrine : une douleur ou une crevasse qui persiste se montre à une sage-femme, une consultante en lactation (IBCLC) ou la PMI.",
-        "Soulager la gencive à distance des tétées : un anneau frais, jamais sorti du congélateur, une dizaine de minutes avant."
+        "Repérer le moment : la morsure arrive souvent en fin de tétée, quand il n'a plus faim.",
+        "Faire vérifier ta poitrine : une douleur ou une crevasse qui persiste se montre à une sage-femme, une consultante en lactation (IBCLC) ou la PMI."
       ],
-      "principe": "Une réaction forte enseigne, une réaction plate n'enseigne rien, et c'est exactement ce qu'on veut ici. Un geste qui ne produit plus d'effet finit par s'éteindre de lui-même.",
+      "principe": "Une réaction forte alimente le geste, une réaction plate l'éteint.",
       "erreurs_a_eviter": [
-        "Réagir fort une fois sur deux : l'irrégularité entretient le geste bien plus que la sévérité.",
+        "Réagir fort une fois sur deux : l'irrégularité entretient le geste plus que la sévérité.",
         "Rire ou faire une grimace amusante : la morsure devient un jeu à refaire.",
         "Décider d'arrêter l'allaitement dans la semaine qui suit : cette décision se prend au calme, pas sous le coup de la douleur."
       ],
       "consulter_si": "Consulter si : ta poitrine reste douloureuse, si une crevasse saigne ou persiste, ou si tu as de la fièvre ou une zone rouge et dure → sage-femme, consultante en lactation (IBCLC) ou médecin.",
-      "source": "Source : Haute Autorité de Santé, « Allaitement maternel : mise en œuvre et poursuite dans les 6 premiers mois de vie de l'enfant »."
+      "source": "Source : ³ anneau au réfrigérateur et non au congélateur, ARS Nouvelle-Aquitaine, « Prendre soin des dents de mon enfant 0-3 ans »."
     }
   ]
 }

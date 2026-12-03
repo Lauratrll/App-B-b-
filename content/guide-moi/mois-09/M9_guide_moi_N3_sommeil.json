@@ -49,7 +49,8 @@
         "Glisser un coussin ou un cale-bébé pour le bloquer : ces objets sont un risque d'étouffement, et ils sont déconseillés.",
         "Changer le rituel du coucher pendant cette phase : il perd ses repères au moment où il en a le plus besoin."
       ],
-      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre ; appeler le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre ; appeler le 15 en cas de trouble respiratoire.",
+      "source": "Source : coucher sur le dos, à plat, sur un matelas ferme, sans oreiller, coussin, tour de lit ni doudou à proximité, sante.fr, « Le sommeil de bébé » et « Comment coucher votre bébé pour lui assurer confort et sécurité ? » (Santé publique France, 1000 premiers jours) ; matelas au cran le plus bas et barreaux conformes, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours)."
     },
     {
       "categorie": "sommeil",
@@ -94,13 +95,14 @@
         "Le nourrir automatiquement à cette heure : la faim se déplace et finit par le réveiller vraiment.",
         "Changer d'approche chaque matin : sans régularité, aucun réglage n'a le temps de produire un effet."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu sur l'ensemble des 24 heures et ne prend pas de poids, s'il est agité et inconsolable, difficile à réveiller, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; appeler le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé dort très peu sur l'ensemble des 24 heures et ne prend pas de poids, s'il est agité et inconsolable, difficile à réveiller, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; appeler le 15 en cas de trouble respiratoire.",
+      "source": null
     },
     {
       "categorie": "sommeil",
       "situation": "La sieste du matin refusée / Il l'a arrêtée d'un coup",
       "titre": "Décaler l'horaire, pas supprimer la sieste",
-      "explication": "Depuis quelques jours, il ne s'endort plus le matin : il joue, il babille, il se met debout. La conclusion qui vient à l'esprit est qu'il n'en a plus besoin. C'est presque toujours trop tôt : la sieste du matin disparaît en général bien plus tard, autour de quinze à dix-8 mois. Ce qui change à 9 mois, c'est le temps qu'il tient éveillé au réveil, qui s'allonge de quelques dizaines de minutes. Proposée à l'ancien horaire, la sieste tombe alors trop tôt, et un bébé qui n'a pas encore assez de fatigue ne s'endort pas.",
+      "explication": "Depuis quelques jours, il ne s'endort plus le matin : il joue, il babille, il se met debout. La conclusion qui vient à l'esprit est qu'il n'en a plus besoin. C'est presque toujours trop tôt : la sieste du matin disparaît en général bien plus tard, autour de 15 à 18 mois. Ce qui change à 9 mois, c'est le temps qu'il tient éveillé au réveil, qui s'allonge de quelques dizaines de minutes. Proposée à l'ancien horaire, la sieste tombe alors trop tôt, et un bébé qui n'a pas encore assez de fatigue ne s'endort pas.",
       "ancrage": "Un matin sans sieste transforme la journée entière, et il est tentant d'en tirer une conclusion définitive. Quelques jours de refus ne disent rien encore : c'est l'horaire qui se déplace, pas le besoin qui disparaît.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",

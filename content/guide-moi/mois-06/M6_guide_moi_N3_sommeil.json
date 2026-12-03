@@ -12,8 +12,7 @@
       "categorie": "sommeil",
       "situation": "La réorganisation des 6 mois / Ses nuits se défont",
       "titre": "Ce n'est pas un recul",
-      "explication": "Autour de 6 mois, le sommeil de ton bébé achève une réorganisation profonde : ses cycles se stabilisent dans une architecture proche de celle de l'adulte, avec de courts passages d'éveil entre chaque cycle. Le paradoxe est réel : plus le sommeil mûrit, plus les réveils deviennent visibles. Ce qui ressemble à un retour en arrière est en fait la dernière grande étape de mise en place. La durée de cette phase varie beaucoup d'un bébé à l'autre, quelques jours pour certains, plusieurs semaines pour d'autres.",
-      "ancrage": "Cette phase n'est la conséquence d'aucune erreur de ta part. À 6 mois de nuits coupées, beaucoup de parents ne se reconnaissent plus : plus irritables, à bout plus vite, parfois honteux de l'être. Tu n'as rien à réparer, tu as à traverser, et à te faire relayer pendant ce temps.",
+      "explication": "Ses nuits, qui s'étaient posées, se défont. Autour de 6 mois, ses cycles se stabilisent dans une architecture proche de celle de l'adulte, avec **de courts passages d'éveil entre chaque cycle**. Plus le sommeil mûrit, plus ces réveils deviennent visibles : ce qui ressemble à un retour en arrière est **une étape de mise en place**. Sa durée varie beaucoup, quelques jours pour certains, plusieurs semaines pour d'autres.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -21,7 +20,7 @@
         "etapes": [
           "Tenir le cadre : mêmes repères, mêmes horaires approximatifs, même rituel qu'avant.",
           "Intervenir par paliers : la voix d'abord, puis la main posée, le portage seulement si rien n'y fait.",
-          "Coucher un peu plus tôt : la sur-fatigue s'installe vite pendant cette phase et aggrave tout.",
+          "Coucher un peu plus tôt : la sur-fatigue s'installe vite et aggrave les réveils.",
           "Se relayer : chaque parent un bloc de sommeil continu, à tour de rôle."
         ]
       },
@@ -36,36 +35,34 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Arrêter les enquêtes : ni les dents, ni le lait, ni un changement de lessive n'expliquent cette phase, et chercher une cause coûte une énergie que tu n'as pas.",
-        "Alléger tout le reste : sur cette période, réduire les engagements au strict minimum.",
-        "Offrir beaucoup de mouvement le jour : les acquis moteurs se consolident au sol, et ce qui n'a pas été travaillé le jour se rejoue la nuit.",
-        "Prévenir l'entourage : dire clairement que la maison dort mal évite d'avoir à faire bonne figure en plus."
+        "Arrêter les enquêtes : chercher une cause coûte une énergie que tu n'as pas, et la phase passe quoi que tu trouves.",
+        "Alléger le reste : réduire les engagements au strict minimum le temps que ça passe.",
+        "Prévenir l'entourage : dire que la maison dort mal évite de faire bonne figure en plus."
       ],
-      "principe": "Ce qui ressemble à un recul est souvent le signe qu'une compétence se réorganise. Un cerveau qui apprend défait avant de refaire, et le sommeil n'échappe pas à cette règle.",
+      "principe": "Ce qui ressemble à un recul est souvent une compétence qui se réorganise. Un cerveau qui apprend défait avant de refaire, et le sommeil n'échappe pas à cette règle.",
       "erreurs_a_eviter": [
-        "Changer de méthode de sommeil en pleine phase : l'instabilité s'ajoute à l'instabilité, et plus rien n'est lisible.",
-        "Laisser pleurer seul un bébé de 6 mois pour rétablir les nuits : à cet âge il appelle sans pouvoir se réguler seul.",
-        "Repousser le coucher pour qu'il dorme mieux : la sur-fatigue augmente le nombre de réveils au lieu de le réduire.",
+        "Changer de méthode en pleine phase : l'instabilité s'ajoute à l'instabilité, et plus rien n'est lisible.",
+        "Le laisser pleurer seul pour rétablir les nuits : à cet âge il appelle sans pouvoir se réguler seul.",
+        "Repousser le coucher pour qu'il dorme mieux : la sur-fatigue multiplie les réveils.",
         "Conclure que tout ce que tu avais mis en place était faux : cette phase arrive quels que soient les choix des parents."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller pour les prises, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire. Et si l'épuisement te met en danger de perdre le contrôle : poser bébé sur le dos dans son lit, sortir de la pièce, appeler un proche ou Allo Parents Bébé (0 800 00 34 56)."
+      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, est agité et inconsolable en permanence, est difficile à réveiller pour les prises, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire. Et si l'épuisement te met en danger de perdre le contrôle : poser bébé sur le dos dans son lit, sortir de la pièce, appeler un proche ou Allo Parents Bébé (0 800 00 34 56)."
     },
     {
       "categorie": "sommeil",
       "situation": "Le blocage après retournement / Il se réveille coincé",
       "titre": "Le retour s'apprend en journée",
-      "explication": "Il se retourne sur le ventre pendant la nuit, ne sait pas encore revenir, et se réveille furieux. Son cerveau rejoue la nuit ce qu'il travaille le jour : c'est exactement ce qui doit se passer, et c'est le signe que l'acquisition est en cours. Le retournement dos-ventre arrive presque toujours avant le retour ventre-dos, et l'écart entre les deux dure quelques semaines. Pendant ce temps, il se retrouve dans une position qu'il a choisie sans savoir la quitter.",
-      "ancrage": "Ce n'est pas la nuit que cela se règle, c'est le jour. Chaque minute passée au sol le rapproche du moment où il saura revenir seul.",
+      "explication": "Il s'est retourné sur le ventre pendant la nuit, ne sait pas revenir, et se réveille furieux. Le retournement dos-ventre arrive presque toujours **avant** le retour ventre-dos, et l'écart dure quelques semaines. Son cerveau **rejoue la nuit ce qu'il travaille le jour** : c'est le signe que l'acquisition est en cours, et il se retrouve dans une position qu'il a choisie sans savoir la quitter.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : la nuit",
         "etapes": [
-          "Coucher sur le dos : systématiquement, à chaque mise au lit, tant qu'il ne se retourne pas seul.",
+          "Coucher sur le dos : à chaque mise au lit, tant qu'il ne se retourne pas seul.",
           "Le laisser dans la position qu'il a prise : s'il s'est retourné tout seul, il peut y rester.",
-          "Un lit totalement vide : sans doudou, sans couverture, sans coussin, sans tour de lit.",
+          "Un lit totalement vide : sans doudou, couverture, coussin ni tour de lit¹.",
           "Le rassurer sans le sortir du lit : la voix, puis une main posée.",
-          "Dormir en gigoteuse, les bras libres : dès qu'il cherche à se retourner, rien ne doit le retenir ni le couvrir."
+          "Gigoteuse, bras libres : rien ne doit le retenir quand il cherche à se retourner¹."
         ]
       },
       "geste_doux": {
@@ -79,36 +76,33 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Multiplier le temps sur le ventre : éveillé et surveillé, plusieurs fois par jour, c'est là que le retour s'entraîne.",
-        "Poser un objet sur le côté : à bonne distance, il donne envie de pivoter et transforme l'exercice en jeu.",
+        "Multiplier le temps sur le ventre, éveillé et surveillé : c'est là que le retour s'entraîne.",
+        "Poser un objet sur le côté, à bonne distance : il donne envie de pivoter et transforme l'exercice en jeu.",
         "Limiter transat, siège-coque et poussette : le mouvement libre se travaille au sol, pas sanglé.",
-        "Vérifier la chambre entre 18 et 20 °C : la surchauffe est un facteur de risque de mort inattendue du nourrisson."
+        "Vérifier la chambre entre 18 et 20 °C : la surchauffe est un facteur de risque de mort inattendue du nourrisson¹."
       ],
       "principe": "Une acquisition motrice ne s'arrête pas au coucher : le cerveau la rejoue la nuit jusqu'à ce qu'elle devienne automatique. C'est le temps au sol qui raccourcit ces nuits, pas la correction des positions.",
       "erreurs_a_eviter": [
-        "Ajouter un coussin, un cale-bébé ou un réducteur pour l'empêcher de se retourner : ces objets sont eux-mêmes un risque d'étouffement.",
-        "Passer la nuit à le remettre sur le dos : il se réveille à chaque manipulation et n'apprend rien de plus.",
-        "Réduire le temps au sol par peur de le fatiguer : c'est précisément l'entraînement qui manque pour sortir de la phase.",
-        "Garder un œil sur le babyphone toute la nuit : le parent ne dort plus, et le moindre bruit devient une intervention de plus."
+        "Ajouter un coussin, un cale-bébé ou un réducteur pour l'empêcher de se retourner : ces objets sont eux-mêmes un risque d'étouffement¹.",
+        "Passer la nuit à le remettre sur le dos : il se réveille à chaque manipulation et n'apprend rien de plus."
       ],
-      "consulter_si": "Consulter si : bébé ne se retourne pas du tout vers sept mois, ne se retourne que d'un seul côté, paraît anormalement mou ou raide, s'il présente des pauses respiratoires, ou si tu observes une asymétrie entre les deux côtés du corps → pédiatre ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide.",
-      "source": "Source : Santé publique France, le couchage sécurisé du nourrisson et la prévention de la mort inattendue du nourrisson."
+      "consulter_si": "Consulter si : bébé ne se retourne pas du tout vers 7 mois, ne se retourne que d'un seul côté, paraît anormalement mou ou raide, présente une asymétrie entre les deux côtés du corps, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide.",
+      "source": "Source : ¹ le couchage sécurisé du nourrisson et la prévention de la mort inattendue du nourrisson, Santé publique France."
     },
     {
       "categorie": "sommeil",
       "situation": "Le réveil d'avant l'aube / Il se réveille à 5h, affamé",
       "titre": "Faim réelle ou habitude installée",
-      "explication": "Il se réveille à 5h, réclame, boit, et se rendort. Puis cela devient tous les jours. Le sommeil de fin de nuit est le plus léger de tous : les phases profondes sont derrière, le corps est proche de son heure de réveil, et le moindre appui extérieur suffit à ancrer un repère. Une vraie faim se voit : il boit une prise complète, activement, avec des déglutitions régulières, et se rendort repu. Un rendormissement, c'est autre chose : il tète quelques minutes et s'endort avant d'avoir vraiment bu.",
-      "ancrage": "Un réveil à 5h n'est pas toujours une faim. Tu peux prendre 30 secondes pour regarder comment il boit avant de décider quoi que ce soit.",
+      "explication": "Il se réveille à 5h, réclame, boit, se rendort. Puis cela devient quotidien. **Le sommeil de fin de nuit est le plus léger** : les phases profondes sont derrière, le corps est proche de son heure de réveil, et le moindre appui suffit à ancrer un repère. Une vraie faim se voit : **il boit une prise complète, avec des déglutitions régulières**, et se rendort repu. Un rendormissement, c'est autre chose : quelques succions, et il s'endort avant d'avoir bu.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : distinguer",
         "etapes": [
           "Attendre 1 à 2 minutes : certains réveils de fin de nuit se referment seuls.",
-          "Observer la prise : s'il avale vraiment, on entend la déglutition et la tétée s'installe.",
-          "Repérer le rendormissement : quelques succions puis les yeux qui se ferment avant d'avoir bu.",
-          "Garder la pénombre : lumière éteinte et voix chuchotée du début à la fin.",
+          "Observer la prise : s'il avale vraiment, on entend la déglutition.",
+          "Repérer le rendormissement : quelques succions, puis les yeux qui se ferment avant d'avoir bu.",
+          "Garder la pénombre : lumière éteinte, voix chuchotée du début à la fin.",
           "Intervenir par paliers : la voix, la main posée, puis la prise seulement si la faim est réelle."
         ]
       },
@@ -117,43 +111,41 @@
         "couleur_texte": "#085041",
         "titre": "Accompagner sans sortir du lit",
         "etapes": [
-          "Rester à hauteur du lit : sans le prendre, sans allumer, sans parler fort.",
+          "Rester à hauteur du lit : sans le prendre, sans allumer.",
           "Main posée sur son torse : immobile, jusqu'à ce que sa respiration se pose.",
-          "Ta voix, très bas : toujours la même phrase courte, répétée sur le même ton.",
-          "Retirer les mains progressivement : d'abord l'une, puis l'autre, sans geste brusque."
+          "Ta voix, très bas : toujours la même phrase courte, sur le même ton.",
+          "Retirer les mains progressivement : d'abord l'une, puis l'autre."
         ]
       },
       "pour_aller_plus_loin": [
         "Assombrir la chambre : la lumière du petit matin réveille et empêche de se rendormir.",
         "Garder l'heure du petit-déjeuner : l'avancer déplace le réveil au lieu de le supprimer.",
-        "Y aller par petits pas : une habitude se défait sur plusieurs semaines, en restant présent à chaque étape.",
-        "Vérifier la fin de journée : un dernier repas trop précoce peut réellement réveiller à l'aube, la diversification en revanche ne fait pas dormir."
+        "Y aller par petits pas : une habitude se défait sur plusieurs semaines.",
+        "Vérifier la fin de journée : un dernier repas trop précoce peut réveiller à l'aube."
       ],
-      "principe": "Un corps retient l'heure à laquelle on le nourrit. Quelques nuits au même horaire suffisent à créer une habitude, et une habitude se tient toute seule, même quand l'estomac n'a rien demandé.",
+      "principe": "Un corps retient l'heure à laquelle on le nourrit. Quelques nuits au même horaire suffisent à créer une habitude, qui se tient toute seule, même quand l'estomac n'a rien demandé.",
       "erreurs_a_eviter": [
-        "Nourrir systématiquement à chaque réveil avant l'aube : l'habitude s'installe en quelques nuits, et elle survit longtemps au besoin qui l'a créée.",
-        "Laisser pleurer seul pour casser l'habitude : la fin de nuit est le moment où il a le moins de ressources pour se réguler.",
+        "Nourrir à chaque réveil avant l'aube : l'habitude s'installe en quelques nuits et survit longtemps au besoin qui l'a créée.",
         "Allumer la lumière ou commencer la journée à 5h : le corps enregistre cette heure comme celle du lever.",
-        "Diversifier davantage en espérant faire dormir : les solides ne prolongent pas les nuits, et ils réduisent l'appétit de lait."
+        "Diversifier davantage en espérant faire dormir : les solides ne prolongent pas les nuits et réduisent l'appétit de lait."
       ],
-      "consulter_si": "Consulter si : bébé se réveille en hurlant de façon inconsolable, présente de la fièvre, refuse de boire, ne prend pas de poids, si sa courbe casse, ou s'il présente des pauses respiratoires ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé se réveille en hurlant de façon inconsolable, a de la fièvre, refuse de boire, ne prend pas de poids, si sa courbe casse, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
     },
     {
       "categorie": "sommeil",
       "situation": "Le passage à deux siestes / Ses éveils s'allongent",
       "titre": "Réajuster sans supprimer",
-      "explication": "La dernière des trois siestes ne tient plus : elle est refusée, ou elle décale le coucher, ou elle s'effondre au bout de 20 minutes. Vers 6 mois, beaucoup de bébés font encore 3 siestes ; le passage à 2 siestes arrive le plus souvent vers 7 ou 8 mois, chez certains plus tard, et parfois un peu avant. C'est le signe que ses fenêtres d'éveil s'allongent, elles atteignent souvent 2 à 3 heures à cet âge. La transition s'étale sur plusieurs semaines, et elle avance rarement en ligne droite : certains jours il aura encore besoin de trois siestes, d'autres de deux, selon sa nuit et selon ce qu'il a dépensé.",
-      "ancrage": "Tu n'as pas à trancher entre deux et trois siestes. Tu peux suivre ce que son corps demande, jour après jour, sans figer de règle.",
+      "explication": "La dernière sieste est refusée, ou elle décale le coucher, ou elle s'effondre au bout de 20 minutes. À 6 mois, **souvent 3 siestes par jour** : la troisième, celle de fin d'après-midi, commence à résister, et le passage à 2 siestes se fait **le plus souvent vers 7-8 mois, chez certains un peu plus tard**. Ses fenêtres d'éveil s'allongent, autour de 2 à 3 heures. Cela avance rarement en ligne droite : certains jours il aura besoin de trois siestes, d'autres de deux, selon sa nuit et ce qu'il a dépensé.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : ajuster progressivement",
+        "titre": "Action immédiate : repérer avant de changer",
         "etapes": [
-          "Observer les signes de fatigue : regard qui se perd, mouvements plus lents, avant les bâillements francs.",
+          "Regarder plusieurs jours de suite : il refuse la troisième sieste sereinement, n'a pas l'air fatigué à ce moment-là, tient jusqu'au coucher sans s'effondrer, et ses nuits restent bonnes. Un seul signe ne suffit pas.",
+          "Observer ses signaux de fatigue : regard qui se perd, mouvements plus lents, intérêt pour ses jouets qui tombe, avant les bâillements francs.",
           "Allonger un peu la fenêtre d'éveil : 15 à 20 minutes de plus, progressivement.",
-          "Décaler la première sieste : la reculer légèrement décale tout le reste de la journée.",
-          "Garder la troisième sieste les jours de fatigue : la transition n'est pas linéaire.",
-          "Avancer le coucher du soir : pendant la transition, un coucher plus tôt amortit la dette."
+          "Garder la troisième sieste les jours de fatigue : un refus irrégulier avec de la fatigue en fin de journée ne veut pas dire qu'il est prêt.",
+          "Avancer le coucher du soir : pendant l'adaptation, c'est normal et ça ne dure pas."
         ]
       },
       "geste_doux": {
@@ -168,18 +160,17 @@
       },
       "pour_aller_plus_loin": [
         "Revenir à trois siestes si les nuits se dégradent : ce n'est pas un échec, c'était peut-être un peu tôt.",
-        "Sortir le matin : la lumière du jour cale l'horloge interne mieux que n'importe quel horaire.",
-        "Recalibrer régulièrement : les fenêtres d'éveil continueront de s'allonger tout au long de l'année.",
+        "Sortir chaque jour, à heure de lever à peu près régulière : la lumière du jour entretient son rythme.",
         "Prévenir le mode de garde : une transition suivie de la même façon à la maison et chez la nounou avance plus sereinement."
       ],
-      "principe": "Le rythme d'un bébé se lit sur sa fatigue, pas sur l'horloge. Une sieste disparaît quand elle n'est plus prise, jamais parce que l'âge dit qu'elle devrait disparaître.",
+      "principe": "Le rythme d'un bébé se lit sur sa fatigue, pas sur l'horloge. Une sieste disparaît quand elle n'est plus prise, jamais parce que l'âge dit qu'elle devrait.",
       "erreurs_a_eviter": [
         "Supprimer une sieste d'un coup : la dette de sommeil se paie la nuit suivante, en réveils multiples.",
-        "Repousser le coucher parce qu'il a moins dormi : la sur-fatigue rend l'endormissement plus difficile, pas plus facile.",
+        "Repousser le coucher parce qu'il a moins dormi : la sur-fatigue rend l'endormissement plus difficile.",
         "Réveiller bébé pour forcer un rythme : le rythme suit la maturation, il ne se décrète pas.",
         "Juger la transition sur 3 jours : elle se lit sur plusieurs semaines, avec des allers-retours."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable, s'il est difficile à réveiller, ou s'il présente des pauses respiratoires → pédiatre ou PMI ; le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, est agité et inconsolable, est difficile à réveiller, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
     }
   ]
 }

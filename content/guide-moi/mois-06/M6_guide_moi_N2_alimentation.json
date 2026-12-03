@@ -12,18 +12,17 @@
       "categorie": "alim",
       "situation": "La cuillère repoussée / Il la repousse avec la langue",
       "titre": "Réflexe ou vrai refus",
-      "explication": "Tu approches la cuillère, il tourne la tête, il pousse la nourriture hors de sa bouche avec la langue. Ce n'est pas forcément un refus : le réflexe qui chasse tout corps étranger hors de la bouche s'éteint à peine à cet âge. Sa langue fait ce qu'elle a fait pendant 6 mois, elle repousse. Cela ne dit rien de son goût ni de sa maturité. Comme le reste de son corps, sa bouche apprend par répétition, et la fourchette est large d'un bébé à l'autre.",
-      "ancrage": "Repousser la cuillère n'est pas dire non : c'est une langue qui n'a pas encore appris. Tu peux proposer aujourd'hui, et reproposer demain, sans que rien ne se joue.",
+      "explication": "Tu approches la cuillère, il tourne la tête et pousse la nourriture hors de sa bouche avec la langue. Un bébé qui ferme la bouche ou repousse la cuillère dit souvent **qu'il n'a plus faim**, ou que ce n'est pas le moment¹. Chez beaucoup de bébés, **la langue repousse aussi par réflexe** ce qui touche l'avant de la bouche, et cela s'estompe avec les semaines. Cela ne dit rien de ses goûts : **une bouche apprend par répétition**².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le repas d'aujourd'hui",
         "etapes": [
-          "Bébé bien redressé : assis, tronc droit, jamais allongé ni à demi-couché.",
-          "Lui donner une cuillère à lui : il la tient pendant que tu proposes la tienne. C'est en la portant seul à la bouche qu'il apprend le plus vite.",
-          "Déposer et ressortir tout de suite : sur le bout de la langue, sans attendre qu'il avale.",
-          "Ramasser ce qui revient et reproposer : la moitié finit sur le menton, c'est la règle des premiers repas.",
-          "Terminer par le lait : à 6 mois, c'est encore lui le vrai repas, et on ne le raccourcit pas."
+          "Le redresser : assis, tronc droit, jamais allongé ni à demi-couché¹.",
+          "Lui donner une cuillère à lui : il la tient pendant que tu proposes la tienne.",
+          "Déposer sur le bout de la langue : une très petite quantité, sans l'enfoncer au fond de la bouche.",
+          "Ramasser ce qui revient et reproposer : une partie finit sur le menton, c'est la règle des premiers repas.",
+          "S'arrêter s'il ferme la bouche : tu retires la cuillère et tu reproposeras au repas suivant."
         ]
       },
       "geste_doux": {
@@ -31,181 +30,158 @@
         "couleur_texte": "#085041",
         "titre": "Hors du repas : entraîner sa bouche",
         "etapes": [
-          "Le laisser tout porter à sa bouche : jouets, mains, linge propre. C'est cela qui fait reculer le réflexe, bien plus que les repas.",
-          "Une cuillère à lui en dehors des repas : il la tient, la mordille, la retourne, et elle cesse d'être un objet étranger.",
-          "Lui laisser lécher ton doigt propre : un peu de purée dessus, il découvre le goût sans qu'on lui pousse rien dans la bouche.",
+          "Le laisser tout porter à sa bouche : jouets, mains, linge propre.",
+          "Une cuillère à lui en dehors des repas : il la tient, la mordille, la retourne, elle cesse d'être un objet étranger.",
           "Manger devant lui : il apprend d'abord en regardant une bouche s'ouvrir, se fermer et mâcher."
         ]
       },
       "pour_aller_plus_loin": [
-        "Compter en semaines : de nombreuses propositions sont souvent nécessaires avant qu'un aliment soit accepté.",
-        "Garder les textures lisses pour l'instant : les morceaux ont leur propre calendrier, et il ne commence pas ce mois-ci.",
-        "Laisser l'appétit décider : c'est lui qui donne la quantité, la pression au repas est ce qui installe le plus durablement les difficultés alimentaires.",
-        "Garder le lait au centre : à 6 mois, la diversification s'ajoute au lait, elle ne le remplace pas."
+        "Compter en repas : un aliment refusé se repropose plusieurs fois, sans insister².",
+        "Garder des purées très lisses de 4 à 6 mois : les préparations plus épaisses viennent ensuite¹."
       ],
-      "principe": "Une compétence de bouche s'installe par exposition répétée, pas par insistance : une bouche apprend un goût comme des oreilles apprennent une chanson. Chaque cuillère proposée compte, même celle qu'il repousse.",
+      "principe": "Une bouche apprend un goût par exposition répétée, pas par insistance. Chaque cuillère proposée compte, même celle qu'il repousse.",
       "erreurs_a_eviter": [
-        "Insister, distraire ou négocier pour faire passer une cuillerée : le repas devient un enjeu, et l'enjeu se retourne contre l'appétit.",
-        "Nourrir bébé allongé ou à demi-couché : la position augmente nettement le risque de fausse route.",
-        "Conclure qu'il n'aime pas après deux ou trois essais : le goût se construit sur des dizaines d'expositions.",
-        "Augmenter les quantités pour rattraper un repas raté : l'estomac d'un bébé de 6 mois est très petit."
+        "Insister, distraire ou négocier pour faire passer une cuillerée : le repas devient un enjeu, et l'enjeu se retourne contre l'appétit².",
+        "Conclure qu'il n'aime pas après deux ou trois essais : un aliment demande souvent plusieurs repas avant d'être accepté².",
+        "Compenser un repas raté au suivant : il n'existe pas de quantité idéale, l'appétit varie selon les jours¹."
       ],
-      "consulter_si": "Consulter si : bébé refuse toute cuillère depuis plusieurs semaines, s'il ne prend pas de poids, si sa courbe casse, s'il vomit de façon répétée, ou si tu as un doute sur le démarrage de la diversification → pédiatre, médecin traitant ou PMI. En cas d'étouffement : appeler le 15.",
-      "source": "Source : ameli.fr (Assurance Maladie), la diversification alimentaire : quand et comment commencer."
+      "consulter_si": "Consulter si : bébé refuse toute cuillère depuis plusieurs semaines, ne prend pas de poids, a une courbe qui casse, vomit de façon répétée, ou si tu as un doute sur le démarrage de la diversification → pédiatre, médecin traitant ou PMI. En cas d'étouffement : appeler le 15.",
+      "source": "Source : ¹ diversification entre 4 et 6 mois, textures lisses puis épaisses, lait aliment principal, tétées à la demande, position assise et surveillance, aliments à risque d'obstruction, allergènes dès le début, sante.fr, « Diversification alimentaire du bébé : le guide complet » ; ² refus d'un aliment, nombre de propositions, ne pas forcer à finir, sante.fr, « Le goût, ça s'apprend tôt ! » (mpedia)."
     },
     {
       "categorie": "alim",
       "situation": "Le haut-le-cœur / Il tousse et recrache les morceaux",
       "titre": "Le distinguer de l'étouffement",
-      "explication": "Il a toussé, ses yeux ont larmoyé, il a tout recraché, et tu t'es levée d'un bond. Deux situations très proches appellent des réactions opposées, et c'est ce qui rend ce moment délicat. Le haut-le-cœur est un réflexe de protection : bébé tousse, fait du bruit, ses yeux larmoient, il recrache. Son corps fait exactement ce qui le protège. L'étouffement, lui, est silencieux : pas de toux, aucun son, la respiration s'arrête, la couleur change. Chez le tout-petit, ce réflexe nauséeux se déclenche très en avant sur la langue, ce qui le rend fréquent et impressionnant au début.",
-      "ancrage": "S'il tousse et fait du bruit, il se protège, tu peux rester où tu es. S'il est silencieux et change de couleur, c'est une urgence : le 15, immédiatement.",
+      "explication": "Une cuillère, une nouvelle texture, et il grimace, a un haut-le-cœur, recrache. Ce n'est pas un étouffement : c'est **un rejet**, comme un dégoût de la bouche devant une texture ou un goût qu'elle ne connaît pas encore. Les textures granuleuses ou collantes, les saveurs acides ou amères sont souvent les plus difficiles à faire accepter¹. Cela ne dit pas qu'il n'aimera jamais : **une petite grimace n'empêche pas de refaire un essai**², et ce qui passe mal aujourd'hui passe souvent après quelques propositions¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : reconnaître, puis agir",
+        "titre": "Action immédiate : accueillir le rejet",
         "etapes": [
-          "S'il fait du bruit : il gère seul. On reste calme à côté, sans le tapoter ni approcher les doigts de sa bouche.",
-          "S'il devient silencieux : c'est là que tout change, et on agit immédiatement.",
-          "Appeler le 15 ou le 112 : immédiatement, téléphone en haut-parleur, et commencer les gestes sans attendre.",
-          "Cinq claques dans le dos : bébé à plat ventre sur ton avant-bras, tête plus basse que le corps, entre les omoplates.",
-          "Puis cinq pressions thoraciques : retourné sur le dos, tête basse, deux doigts au milieu du sternum, et on alterne."
+          "Garder un visage détendu : il juge le repas sur ton expression autant que sur le goût.",
+          "Le laisser recracher : tu essuies sans commentaire, sans reprendre la cuillère de force.",
+          "Ne pas insister, ne jamais l'obliger à manger² : le repas ne doit pas devenir un conflit¹.",
+          "Revenir à une texture plus lisse : quelques repas, le temps que la bouche se rassure.",
+          "Réessayer quelques jours plus tard : même aliment, sans en faire un événement²."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Prévenir la fausse route",
+        "titre": "Faire connaissance autrement",
         "etapes": [
-          "Toujours assis, tronc droit : jamais allongé, jamais à demi-couché, jamais en mouvement.",
-          "Toujours surveillé : un bébé ne mange jamais seul, ni sans un adulte à côté de lui.",
-          "Textures adaptées : préparations lisses au début, les morceaux viennent bien plus tard.",
-          "Écarter les aliments à risque : ronds, durs ou glissants, ils ne se donnent jamais à cet âge.",
-          "Un repas calme : sans jeu, sans chatouilles, sans écran, sans trajet en voiture."
+          "Le laisser toucher et sentir : un morceau cuit à portée de ses doigts, sans obligation de le mettre en bouche¹.",
+          "Manger devant lui : il découvre par les yeux avant la bouche¹.",
+          "Une toute petite quantité : une seule nouveauté par repas²."
         ]
       },
       "pour_aller_plus_loin": [
-        "Se former aux gestes qui sauvent : quelques heures de formation aux premiers secours suffisent, et elles changent tout le reste de l'année.",
-        "Réviser le geste à froid : il ne s'improvise pas dans la panique, et le relire posément une fois vaut mieux que de le chercher au moment où il sert.",
-        "Afficher les numéros : 15 et 112, visibles dans la cuisine, lisibles par n'importe qui.",
-        "Faire vérifier après un épisode : même si l'aliment est ressorti, un avis médical s'impose."
+        "Varier la présentation : cuisson, forme, couleur, un aliment refusé se propose sous une autre forme¹.",
+        "Reproposer plusieurs fois : les parents abandonnent souvent un aliment refusé, alors que la persistance finit généralement par payer¹.",
+        "Partager des repas en famille : il apprend en regardant les autres manger¹."
       ],
-      "principe": "Le bruit est le meilleur signe de sécurité qui existe à table : tant qu'un enfant tousse, ses voies respiratoires sont ouvertes. C'est le silence qui alerte, pas le vacarme.",
+      "principe": "Un refus dit quelque chose d'une texture ou d'un goût, pas de l'enfant. Ce que la bouche rejette aujourd'hui, la répétition douce l'apprivoise.",
       "erreurs_a_eviter": [
-        "Mettre les doigts dans sa bouche pour retirer un aliment : le geste enfonce souvent ce qu'il voulait sortir.",
-        "Tapoter le dos d'un bébé qui tousse : la toux est plus efficace que n'importe quelle tape.",
-        "Reculer les textures après chaque haut-le-cœur : le réflexe s'apprivoise par l'exposition, il ne disparaît pas par l'évitement.",
-        "Filmer ou commenter la scène en riant : bébé lit sur ton visage s'il doit avoir peur de manger."
+        "Forcer ou distraire pour faire avaler : il retient surtout que le repas est un lieu où l'on s'oblige¹.",
+        "Abandonner après un essai : un aliment demande souvent plusieurs repas avant d'être accepté¹.",
+        "Glisser plusieurs nouveautés dans le même repas : on ne sait plus ce qui a été rejeté²."
       ],
-      "consulter_si": "Consulter si : bébé s'étouffe, c'est-à-dire silence, absence de toux, difficulté à respirer, changement de couleur → appeler immédiatement le 15 ou le 112. Après tout épisode d'étouffement, même résolu, ou en cas de toux persistante, de respiration bruyante ou de gêne qui suit un repas → consulter sans délai : un fragment peut être resté dans les voies respiratoires.",
-      "source": "Source : ameli.fr (Assurance Maladie), corps étranger inhalé par fausse route : reconnaître et réagir."
+      "consulter_si": "Consulter si : bébé refuse toute texture épaisse sur plusieurs semaines, a un haut-le-cœur violent ou vomit à chaque tentative, ne prend pas de poids ou voit sa courbe ralentir → pédiatre, médecin traitant ou PMI. Et si bébé devient silencieux, ne respire plus ou change de couleur, ce n'est plus un haut-le-cœur : appeler immédiatement le 15 ou le 112³.",
+      "source": "Source : ¹ refus d'un aliment ou d'une texture, textures granuleuses ou collantes, persistance, repas en famille, sante.fr, « Le goût, ça s'apprend tôt ! » (mpedia, AFPA) ; ² grimace et nouvel essai, ne jamais obliger, une nouvelle texture par repas, Santé publique France, « Pas à pas, votre enfant mange comme un grand : le petit guide de la diversification alimentaire » ; ³ si le bébé étouffe, appeler le 15 ou le 112, ameli.fr, « Corps étranger inhalé par fausse route »."
     },
     {
       "categorie": "alim",
       "situation": "La distraction au biberon / Il lâche à chaque bruit",
       "titre": "Protéger le lait quand les solides arrivent",
-      "explication": "Le lave-vaisselle démarre, il lâche la tétine et tourne la tête. Trois gorgées plus loin, le biberon repart à moitié plein. Le monde est devenu passionnant et il n'arrive pas encore à l'ignorer. Et les premières purées prennent une place dans la journée : le lait recule alors sur les deux tableaux à la fois, alors qu'il reste à cet âge l'aliment principal, celui qui apporte l'essentiel de ce dont il a besoin. Ce qui se protège ici n'est donc pas la durée d'une prise, c'est la quantité de lait sur la journée.",
-      "ancrage": "Sa curiosité est un progrès, elle n'est pas un problème à corriger. Ce que tu peux surveiller n'est pas chaque prise, c'est ce qu'il a bu quand la journée se termine.",
+      "explication": "Le lave-vaisselle démarre, il lâche la tétine et tourne la tête. Trois gorgées plus loin, le biberon repart à moitié plein. **Le monde est devenu passionnant** et il n'arrive pas encore à l'ignorer. Les premières purées prennent aussi une place dans la journée, alors que **le lait reste son aliment principal**¹. Ce qui se surveille ici n'est pas une prise, c'est le total de la journée.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : à la prochaine prise",
         "etapes": [
-          "Donner le lait avant la purée : au même repas, le sein ou le biberon passe en premier tant qu'il a faim.",
           "Le tourner dos à la pièce : il ne peut pas ignorer ce qu'il voit, alors on le lui retire du champ.",
           "Choisir les moments creux : au réveil et avant la sieste, il boit sans être happé par la maison.",
-          "Le laisser revenir : s'il lâche pour regarder, on attend et on repropose, on ne referme pas tout de suite.",
+          "Le laisser revenir : s'il lâche pour regarder, tu attends puis tu reproposes, sans refermer tout de suite.",
           "Compter les prises du jour : c'est le total qui compte, pas la longueur de celle qui vient de rater."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Observer bébé : ce qu'il boit vraiment sur la journée",
+        "titre": "Un coin calme pour boire",
         "etapes": [
-          "Le nombre de prises : celles de la nuit et du petit matin comptent autant que celles du jour.",
-          "Le moment où il boit le mieux : presque toujours au calme, et rarement en fin d'après-midi.",
-          "Ce qui le fait décrocher : une voix, un frère, la télévision, la cause est souvent la même chaque fois.",
-          "Ses couches et son entrain : ils restent bons tant que le total de la journée tient.",
-          "L'évolution sur la semaine : une prise hachée ne dit rien, 7 jours de suite disent quelque chose."
+          "Toujours le même endroit : un fauteuil, une lumière douce, un coin de la maison sans écran.",
+          "Un contact qui le ramène : sa main dans la tienne, ou contre ta peau, quand il décroche.",
+          "Ta voix tout bas : quelques mots répétés quand il lâche, puis le silence."
         ]
       },
       "pour_aller_plus_loin": [
-        "Garder le lait au centre : à 6 mois il reste l'aliment principal, les purées viennent en plus et pas à la place.",
+        "Observer sur la semaine : le moment où il boit le mieux et ce qui le fait décrocher, une voix, un frère, un écran.",
         "Protéger une prise complète par jour : celle du réveil est en général la plus facile à préserver.",
-        "Ne pas conclure au sevrage : à cet âge la distraction ressemble beaucoup à un désintérêt, et n'en est pas un.",
-        "En parler au suivi médical : le pédiatre ou la PMI vérifient que le total lacté reste suffisant."
+        "En parler au suivi : le pédiatre ou la PMI vérifient que le total de lait reste suffisant."
       ],
-      "principe": "À 6 mois, le lait recule pour deux raisons en même temps : ce qui le distrait, et ce qui le remplace dans l'assiette. Ce qui se surveille est donc le total de la journée, jamais la prise qu'on vient de vivre.",
+      "principe": "À 6 mois, le lait recule pour deux raisons en même temps : ce qui le distrait, et ce qui le remplace dans l'assiette. Ce qui se surveille est le total de la journée, jamais la prise qu'on vient de vivre.",
       "erreurs_a_eviter": [
-        "Servir la purée d'abord : l'estomac se remplit de solide et le lait passe en dernier, quand il n'a plus faim.",
         "Rallonger la prise en insistant : il se braque, et la suivante se passera plus mal encore.",
-        "Remplacer une prise ratée par une compote : le sucre cale sans apporter ce que le lait apportait.",
-        "Conclure qu'il se sèvre : la distraction de 6 mois n'est pas un sevrage, et la confondre en déclenche parfois un."
+        "Conclure qu'il se sèvre : à cet âge, la distraction ressemble à un désintérêt et n'en est pas un."
       ],
-      "consulter_si": "Consulter si : bébé refuse plusieurs prises consécutives, si le total de lait de la journée baisse nettement depuis plusieurs semaines, s'il ne prend pas de poids, s'il mouille très peu ses couches, ou s'il paraît anormalement mou → pédiatre, médecin traitant, PMI ou consultante en lactation IBCLC.",
-      "source": "Source : le lait reste l'aliment principal jusqu'à un an et les solides viennent en complément, Santé publique France et ANSES, recommandations sur la diversification alimentaire ; repères pédiatriques mpedia.fr (AFPA)."
+      "consulter_si": "Consulter si : bébé refuse plusieurs prises consécutives, si le total de lait de la journée baisse nettement depuis plusieurs semaines, s'il ne prend pas de poids, s'il mouille très peu ses couches ou s'il paraît anormalement mou → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : ¹ le lait maternel ou infantile reste l'aliment principal, la diversification s'ajoute sans remplacer les biberons ni les tétées, sante.fr, « Diversification alimentaire du bébé : le guide complet »."
     },
     {
       "categorie": "alim",
       "situation": "Les régurgitations / Il rend encore à six mois",
       "titre": "Ce que la cuillère ne règle pas",
-      "explication": "On t'a peut-être dit que la diversification arrangerait les choses. Six mois, des purées, et le linge est toujours autant taché. Autant le savoir : les solides ne font pas disparaître les remontées, et chez certains bébés les premières semaines de cuillère les augmentent même un peu, parce que l'estomac se remplit davantage et plus vite. Ce qui joue vraiment à cet âge, ce n'est pas ce qu'il mange, c'est le temps qu'il passe redressé, et il en passe de plus en plus. Un point mérite en revanche toute ton attention, et il est d'une autre nature : si les régurgitations apparaissent maintenant, chez un bébé qui ne rendait pas jusque-là, ce n'est plus banal, et cela se montre.",
-      "ancrage": "Tu as tenu 6 mois en te disant que la cuillère finirait par régler ça. Tu n'as rien mal fait : ce n'est simplement pas elle qui commande.",
+      "explication": "On t'a peut-être dit que la diversification arrangerait les choses. Six mois, des purées, et le linge est toujours aussi taché. Autant le savoir : **les solides ne font pas disparaître les remontées**. Ce qui joue, c'est **le temps qu'il passe redressé**, et il en passe de plus en plus. Un point change pourtant la lecture : **des remontées qui commencent seulement maintenant**, chez un bébé qui ne rendait pas jusque-là, ne sont plus banales, car le reflux simple commence rarement après 6 mois¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : autour de la cuillère",
+        "titre": "Action immédiate : autour du repas",
         "etapes": [
           "L'installer bien droit : dos vertical, pieds en appui, jamais à demi-couché dans un transat.",
-          "Servir de petites quantités : un estomac trop plein remonte, et les débuts se font en très petits volumes.",
-          "Alterner lait et cuillère sans les cumuler : proposer l'un puis l'autre, sans doubler la ration.",
-          "Le garder droit après : 20 à 30 minutes contre toi ou assis calé, sans jeu remuant.",
-          "Distinguer du vomissement : la régurgitation remonte sans effort, le vomissement est projeté."
+          "Servir de petites quantités : un estomac trop plein remonte davantage.",
+          "Le garder droit après le repas : contre toi ou assis calé, sans jeu remuant.",
+          "Distinguer du vomissement : la régurgitation remonte sans effort, le vomissement est projeté²."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Le confort autour du repas",
-        "etapes": [
-          "Un repas calme : sans écran, sans public, sans agitation autour de la table.",
-          "Des pauses dans le biberon : le redresser une fois au milieu, pour évacuer l'air avalé.",
-          "Des vêtements qui ne serrent pas : élastique de body, sangle de chaise haute, couche trop ajustée.",
-          "Du temps au sol entre les repas : à plat et éveillé, plutôt que dans un siège qui comprime le ventre.",
-          "Le coucher à plat, sur le dos : cette règle ne change pas, même chez un bébé qui rend à chaque repas."
-        ]
+        "titre": "Réflexologie : soutenir la digestion",
+        "etapes": [],
+        "lien_reflexologie": {
+          "id": "reflux",
+          "titre": "Reflux"
+        }
       },
       "pour_aller_plus_loin": [
-        "Se rappeler l'ordre des choses : près de deux tiers des bébés régurgitent encore à quatre ou 5 mois. À 6 mois, beaucoup n'ont pas fini, et c'est normal.",
-        "Ne rien surélever soi-même : coussins, cales et matelas inclinés augmentent le risque d'étouffement.",
-        "Ne rien épaissir ni traiter sans avis : l'épaississement du lait, comme tout traitement, se décide avec le médecin.",
-        "Noter ce qui change avec les solides : plus, moins, pareil. C'est utile au rendez-vous des 6 mois."
+        "Alléger le repas : un peu moins à la fois, un peu plus souvent, si les grosses prises ressortent.",
+        "Vérifier ce qui serre : élastique de body, sangle de chaise haute, couche trop ajustée sur le ventre.",
+        "Coucher bébé sur le dos, à plat : cette règle ne change pas, même chez un bébé qui rend à chaque repas.",
+        "En parler au médecin si les remontées persistent ou commencent maintenant : pleurs persistants inhabituels, refus de s'alimenter, irritabilité pendant les repas, troubles du sommeil, courbe de poids qui ralentit. Ces signes peuvent évoquer un reflux devenu gênant, ou une allergie aux protéines du lait de vache, surtout avec un eczéma ou des allergies dans la famille. Seul le médecin fait la différence¹."
       ],
       "principe": "La diversification ne referme pas le sujet, la verticalité si. Ce qui compte n'est pas ce qu'il avale, c'est le temps qu'il passe le buste droit.",
       "erreurs_a_eviter": [
-        "Attendre de la cuillère qu'elle règle les remontées, et forcer les doses pour aller plus vite : un estomac trop plein remonte davantage.",
-        "Surélever la tête du lit, incliner son matelas ou glisser une cale dessous : ces montages augmentent le risque d'étouffement.",
-        "Coucher bébé sur le ventre ou sur le côté parce qu'il régurgite : le dos, à plat, reste la seule position de sommeil sûre.",
-        "Prendre pour banales des remontées qui commencent seulement maintenant : à 6 mois passés, cela s'examine."
+        "Surélever la tête du lit, incliner son matelas ou le caler dans des coussins : ces montages augmentent le risque d'étouffement¹.",
+        "Mesurer les progrès au linge sale : c'est son poids et son confort qui disent si cela recule."
       ],
-      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les repas, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre. Consulter aussi si : les régurgitations apparaissent seulement maintenant, alors qu'il ne rendait pas jusque-là → sans attendre.",
-      "source": "Source : régurgitations chez près de deux tiers des enfants de 4 à 5 mois, et signes devant faire consulter dont l'apparition de régurgitations après six mois, Assurance Maladie, ameli.fr ; pauses pendant la tétée, position redressée après le repas et couchage à plat sur le dos, Assurance Maladie, ameli.fr."
+      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter aussi s'il pleure fort pendant ou après les repas, refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
+      "source": "Source : ¹ reflux simple, signes évocateurs d'un reflux pathologique, allergie aux protéines du lait de vache à évoquer devant des régurgitations persistantes avec eczéma ou terrain atopique, couchage à plat sur le dos, Haute Autorité de Santé, « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024) ; ² régurgitations sans effort, vomissements avec effort, sante.fr, « Régurgitations du nourrisson »."
     },
     {
       "categorie": "alim",
       "situation": "Les selles dures / Il pousse depuis les solides",
       "titre": "L'eau et les fibres avant tout le reste",
-      "explication": "Depuis les premières purées, ses selles ont changé : plus dures, plus sèches, plus difficiles à évacuer. C'est fréquent, et cela a une explication simple : jusqu'ici son alimentation était entièrement liquide, elle ne l'est plus. Le tube digestif découvre une matière qu'il n'avait jamais traitée, et il met plusieurs semaines à trouver son nouvel équilibre. Ce qui définit une constipation n'est pas la fréquence des selles, qui varie énormément d'un bébé à l'autre, mais leur consistance et le confort de bébé.",
-      "ancrage": "Le transit se réorganise, c'est normal, et deux leviers simples sont entre tes mains : l'eau et les fibres. Tu as le temps d'essayer avant de t'inquiéter.",
+      "explication": "Depuis les premières purées, ses selles ont changé : plus dures, plus sèches, plus difficiles à évacuer. L'alimentation était entièrement liquide, elle ne l'est plus, et **la consistance des selles augmente avec la diversification**¹. Son tube digestif découvre une matière nouvelle. Ce qui définit une constipation n'est pas la fréquence, qui varie beaucoup d'un bébé à l'autre, mais **des selles dures, en billes, et l'effort pour les évacuer**¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : eau et fibres",
         "etapes": [
-          "Proposer de l'eau : dès la diversification, un peu à chaque repas, dans un verre ou une tasse.",
+          "Proposer de l'eau régulièrement : en petites quantités, dans un biberon, un verre ou une tasse¹.",
           "Des légumes à chaque repas : ils apportent les fibres qui manquaient au lait seul.",
           "Des fruits en purée : en complément, dans le respect des textures lisses.",
-          "Beaucoup de temps au sol : le mouvement libre soutient le transit mieux que tout autre geste.",
+          "Beaucoup de temps au sol : le mouvement libre aide aussi le transit.",
           "Laisser 2 à 3 jours : ces leviers ont besoin de plusieurs repas pour se voir."
         ]
       },
@@ -220,35 +196,31 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Faire valider tout changement de lait : la dose, la dilution et la marque se décident avec le médecin, à l'aller comme au retour.",
-        "Préférer l'eau au jus de fruits : les jus sont sucrés et n'ont pas leur place dans l'alimentation d'un nourrisson."
+        "Vérifier la préparation du biberon : une erreur de dilution du lait infantile, ou un excès de farine ou d'épaississant, peut causer une constipation¹.",
+        "Garder un mot de ta propre alimentation si tu allaites : les conseils de l'article s'adressent aussi à la maman, bois régulièrement¹."
       ],
-      "principe": "Un transit se juge à la consistance et au confort, pas au calendrier. Une selle molle évacuée sans effort ne pose pas de problème, même si elle s'est fait attendre ; une selle dure qui fait pleurer en annonce un, même quotidienne.",
+      "principe": "Un transit se juge à la consistance et au confort, pas au calendrier. Une selle molle qui s'est fait attendre ne pose pas de problème, une selle dure qui fait pleurer en annonce un.",
       "erreurs_a_eviter": [
-        "Chercher à déclencher la selle en introduisant quelque chose dans son siège : le réflexe s'installe, et il finit par attendre l'aide au lieu de pousser.",
-        "Donner un jus de fruit ou une tisane pour relancer le transit : le sucre appelle le sucre et l'effet sur les selles n'est pas fiable.",
-        "Changer de lait de sa propre initiative : l'estomac met une à 2 semaines à se réhabituer, et le transit se dérègle davantage avant de se stabiliser.",
-        "S'alarmer d'une baisse de fréquence chez un bébé au ventre souple et de bonne humeur : la fréquence seule ne dit rien."
+        "Donner un lavement, un laxatif ou un suppositoire de ta propre initiative : cela se décide avec un médecin¹.",
+        "S'alarmer d'une baisse de fréquence chez un bébé au ventre souple et de bonne humeur : certains bébés en parfaite santé n'ont des selles que deux fois par semaine¹."
       ],
-      "consulter_si": "Consulter si : les selles restent dures et sèches au-delà de trois ou quatre jours malgré l'eau et les fibres → pédiatre, médecin traitant ou PMI, sans urgence. Tout de suite si : traces de sang, vomissements, refus de boire, absence de prise de poids, très peu de couches mouillées. Le 15 en cas de ventre dur et tendu avec vomissements et arrêt total des selles et des gaz.",
-      "source": "Source : constipation de l'enfant, que faire et quand consulter, Assurance Maladie, ameli.fr ; facteurs de constitution de la flore intestinale du nourrisson, Anses, rapport du groupe de travail « Alimentation infantile et modification de la flore intestinale »."
+      "consulter_si": "Consulter si : les selles restent dures malgré quelques jours d'eau et de fibres, ou si bébé pleure en poussant avec du sang sur le papier → pédiatre, médecin traitant ou PMI. Dans la journée si : sang dans les selles, fièvre, perte d'appétit, mauvaise prise de poids. En urgence (15) : ventre enflé, tendu et douloureux, vomissements incessants.",
+      "source": "Source : ¹ selles dures en billes et efforts, fréquence variable, consistance qui augmente avec la diversification, eau, préparation du biberon, pas de laxatif ni suppositoire sans avis médical, signes d'alerte, sante.fr, « Constipation de bébé et de l'enfant »."
     },
     {
       "categorie": "alim",
       "situation": "Les allergènes / J'ai peur de l'arachide et de l'œuf",
       "titre": "Les introduire tôt, pas tard",
-      "explication": "La boîte de purée est ouverte devant toi, tu lis « contient de l'œuf », et tu la reposes. Retarder l'introduction des aliments allergènes ne protège pas : cela augmente le risque d'allergie. Les repères français actuels sont clairs : tous les groupes d'aliments, y compris les allergènes majeurs comme l'arachide, l'œuf, le poisson, le lait de vache et le gluten, s'introduisent dès le début de la diversification, et cela vaut aussi pour les enfants à risque.",
-      "ancrage": "L'idée d'attendre par précaution est très répandue, et c'est pourtant l'inverse qui protège. Tu peux y aller doucement, un aliment à la fois, en le regardant : c'est déjà toute la prudence nécessaire.",
+      "explication": "La boîte de purée est ouverte devant toi, tu lis « contient de l'œuf », et tu la reposes. **Retarder l'introduction des allergènes ne protège pas contre les allergies** : ils se proposent dès le début de la diversification, en petites quantités¹. Cela concerne l'œuf bien cuit, le poisson, les produits laitiers, l'arachide sous forme adaptée et le gluten¹. Santé publique France précise que cela vaut aussi pour l'enfant à risque d'allergie².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : la méthode",
         "etapes": [
-          "Un allergène à la fois : un seul nouvel aliment par jour, pour savoir lequel réagit.",
-          "En petite quantité d'abord : puis on augmente progressivement les jours suivants.",
-          "Le matin ou le midi : de quoi observer bébé pendant plusieurs heures d'éveil.",
-          "Observer pendant 2 heures : rougeurs autour de la bouche, plaques, vomissements, diarrhée.",
-          "Continuer régulièrement : un allergène introduit puis abandonné plusieurs semaines perd le bénéfice de l'introduction."
+          "Un nouvel aliment à la fois : tu repères ainsi lequel réagit, si une réaction survient.",
+          "Une petite quantité d'abord : quelques millimètres suffisent pour le premier contact¹.",
+          "Le proposer le matin ou le midi : tu peux l'observer pendant plusieurs heures d'éveil.",
+          "Continuer régulièrement : un aliment familier se remet à table souvent, pour que bébé continue à le connaître."
         ]
       },
       "geste_doux": {
@@ -256,43 +228,38 @@
         "couleur_texte": "#085041",
         "titre": "Un premier repas serein",
         "etapes": [
-          "Bébé assis, tronc droit : toujours, et toujours sous surveillance d'un adulte.",
-          "Arachide sous forme lisse et diluée : jamais entière ni en morceaux, les fruits à coque entiers sont un risque d'étouffement majeur.",
-          "Un environnement calme : sans écran, sans agitation, sans public autour de la table.",
-          "Proposer, observer, laisser venir : le premier contact peut se limiter à quelques millimètres."
+          "Bébé assis, tronc droit : toujours sous la surveillance d'un adulte¹.",
+          "L'arachide en pâte, jamais entière : les fruits à coque entiers sont écartés à cet âge¹.",
+          "Un environnement calme : sans écran, sans agitation, sans public autour de la table."
         ]
       },
       "pour_aller_plus_loin": [
-        "En parler au professionnel : si ton enfant a un eczéma sévère, une allergie déjà connue ou un antécédent familial fort, la démarche peut être encadrée.",
-        "Poursuivre après l'introduction : un aliment devenu familier se remet à table régulièrement, sinon la tolérance se perd.",
-        "Noter ce que tu introduis : un carnet simple, avec les dates, précieux si une réaction survient."
+        "Noter ce que tu introduis : un carnet simple, avec les dates, précieux si une réaction survient.",
+        "En parler au médecin si ton enfant a un eczéma sévère, une allergie déjà connue ou un antécédent familial fort : la démarche peut être encadrée³."
       ],
-      "principe": "Les défenses d'un bébé apprennent en rencontrant, pas en étant protégées. Un aliment croisé tôt et souvent devient un aliment familier ; un aliment tenu à distance reste un inconnu.",
+      "principe": "Un aliment croisé tôt et souvent devient un aliment familier ; un aliment tenu à distance reste un inconnu.",
       "erreurs_a_eviter": [
-        "Retarder l'arachide, l'œuf ou le poisson par précaution : le report est précisément ce qui augmente le risque.",
-        "Introduire deux nouveaux allergènes le même jour : en cas de réaction, plus rien n'est identifiable.",
-        "Donner un fruit à coque entier : la forme ronde et dure est l'une des premières causes d'étouffement du tout-petit.",
-        "Retirer un aliment de l'alimentation après une simple rougeur : l'éviction se décide avec un médecin, jamais seul."
+        "Retarder l'arachide, l'œuf ou le poisson par précaution : le report ne protège pas¹.",
+        "Introduire deux nouveaux aliments le même jour : en cas de réaction, plus rien n'est identifiable.",
+        "Retirer un aliment de l'alimentation après une simple rougeur : l'éviction se décide avec un médecin."
       ],
-      "consulter_si": "Consulter si : après un aliment, bébé présente des plaques qui s'étendent, un gonflement du visage, des lèvres ou des paupières, des vomissements répétés, une pâleur, une gêne à respirer, une voix ou un cri modifié → appeler immédiatement le 15. Pour une réaction plus légère, rougeurs ou diarrhée, ou en cas d'eczéma sévère ou d'antécédent familial d'allergie : en parler au pédiatre ou au médecin traitant avant de poursuivre.",
-      "source": "Source : ANSES, repères alimentaires du Programme national nutrition santé pour les enfants de 0 à 3 ans ; mangerbouger.fr, introduction des aliments allergènes."
+      "consulter_si": "Consulter si : après un aliment, bébé présente des plaques qui s'étendent, un gonflement du visage, des lèvres ou des paupières, des vomissements répétés, une pâleur, une gêne à respirer ou un cri modifié → appeler immédiatement le 15. Pour une réaction plus légère, rougeurs ou diarrhée, ou en cas d'eczéma ou d'antécédent familial d'allergie : en parler au pédiatre ou au médecin traitant avant de poursuivre.",
+      "source": "Source : ¹ allergènes dès le début de la diversification, en petites quantités, arachide sous forme adaptée, sécurité à table, sante.fr, « Diversification alimentaire du bébé : le guide complet » ; ² tous les groupes d'aliments dont les allergènes, même chez l'enfant à risque, Santé publique France, d'après les repères Anses ; ³ terrain allergique et eczéma : consulter tôt en cas de réaction inhabituelle, sante.fr, « Allergie alimentaire »."
     },
     {
       "categorie": "alim",
       "situation": "L'effort à la selle / Il pousse et grogne longuement",
       "titre": "Effort normal ou constipation",
-      "explication": "Il devient rouge, il pousse, il grogne, parfois il pleure, et finit par produire une selle. Chez le nourrisson, pousser fort n'est pas le signe d'un bouchon : c'est un apprentissage de coordination. Évacuer demande de pousser avec le ventre et de relâcher le périnée au même moment, et ces deux gestes ne s'accordent pas encore. Il pousse donc beaucoup, en position allongée, sans l'aide de la pesanteur. Ce qui distingue cet effort d'une vraie constipation tient en deux observations : la selle une fois arrivée, et son confort juste après.",
-      "ancrage": "Pousser et grogner n'est pas être constipé. Tu peux le regarder faire sans intervenir : c'est son corps qui apprend, sous tes yeux, un geste entièrement nouveau.",
+      "explication": "Il devient rouge, il pousse, il grogne, parfois il pleure, et finit par produire une selle. **Pousser et grogner n'est pas être constipé.** Évacuer demande de pousser avec le ventre tout en relâchant le périnée, et ces deux gestes ne s'accordent pas encore. Ce qui distingue cet effort d'une vraie constipation tient en deux observations : **la consistance de la selle** une fois arrivée, et **son confort juste après**¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : observer avant d'agir",
         "etapes": [
-          "Regarder la selle : molle après l'effort, c'est l'apprentissage ; dure et sèche, c'est une constipation.",
+          "Regarder la selle : molle après l'effort, c'est un apprentissage ; dure et en billes, c'est une constipation¹.",
           "Observer l'après : il se détend et se remet à jouer, ou il reste crispé et plaintif.",
           "Palper le ventre : souple entre les selles, ou dur et tendu en permanence.",
-          "Le laisser se concentrer : ne pas le distraire ni le manipuler pendant qu'il pousse.",
-          "Le redresser un peu : contre toi ou sur tes genoux, la pesanteur lui donne un coup de main."
+          "Le redresser un peu : contre toi ou sur tes genoux, la pesanteur l'aide."
         ]
       },
       "geste_doux": {
@@ -307,37 +274,32 @@
       },
       "pour_aller_plus_loin": [
         "Repérer ce qui a changé dans son assiette : un nouvel aliment, moins de légumes, une eau différente.",
-        "Garder son calme visible : ton inquiétude pendant l'effort peut lui apprendre à se retenir.",
-        "Noter la consistance, pas la fréquence : quelques mots sur une semaine valent mieux qu'un décompte quotidien.",
-        "Montrer au professionnel : si les selles deviennent dures et le restent malgré l'eau et les fibres.",
-        "Faire jouer au sol : jambes libres, ramper, rouler, pousser des pieds contre un ballon léger que tu tiens, ou quelques minutes sur le ventre éveillé après chaque change."
+        "Garder un visage calme : ton inquiétude pendant l'effort ne l'aide pas à se détendre.",
+        "Noter la consistance, pas la fréquence : quelques mots sur une semaine valent mieux qu'un décompte quotidien."
       ],
-      "principe": "Un bébé apprend à évacuer comme il apprend à marcher : par des essais bruyants et maladroits. Ce qu'on entend là, ce n'est pas un blocage, c'est le bruit d'un geste qui s'apprend.",
+      "principe": "Un bébé apprend à évacuer comme il apprend à marcher : par des essais bruyants et maladroits. Ce qu'on entend, ce n'est pas un blocage, c'est le bruit d'un geste qui s'apprend.",
       "erreurs_a_eviter": [
-        "Conclure à une constipation dès qu'il pousse : l'effort est la règle à cet âge, pas l'exception.",
-        "Lui plier les jambes pendant qu'il pousse : la manipulation interrompt exactement la coordination qu'il cherche.",
-        "Chercher à déclencher la selle en introduisant quelque chose dans son siège : il apprend à attendre l'aide plutôt qu'à pousser lui-même.",
-        "Le changer de position toutes les minutes : il perd le fil de l'effort et recommence à zéro."
+        "Conclure à une constipation dès qu'il pousse : l'effort fait partie de l'apprentissage à cet âge.",
+        "Lui plier les jambes ou changer sa position toutes les minutes pendant qu'il pousse : tu interromps la coordination qu'il cherche."
       ],
-      "consulter_si": "Consulter si : la selle est dure et sèche, si bébé pleure en poussant, si tu vois des traces de sang, ou si le ventre reste dur et tendu au-delà de trois ou quatre jours → pédiatre, médecin traitant ou PMI, sans urgence. Tout de suite si : vomissements, refus de boire, absence de prise de poids, ou arrêt total des selles et des gaz.",
-      "source": "Source : mpedia.fr (Association française de pédiatrie ambulatoire), le transit et les selles du nourrisson."
+      "consulter_si": "Consulter si : la selle est dure et en billes, si bébé pleure en poussant, s'il y a du sang, ou si le ventre reste dur et tendu → pédiatre, médecin traitant ou PMI. En urgence (15) : ventre enflé, tendu et douloureux, vomissements incessants.",
+      "source": "Source : ¹ selles dures en billes et efforts évoquent une constipation, signes d'alerte, sante.fr, « Constipation de bébé et de l'enfant »."
     },
     {
       "categorie": "alim",
       "situation": "L'après-fausse route / Il refuse la cuillère depuis",
       "titre": "Reprendre sans transmettre la peur",
-      "explication": "Il a fait une fausse route, il a toussé, tu as eu très peur, et depuis chaque repas est une épreuve. Souvent, ce n'est plus lui qui refuse : c'est la table entière qui s'est chargée de tension. Un bébé de 6 mois lit les visages avant les mots, et il ajuste son propre état sur celui de l'adulte qui le nourrit. Une main qui tremble, un souffle retenu, un regard fixé sur sa bouche : tout cela lui apprend que ce moment est dangereux.",
-      "ancrage": "Ce qui bloque le repas n'est peut-être plus sa peur, c'est la tienne. Elle est légitime, elle se traite, et personne ne te demande de faire comme si elle n'existait pas.",
+      "explication": "Il a fait une fausse route, il a toussé, tu as eu très peur, et depuis chaque repas est une épreuve. Souvent, ce n'est plus lui qui refuse : c'est **la table entière qui s'est chargée de tension**. Un bébé de 6 mois lit les visages avant les mots, et il ajuste son état à celui de l'adulte qui le nourrit. Une main qui tremble, un souffle retenu, un regard fixé sur sa bouche lui apprennent que ce moment est dangereux.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : sécuriser les conditions",
         "etapes": [
-          "Position assise, tronc droit : toujours, jamais allongé ni en mouvement.",
-          "Textures lisses : revenir à des préparations très lisses pendant quelques repas.",
-          "Toujours surveillé : un adulte à côté de lui, du début à la fin du repas.",
-          "Écarter les aliments à risque : rien de rond, de dur, de glissant, aucun fruit à coque entier.",
-          "Un repas calme : sans jeu, sans chatouilles, sans écran pendant qu'il mange."
+          "Position assise, tronc droit : jamais allongé ni en mouvement¹.",
+          "Revenir à des textures très lisses : pendant quelques repas, puis remonter doucement¹.",
+          "Rester à côté de lui : un adulte à côté, du début à la fin du repas¹.",
+          "Écarter les aliments à risque : fruits à coque entiers, raisins entiers, morceaux durs¹.",
+          "Garder un repas calme : sans jeu, sans écran pendant qu'il mange."
         ]
       },
       "geste_doux": {
@@ -345,27 +307,23 @@
         "couleur_texte": "#085041",
         "titre": "Desserrer la peur",
         "etapes": [
-          "Respirer avant le repas : trois respirations lentes, expiration plus longue que l'inspiration.",
+          "Respirer avant le repas : trois respirations lentes, l'expiration plus longue que l'inspiration.",
           "Nommer ta peur : « j'ai peur depuis ce jour-là », le dire à voix haute la desserre.",
           "Passer le relais : laisser l'autre parent donner quelques repas si tu es trop crispée.",
           "Aller lentement : quelques cuillerées suffisent, sans objectif de quantité."
         ]
       },
       "pour_aller_plus_loin": [
-        "Se former aux gestes qui sauvent : la formation aux premiers secours rend le geste possible au lieu de le laisser imaginaire, et c'est le meilleur antidote à la peur.",
-        "Reprendre les textures progressivement : quelques repas lisses, puis on remonte doucement, sans rester bloqué au stade d'avant.",
-        "Faire vérifier si l'épisode a été impressionnant : un avis médical reste légitime même quand tout est rentré dans l'ordre.",
+        "Te former aux gestes de premiers secours du nourrisson : cela rend le geste possible au lieu de le laisser imaginaire.",
         "En parler si la peur persiste : à la PMI, au pédiatre ou à un psychologue, une peur qui bloque les repas se travaille."
       ],
-      "principe": "Un enfant décide si une situation est sûre en regardant le visage de l'adulte qui est avec lui. Après une frayeur, il y a donc deux choses à remettre en place : ce qu'on fait, et l'ambiance qu'on met autour.",
+      "principe": "Un enfant décide si une situation est sûre en regardant le visage de l'adulte qui est avec lui. Après une frayeur, il y a deux choses à remettre en place : ce qu'on fait, et l'ambiance qu'on met autour.",
       "erreurs_a_eviter": [
         "Renoncer à la diversification : reculer l'apprentissage ne réduit pas le risque, il le déplace plus tard.",
-        "Rester bloqué sur les textures très lisses pendant des mois : la fenêtre d'acceptation des textures se referme progressivement.",
-        "Cacher sa peur et se crisper en silence : bébé perçoit la tension sans pouvoir la nommer, et s'en méfie.",
-        "Faire du repas un test permanent : un enfant surveillé à chaque bouchée finit par se méfier de la bouchée."
+        "Cacher ta peur et te crisper en silence : bébé perçoit la tension sans pouvoir la nommer, et s'en méfie."
       ],
-      "consulter_si": "Consulter si : bébé refuse toute alimentation depuis plusieurs jours, s'il ne prend pas de poids, s'il tousse de façon persistante ou présente une respiration bruyante depuis l'épisode → pédiatre sans délai : un fragment peut être resté dans les voies respiratoires. En cas de nouvel étouffement, c'est-à-dire silence, absence de toux, changement de couleur → appeler immédiatement le 15.",
-      "source": "Source : ameli.fr (Assurance Maladie), corps étranger inhalé par fausse route : reconnaître et réagir."
+      "consulter_si": "Consulter si : bébé refuse toute alimentation depuis plusieurs jours, ne prend pas de poids, tousse de façon persistante ou respire bruyamment depuis l'épisode → pédiatre sans délai, un fragment peut être resté dans les voies respiratoires. En cas de nouvel étouffement, silence, absence de toux, changement de couleur → appeler immédiatement le 15 ou le 112.",
+      "source": "Source : ¹ sécurité à table, textures, aliments à risque d'obstruction, sante.fr, « Diversification alimentaire du bébé : le guide complet »."
     }
   ]
 }

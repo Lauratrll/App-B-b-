@@ -12,16 +12,15 @@
       "categorie": "sommeil",
       "situation": "Le sommeil qui se dérègle / Fini les bonnes nuits",
       "titre": "Des à-coups, pas un recul",
-      "explication": "Quelques bonnes nuits, et tout se défait. C'est l'un des moments les plus décourageants des premiers mois, parce qu'on croit avoir « trouvé » quelque chose, puis tout perdu. En réalité, le sommeil d'un bébé de 2 mois n'est pas encore stabilisé : il progresse par à-coups, avec des retours en arrière fréquents, liés à la maturation, aux poussées de croissance, aux acquisitions. Ce n'est pas une régression installée, et ce n'est pas non plus le signe que tu as mal fait quelque chose. C'est un sommeil en construction.",
-      "ancrage": "Tu n'as rien cassé. Le sommeil de cet âge avance par vagues, et deux mauvaises nuits n'annulent pas ce qui se met en place.",
+      "explication": "Quelques bonnes nuits, et tout se défait. C'est l'un des moments les plus décourageants des premiers mois, parce qu'on croit avoir « trouvé » quelque chose, puis tout perdu. Pourtant, le sommeil d'un bébé de 2 mois est encore en construction : il se répartit sur les 24 heures, en périodes de 3 à 4 heures, sans distinction nette entre le jour et la nuit¹. Le rythme jour/nuit ne prend que peu à peu la place de son horloge de naissance². Ce n'est ni une régression installée, ni le signe que tu as mal fait quelque chose.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : quand tout se défait",
         "etapes": [
           "Revenir aux repères : mêmes gestes, mêmes horaires approximatifs, même ordre.",
-          "Surveiller la sur-fatigue : à cet âge, un bébé trop longtemps éveillé s'endort moins bien, pas mieux.",
-          "Vérifier l'environnement : pièce entre 18 et 20 °C, pénombre, bruit de fond bas.",
+          "Coucher dès les signes de sommeil : frottement des yeux, regard dans le vide, bâillements, tête qui dodeline³.",
+          "Vérifier l'environnement : pièce entre 18 et 20 °C, pénombre, calme⁴.",
           "Ne rien changer d'important : ce n'est pas le moment d'introduire une nouvelle méthode.",
           "Se relayer la nuit : chacun un bloc de sommeil continu, à tour de rôle."
         ]
@@ -38,35 +37,33 @@
       },
       "pour_aller_plus_loin": [
         "Mesurer sur plusieurs semaines : le sommeil se lit en tendance, jamais sur deux nuits.",
-        "Tenir le cadre sans rigidité : la régularité aide, la contrainte non.",
-        "Repérer les déclencheurs : poussée de croissance, journée très stimulante, vaccination récente, maladie.",
-        "Protéger ton sommeil : c'est le seul levier vraiment sous ton contrôle."
+        "Renforcer les signaux de jour et de nuit : de la lumière et de l'activité le jour, du calme et de l'obscurité la nuit².",
+        "Protéger ton sommeil : c'est le seul levier vraiment sous ton contrôle.",
+        "Garder le couchage à l'identique chaque soir : un sommeil qui s'approfondit ne rend pas les nuits plus faciles, et la sécurité reste la même, sur le dos, matelas ferme, lit vide⁴."
       ],
-      "principe": "Un sommeil en construction se réorganise à chaque nouvelle acquisition. Les nuits se dégradent souvent juste avant un progrès, pas après une erreur.",
+      "principe": "Un sommeil en construction avance par à-coups : deux mauvaises nuits n'annulent pas ce qui se met en place.",
       "erreurs_a_eviter": [
-        "Changer de méthode à chaque mauvaise nuit : l'instabilité désoriente plus qu'elle n'aide.",
-        "Repousser l'heure du coucher en espérant qu'il dorme mieux : la sur-fatigue dégrade le sommeil.",
-        "Laisser pleurer un bébé de 2 mois pour « rétablir » les nuits : inefficace et source de stress.",
-        "Conclure à une régression installée après quelques nuits difficiles : on change tout alors que le sommeil se réorganise."
+        "Changer de méthode à chaque mauvaise nuit : aucun repère n'a le temps de s'installer.",
+        "Repousser l'heure du coucher en espérant qu'il dorme mieux : un coucher plus précoce est associé à plus de sommeil la nuit⁵.",
+        "Laisser pleurer seul un bébé de 2 mois pour « rétablir » les nuits : il a besoin d'être rassuré, et lui répondre lui montre qu'il n'est pas seul. Être rassuré à chaque fois ne le rendra pas moins autonome plus tard⁶."
       ],
       "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller pour les prises, ou s'il présente une gêne à respirer ou des pauses respiratoires → pédiatre sans délai ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide, rien autour du cou, pièce à 18-20 °C.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment bien coucher un bébé."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), organisation du sommeil de 0 à 6 mois, d'après le Réseau Morphée ; ² sante.fr, mpedia (AFPA), « Quel est le rythme de sommeil de mon bébé ? » ; ³ sante.fr, « Les bonnes pratiques pour préserver le sommeil du bébé » ; ⁴ ameli.fr, comment bien coucher un bébé ; ⁵ Adams E.L. et al., « Time for bed ! », Sleep Medicine, 2020, 73 :238-245 (étude exploratoire sur 24 nourrissons) ; ⁶ Carnet de bienvenue 1000 premiers jours (ministère de la Santé). ; ⁷ Hirshkowitz M. et al. (National Sleep Foundation), Sleep Health, 2015 : 14 à 17 heures de 0 à 3 mois."
     },
     {
       "categorie": "sommeil",
       "situation": "Les micro-siestes / Il dort par tranches de 20 min",
       "titre": "Ajuster le temps d'éveil",
-      "explication": "20 minutes de sieste, puis réveil, plusieurs fois par jour. Un cycle de sommeil de bébé dure environ 45 minutes, dont une vingtaine de minutes de sommeil calme, immobile : on croit parfois qu'il n'a dormi que 20 minutes. Passer d'un cycle à l'autre sans émerger demande une maturation qui n'est pas encore acquise. Le levier ne se situe donc pas dans la sieste elle-même, mais avant : dans le temps d'éveil qui la précède. Au-delà d'un certain seuil, très court à cet âge, la fatigue devient de la sur-fatigue, et l'endormissement se complique au lieu de s'améliorer.",
-      "ancrage": "Tu ne peux pas décider de la durée d'une sieste, et personne ne le peut. Ce qui t'appartient, c'est l'instant où tu proposes le coucher.",
+      "explication": "20 minutes de sieste, puis réveil, plusieurs fois par jour. On compte en général 4 à 5 siestes par jour à cet âge⁶, et ses cycles sont courts, de l'ordre de 45 à 50 minutes, avec un stade agité et un stade calme¹ : une sieste de 45 minutes correspond à un cycle complet⁷. S'il bouge, grimace ou ouvre un œil sans interagir avec toi, il dort peut-être encore. Pas d'horaire à lui imposer : ses éveils sont courts, de l'ordre d'1 h 30, parfois juste le temps de téter, et on le couche dès ses signes de sommeil².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : respecter la fenêtre d'éveil",
+        "titre": "Action immédiate : suivre ses signes",
         "etapes": [
-          "Repérer les premiers signes : regard qui se fige, tête qui se détourne, yeux ou oreilles frottés, mouvements saccadés. Le bâillement arrive souvent tard.",
-          "Coucher dès les premiers signes : les pleurs sont déjà un signal tardif.",
-          "Raccourcir l'éveil : à 2 mois, la fenêtre confortable est courte, autour d'1h30.",
-          "Garder une petite pénombre : un peu de lumière du jour l'aide à faire la différence avec la nuit.",
+          "Repérer les premiers signes : frottement des yeux, regard dans le vide, bâillements à répétition, tête qui dodeline³.",
+          "Coucher dès ces signes : les pleurs sont déjà un signal tardif.",
+          "Attendre avant d'intervenir : à la fin d'un cycle, il peut s'agiter ou geindre sans être réveillé, test simple : est-ce qu'il interagit avec toi ?",
+          "Garder le jour comme le jour : une lumière douce suffit pour la sieste, la nuit seule reste sombre⁴.",
           "Accepter le réveil : s'il est bien réveillé et de bonne humeur, la sieste est finie, on ne force pas."
         ]
       },
@@ -81,36 +78,34 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Noter les horaires : quelques jours d'observation suffisent à repérer sa fenêtre d'éveil propre.",
-        "Accepter les siestes en contact : à cet âge, une sieste en portage est une vraie sieste.",
-        "Laisser les siestes s'allonger seules : elles le font d'elles-mêmes avec la maturation."
+        "Noter les horaires : quelques jours d'observation suffisent à repérer son propre rythme.",
+        "Garder en tête son besoin : de la naissance à 3 mois, un bébé dort entre 14 et 17 heures par 24 heures, par tranches de 2 à 4 heures².",
+        "Accepter la variabilité : la durée des siestes change d'un jour à l'autre."
       ],
-      "principe": "Une sieste courte n'est pas une sieste ratée. Ce qui se règle, c'est l'heure d'entrée dans le sommeil, jamais l'heure de sortie.",
+      "principe": "Une sieste courte n'est pas une sieste ratée : ce qui se règle, c'est l'heure d'entrée dans le sommeil, jamais l'heure de sortie.",
       "erreurs_a_eviter": [
-        "Reculer le coucher en espérant une sieste plus longue : cela crée la sur-fatigue.",
-        "Réveiller bébé pour « caler » un rythme de siestes : la fatigue s'accumule et le coucher suivant se complique.",
-        "Utiliser transat, balancelle ou siège-coque pour prolonger la sieste : ce ne sont pas des lieux pour dormir.",
-        "Comparer la durée de ses siestes à celle d'un autre bébé : la variabilité est très large et la comparaison fabrique de l'inquiétude."
+        "Réveiller bébé pour « caler » un rythme de siestes : on évite de réveiller un bébé qui dort².",
+        "Utiliser transat, balancelle ou siège-coque pour prolonger la sieste : le sommeil se fait à plat sur le dos, sur un plan ferme⁵.",
+        "Reculer le coucher en espérant une sieste plus longue : mieux vaut le coucher dès les premiers signes."
       ],
       "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable, s'il est difficile à réveiller pour les prises, ou s'il présente des pauses respiratoires → pédiatre ou PMI ; le 15 en cas de trouble respiratoire. Rappel : le sommeil se fait sur le dos, sur un plan ferme.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), le sommeil de bébé et le couchage en sécurité."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Quel est le rythme de sommeil de mon bébé ? » ; ² sante.fr, Santé publique France – 1000 Premiers Jours, « Le sommeil de bébé » (2024) ; ³ sante.fr, « Les bonnes pratiques pour préserver le sommeil du bébé » ; ⁴ sante.fr, « Le sommeil normal du bébé : de la naissance à 3 ans » (renforcer les signaux de jour et de nuit) ; ⁵ HAS et CNP de pédiatrie, fiche mémo « Prévention de la mort inattendue du nourrisson » (2020). ; ⁶ Galland B.C. et al., Sleep Medicine Reviews, 2012 : nombre de siestes avant 6 mois ; ⁷ Horváth K. et al., Developmental Science, 2018 : une sieste courte aide la mémoire dès 3 mois."
     },
     {
       "categorie": "sommeil",
       "situation": "Le rituel du coucher / Il lui faut le même déroulé",
       "titre": "Court, stable, et partagé à deux",
-      "explication": "À 2 mois, ton bébé commence à repérer des enchaînements : ce qui vient avant, ce qui vient après. C'est le bon moment pour installer un rituel, non pas pour l'endormir, mais pour lui annoncer le sommeil. Un rituel efficace est court, toujours identique, et reproductible par les deux parents. Sa force ne vient pas de son contenu, bain, chanson, réflexologie, peu importe, mais de sa régularité. Un rituel long et compliqué devient vite une contrainte que tu ne pourras pas tenir tous les soirs, ni déléguer.",
-      "ancrage": "Le rituel n'endort pas : il annonce. Sa puissance vient de sa répétition, jamais de sa richesse, et il doit pouvoir être fait par l'autre parent, sans toi.",
+      "explication": "Un rituel du coucher renforce les signaux de sommeil¹ : c'est un moment d'intimité avec les parents, qui prépare à la séparation de la nuit¹. Chez les jeunes enfants, une routine du coucher régulière est associée à un endormissement plus rapide et à moins de réveils, d'après une étude sur plus de 10 000 familles². Il n'endort pas : il annonce le sommeil. Un rituel efficace est court, toujours identique, et reproductible par les deux parents.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : poser le rituel",
         "etapes": [
           "Choisir trois étapes, pas dix : par exemple change, réflexologie, berceuse, et toujours dans cet ordre.",
-          "Le garder court : 10 à 15 minutes suffisent.",
+          "Le garder court : quelques gestes, toujours les mêmes.",
           "Toujours au même endroit : la chambre, dans la pénombre.",
-          "Toujours à peu près à la même heure : à 15 minutes près, pas à la minute.",
-          "Terminer par le coucher : bébé posé sur le dos, éveillé ou endormi, dans son lit."
+          "Garder un lever à peu près régulier : ses signes de sommeil restent le guide, pas l'horloge¹.",
+          "Finir par la pose : bébé posé sur le dos, somnolent, ta main et ta voix près de lui¹. Qu'il s'endorme au sein, au biberon ou dans les bras est normal à cet âge."
         ]
       },
       "geste_doux": {
@@ -126,33 +121,34 @@
       "pour_aller_plus_loin": [
         "Le rendre partageable : l'autre parent doit pouvoir le faire à l'identique. C'est le test d'un bon rituel.",
         "L'écrire : trois lignes affichées dans la chambre, pour que tout le monde le suive, y compris un proche.",
-        "Le garder en voyage : c'est le rituel, pas le lieu, qui rassure."
+        "Le garder en voyage : c'est le rituel, pas le lieu, qui rassure.",
+        "Varier un seul geste à la fois : quand tu le souhaites, sans objectif, par exemple en confiant la fin du rituel à l'autre parent."
       ],
-      "principe": "La régularité est plus puissante que le contenu. Un rituel court, identique et partageable vaut infiniment mieux qu'un rituel riche qu'un seul parent peut tenir.",
+      "principe": "La régularité compte plus que le contenu : un rituel court, identique et partageable vaut mieux qu'un rituel riche qu'un seul parent peut tenir.",
       "erreurs_a_eviter": [
         "Construire un rituel long ou compliqué : il deviendra une contrainte impossible à déléguer.",
         "Changer l'ordre des étapes selon les soirs : c'est la stabilité qui fait le repère.",
-        "Ajouter un écran ou un jouet lumineux dans le rituel : la lumière et l'excitation retardent l'endormissement.",
-        "Attendre que le rituel « endorme » : il annonce le sommeil, il ne le provoque pas."
+        "Ajouter un écran ou un jouet lumineux dans le rituel : il doit rester calme."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme et régulier, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller pour les prises, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI ou Allo Parents Bébé (0 800 00 34 56)."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme et régulier, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller pour les prises, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI ou Allo Parents Bébé (0 800 00 34 56).",
+      "source": "Source : ¹ sante.fr, « Les bonnes pratiques pour préserver le sommeil du bébé » ; ² Mindell J.A. et al., « Bedtime routines for young children : a dose-dependent association with sleep outcomes », SLEEP, 2015, 38(5) :717-722."
     },
     {
       "categorie": "sommeil",
       "situation": "Les réveils rapprochés / Il se réveille chaque heure",
       "titre": "Regarder le début de nuit",
-      "explication": "Bébé s'endort bien, puis se réveille toutes les heures dans la première partie de la nuit. Le réflexe est de traiter le réveil. Le rendormir, le nourrir, le bercer. Mais la clé se trouve souvent en amont : une fenêtre d'éveil trop longue en fin de journée, une dette de sommeil accumulée sur la journée, ou un coucher trop tardif. Un bébé sur-fatigué dort mal, par cycles hachés. Agir sur le premier tiers de la nuit, c'est agir sur ce qui la précède : les siestes de la journée et l'heure du coucher.",
-      "ancrage": "Le réveil que tu subis à minuit se joue souvent à 18h. C'est la journée qu'on ajuste, pas la nuit.",
+      "explication": "Bébé s'endort bien, puis se réveille toutes les heures dans la première partie de la nuit. À cet âge, un cycle de sommeil dure de l'ordre de 45 à 50 minutes¹ : il passe par un micro-éveil à la fin de chaque cycle. Les éveils nocturnes restent physiologiques et diminuent avec l'âge². Le réflexe est de traiter le réveil, le rendormir, le nourrir, le bercer. Mais on peut aussi agir en amont, sur ce qui précède la nuit.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : traiter l'amont",
         "etapes": [
-          "Avancer le coucher : parfois de 20 à 30 minutes, un bébé couché avant la sur-fatigue dort mieux.",
-          "Protéger la dernière sieste : une fin de journée sans sommeil crée une dette qui hache la nuit.",
+          "Avancer le coucher : essayer 20 à 30 minutes plus tôt, un coucher plus précoce est associé à une nuit plus longue³.",
+          "Garder les siestes de la journée : un bébé de cet âge a besoin de 14 à 17 heures de sommeil par 24 heures⁴.",
           "Baisser la stimulation du soir : lumière, bruit, visites, tout descend en fin de journée.",
           "Intervenir progressivement la nuit : d'abord la voix, puis la main posée, puis le portage seulement si nécessaire.",
-          "Garder la pénombre : du début à la fin de l'intervention, la lumière reste éteinte."
+          "Garder la nuit calme : lumière basse du début à la fin de l'intervention⁴.",
+          "Attendre quelques instants : il se rendort parfois seul ; s'il se réveille vraiment et t'appelle, tu viens."
         ]
       },
       "geste_doux": {
@@ -168,18 +164,16 @@
       "pour_aller_plus_loin": [
         "Observer la journée entière : les nuits se préparent à la lumière du jour, pas à minuit.",
         "Se relayer : chaque parent prend une moitié de nuit, pour obtenir un bloc continu chacun.",
-        "Éviter d'ajouter des tétées « pour caler la nuit » : cela ne consolide pas le sommeil et fatigue tout le monde.",
-        "Accepter les réveils : à 2 mois, se réveiller la nuit reste normal et utile."
+        "Accepter les réveils : à 2 mois, se réveiller la nuit reste normal, et il se réveille aussi pour boire : on répond à sa faim."
       ],
-      "principe": "Un réveil nocturne se traite souvent en journée. La sur-fatigue est l'ennemi principal du sommeil du nourrisson, et le coucher trop tardif en est la cause la plus fréquente.",
+      "principe": "Un réveil nocturne se traite souvent en journée : siestes et heure du coucher sont les leviers à ta portée.",
       "erreurs_a_eviter": [
-        "Repousser l'heure du coucher pour « fatiguer » bébé : la sur-fatigue hache encore plus la nuit.",
-        "Supprimer une sieste de fin de journée en espérant une meilleure nuit : la dette de sommeil se paie dès le début de nuit.",
-        "Allumer la lumière et parler normalement à chaque réveil : cela relance l'éveil.",
+        "Repousser l'heure du coucher pour « fatiguer » bébé : un coucher plus tardif n'allonge pas la nuit³.",
+        "Allumer la lumière et parler normalement à chaque réveil : la nuit doit rester calme et sombre⁴.",
         "Changer de stratégie toutes les nuits : aucun repère n'a le temps de s'installer."
       ],
       "consulter_si": "Consulter si : les réveils s'accompagnent de pleurs inconsolables, de fièvre, d'un refus de boire, d'une cassure de la courbe de poids, de pauses respiratoires ou d'une respiration bruyante et gênée → pédiatre sans délai ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide, rien autour du cou, chambre des parents les six premiers mois.",
-      "source": "Source : Haute Autorité de Santé, prévention des déformations crâniennes positionnelles et de la mort inattendue du nourrisson (fiche mémo)."
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Quel est le rythme de sommeil de mon bébé ? » ; ² sante.fr, mpedia (AFPA), organisation du sommeil de 0 à 6 mois, d'après le Réseau Morphée ; ³ Adams E.L. et al., « Time for bed ! », Sleep Medicine, 2020, 73 :238-245 (étude exploratoire sur 24 nourrissons) ; ⁴ sante.fr, Santé publique France – 1000 Premiers Jours, « Le sommeil de bébé » (2024)."
     }
   ]
 }

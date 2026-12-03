@@ -12,8 +12,7 @@
       "categorie": "dents",
       "situation": "La première dent / Sa gencive est gonflée et il bave",
       "titre": "Le froid et la pression, rien d'autre",
-      "explication": "Gencives gonflées, joues rouges, mâchonnement, salivation abondante, humeur en dents de scie : la première dent se prépare. Elle apparaît le plus souvent entre 3 et 8 mois, et l'ordre d'arrivée varie d'un enfant à l'autre. Ce qui fait mal n'est pas la dent elle-même : c'est la gencive qu'elle traverse, une zone très innervée, où le froid et une pression douce apaisent.",
-      "ancrage": "Tu peux vraiment le soulager, et avec très peu de choses.",
+      "explication": "Gencives gonflées, joues rouges, mâchonnement, salive abondante, humeur en dents de scie : la première dent se prépare. Elle apparaît le plus souvent entre 3 et 8 mois, et l'ordre d'arrivée varie d'un enfant à l'autre¹. Ce qui fait mal n'est pas la dent elle-même : **c'est la gencive qu'elle traverse**, une zone très innervée, où le froid et une pression douce apaisent.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -22,7 +21,7 @@
           "Un anneau de dentition réfrigéré : sorti du réfrigérateur, jamais du congélateur.",
           "Un linge propre et frais : humidifié, à mordiller sous ta surveillance.",
           "Une pression du doigt propre : quelques secondes sur la gencive gonflée, sans forcer.",
-          "Proposer avant les repas : une gencive soulagée accepte beaucoup mieux la cuillère.",
+          "Proposer avant les repas : une gencive soulagée accepte mieux la cuillère.",
           "Alterner les supports : le soulagement dure peu, changer d'objet relance l'effet."
         ]
       },
@@ -37,32 +36,31 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Commencer le brossage dès la première dent : une brosse à poils souples, un geste très court, et un dentifrice fluoré au dosage indiqué par le professionnel.",
-        "Alléger la journée pendant la percée : une gencive douloureuse consomme déjà toute son énergie, le reste peut attendre.",
-        "Prévenir le mode de garde : la nounou ou la crèche relisent son humeur au lieu de la subir, et le rythme de la journée s'adapte."
+        "Commencer le brossage dès la première dent : brosse à poils souples, geste très court, dentifrice fluoré au dosage indiqué par le professionnel².",
+        "Alléger la journée pendant la percée : une gencive douloureuse consomme déjà toute son énergie.",
+        "Prévenir le mode de garde : la nounou ou la crèche relisent son humeur au lieu de la subir."
       ],
-      "principe": "Une gencive qui fait mal se calme par ce qu'on lui donne à sentir d'autre : du froid, un appui. C'est simple, c'est gratuit, et c'est ce qui marche le mieux. Les produits qui promettent davantage coûtent plus qu'ils n'apportent.",
+      "principe": "Une gencive qui fait mal se calme par ce qu'on lui donne à sentir d'autre : du froid, un appui. C'est simple, gratuit, et c'est ce qui marche le mieux.",
       "erreurs_a_eviter": [
         "Mettre un produit sur la gencive sans avoir demandé : le pharmacien te dira ce qui est adapté à son âge.",
-        "Placer l'anneau de dentition au congélateur : le froid extrême brûle la muqueuse.",
-        "Attribuer une fièvre, une diarrhée ou des pleurs intenses à la dent : une autre cause reste à chercher."
+        "Placer l'anneau au congélateur : le froid extrême brûle la muqueuse.",
+        "Attribuer une fièvre, une diarrhée ou des pleurs intenses à la dent : une autre cause reste à chercher¹."
       ],
       "consulter_si": "Consulter si : bébé refuse de boire, a une gencive qui saigne beaucoup, des plaques blanches dans la bouche, ou une fièvre qui dure → pédiatre ou médecin traitant.",
-      "source": "Source : Santé.fr, « Poussée dentaire » ; UFSBD (Union française pour la santé bucco-dentaire), le brossage dès la première dent."
+      "source": "Source : ¹ poussée dentaire, sante.fr ; ² brossage dès la première dent, UFSBD (Union française pour la santé bucco-dentaire)."
     },
     {
       "categorie": "dents",
       "situation": "Le refus de manger / Il refuse tout, ça pousse",
       "titre": "C'est la gencive, pas le goût",
-      "explication": "La diversification vient de commencer, et la première dent arrive : le calendrier tombe mal. Une gencive douloureuse rend le contact de la cuillère désagréable, et bébé refuse ce qu'il acceptait la veille. Ce n'est ni un dégoût, ni un recul de la diversification : c'est une bouche qui protège une zone sensible. Quelques jours de moindre appétit ne posent aucun problème à cet âge, parce que le lait reste l'aliment principal et qu'il couvre l'essentiel de ses besoins.",
-      "ancrage": "Il ne refuse pas la nourriture, il refuse la douleur. Tu peux traiter la gencive avant le repas, et laisser le repas tranquille.",
+      "explication": "La diversification vient de commencer, la première dent arrive, et le calendrier tombe mal. **Une gencive douloureuse rend la cuillère désagréable**, et bébé refuse ce qu'il acceptait la veille. Ce n'est ni un dégoût ni un recul : c'est une bouche qui protège une zone sensible. Quelques jours de moindre appétit ne posent aucun problème, parce que **le lait reste l'aliment principal**¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : soulager avant de proposer",
         "etapes": [
           "Du froid avant le repas : un anneau réfrigéré ou un linge frais, quelques minutes avant de s'installer.",
-          "Des textures apaisantes : une purée lisse et fraîche passe souvent mieux qu'une purée tiède.",
+          "Une purée lisse et fraîche : elle passe souvent mieux qu'une purée tiède.",
           "De petites quantités : quelques cuillerées suffisent, l'objectif n'est pas le volume.",
           "Garder les prises de lait habituelles : elles couvrent ses besoins pendant ces quelques jours.",
           "Repousser au repas suivant : s'il tourne la tête, on retire la cuillère et on repropose plus tard."
@@ -74,40 +72,36 @@
         "titre": "Traverser la phase",
         "etapes": [
           "Un repas court : quelques minutes, sans objectif de quantité.",
-          "Bébé assis, tronc droit : toujours, et toujours sous surveillance d'un adulte.",
-          "Un environnement calme : sans écran, sans public, sans commentaire sur ce qu'il mange.",
-          "S'arrêter s'il se braque : la prochaine proposition se passera mieux si celle-ci reste paisible."
+          "Bébé assis, tronc droit : toujours, et sous la surveillance d'un adulte.",
+          "Un environnement calme : sans écran, sans public, sans commentaire sur ce qu'il mange."
         ]
       },
       "pour_aller_plus_loin": [
-        "Compter en jours : ces phases durent quelques jours et se résolvent d'elles-mêmes.",
+        "Compter en jours : ces phases durent quelques jours et passent d'elles-mêmes.",
         "Reprendre normalement après : sans rattrapage, sans repas de compensation.",
         "Garder les nouveautés pour plus tard : un aliment découvert pendant une poussée risque d'être associé à l'inconfort."
       ],
-      "principe": "Un enfant qui a mal ne peut pas apprendre en même temps. Quel que soit le sujet, on s'occupe d'abord de ce qui fait mal : le reste repart tout seul ensuite.",
+      "principe": "Un enfant qui a mal ne peut pas apprendre en même temps. On s'occupe d'abord de ce qui fait mal : le reste repart tout seul ensuite.",
       "erreurs_a_eviter": [
         "Insister pour ne pas perdre les acquis : la diversification ne se perd pas en trois jours.",
-        "Conclure qu'il n'aime pas l'aliment proposé : il sera probablement accepté la semaine suivante.",
-        "Compenser par de plus grosses quantités de lait le lendemain : l'appétit se régule seul sur plusieurs jours."
+        "Conclure qu'il n'aime pas l'aliment proposé : il sera probablement accepté la semaine suivante."
       ],
       "consulter_si": "Consulter si : bébé refuse de boire, a de la fièvre, ne prend pas de poids, ou si le refus alimentaire dure plus de quelques jours → pédiatre ou médecin traitant.",
-      "source": "Source : ameli.fr (Assurance Maladie), poussées dentaires : symptômes, soulagement et quand consulter."
+      "source": "Source : ¹ lait aliment principal, baisse d'appétit lors des poussées dentaires sans gravité tant que la croissance est satisfaisante, sante.fr, « Diversification alimentaire du bébé : le guide complet » ; poussées dentaires : symptômes, soulagement et quand consulter, ameli.fr."
     },
     {
       "categorie": "dents",
       "situation": "Les réveils dentaires / Il se réveille : les dents ?",
       "titre": "Est-ce vraiment la dent",
-      "explication": "Il se réveille la nuit, et l'entourage a sa réponse toute prête : ce sont les dents. C'est l'explication universelle, et elle recouvre souvent autre chose. Une poussée dentaire perturbe réellement quelques nuits, et elle laisse alors des traces visibles pendant la journée, pas seulement la nuit. Autour de six mois, deux causes sont statistiquement bien plus fréquentes : la réorganisation du sommeil, qui s'achève à cette période, et les acquis moteurs que le cerveau rejoue la nuit.",
-      "ancrage": "« C'est les dents » est l'explication qui empêche de chercher. Tu as le droit de la mettre de côté quelques jours pour regarder ce qui se passe vraiment.",
+      "explication": "Il se réveille la nuit, et l'entourage a sa réponse toute prête : les dents. C'est l'explication universelle, et elle recouvre souvent autre chose. Une poussée dentaire perturbe réellement quelques nuits, et **laisse alors des traces visibles pendant la journée**, pas seulement la nuit. Autour de 6 mois, deux causes sont bien plus fréquentes : **la réorganisation du sommeil**, et les **acquis moteurs** que le cerveau rejoue la nuit.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : faire la part des choses",
         "etapes": [
-          "Chercher les signes du jour : gencive gonflée, mâchonnement, salivation, joue rouge.",
+          "Chercher les signes du jour : gencive gonflée, mâchonnement, salive, joue rouge.",
           "Regarder la durée : une dent perturbe quelques nuits, plusieurs semaines racontent autre chose.",
-          "Repérer les acquis moteurs : un retournement tout neuf explique beaucoup plus de réveils qu'une gencive.",
-          "Vérifier la fin de journée : une fenêtre d'éveil trop longue hache la nuit qui suit.",
+          "Repérer les acquis moteurs : un retournement tout neuf explique plus de réveils qu'une gencive.",
           "Intervenir par paliers : la voix, la main posée, le portage seulement si rien n'y fait."
         ]
       },
@@ -122,34 +116,32 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Soulager la gencive en journée : le froid et la pression agissent au moment où ils sont appliqués, pas 8 heures plus tard.",
-        "Tenir un relevé sur dix jours : les réveils et ce que tu observes en journée, côte à côte, rendent la cause évidente.",
-        "Se rappeler la trajectoire : les nuits se réorganisent en ce moment, et cela prend des semaines."
+        "Soulager la gencive en journée : le froid et la pression agissent quand ils sont appliqués, pas 8 heures plus tard.",
+        "Tenir un relevé sur 10 jours : les réveils et le jour, côte à côte, rendent la cause plus lisible.",
+        "Vérifier la fin de journée : une fenêtre d'éveil trop longue hache la nuit qui suit."
       ],
-      "principe": "Une explication qui sert à tout finit par ne plus rien dire. Les dents ont bon dos, et pendant qu'on les accuse, la vraie raison passe inaperçue.",
+      "principe": "Une explication qui sert à tout finit par ne plus rien dire. Pendant qu'on accuse les dents, la vraie raison passe inaperçue.",
       "erreurs_a_eviter": [
-        "Donner un antalgique chaque soir pour les dents : le médicament devient un rituel et masque la vraie cause.",
         "Changer de méthode de sommeil à chaque poussée supposée : le cadre bouge sans arrêt.",
         "Chercher une cause unique : une nuit difficile combine souvent une gencive, une fatigue et un progrès moteur."
       ],
       "consulter_si": "Consulter si : bébé a de la fièvre, refuse de boire, vomit, a la diarrhée ou une éruption, ou si les réveils s'accompagnent de pleurs inconsolables → pédiatre ou médecin traitant.",
-      "source": "Source : ameli.fr (Assurance Maladie), poussées dentaires : symptômes attribués à tort et repères de consultation."
+      "source": "Source : poussées dentaires : symptômes attribués à tort et repères de consultation, ameli.fr (Assurance Maladie)."
     },
     {
       "categorie": "dents",
       "situation": "Le mâchonnement / Il mordille tout ce qu'il attrape",
       "titre": "La bouche est son premier outil",
-      "explication": "Il porte tout à sa bouche : ses mains, ses pieds, ses jouets, tes doigts, le coin du tapis. Ce n'est pas seulement lié aux dents, c'est le mode d'exploration principal de cet âge. À six mois, la bouche est la zone la plus richement innervée de son corps : elle lui apprend les formes, les textures, les températures et les limites bien avant que ses mains ne sachent le faire. Ce geste-là est un travail, et il occupera encore une grande partie de son année.",
-      "ancrage": "La bouche est son outil de connaissance, pas un mauvais réflexe. Ce que tu peux changer, ce n'est pas son geste, c'est ce qui traîne à sa portée.",
+      "explication": "Il porte tout à sa bouche : mains, pieds, jouets, tes doigts, le coin du tapis. Ce n'est pas seulement lié aux dents, **c'est son mode d'exploration principal**. À 6 mois, la bouche est la zone la plus innervée de son corps : elle lui apprend formes, textures, températures et limites bien avant que ses mains ne sachent le faire. Ce geste-là est un travail, et il occupera encore une grande partie de son année.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : sécuriser ce qui traîne",
         "etapes": [
           "Balayer le sol du regard : tout ce qui tient dans le creux de ta main se ramasse.",
-          "Retirer les petites pièces : boutons, capuchons, morceaux détachables, risque d'étouffement.",
-          "Vérifier les jouets : rien de collé, rien de vissé, aucune ficelle, aucun cordon.",
-          "Offrir des supports sûrs : anneau de dentition, linge propre, objets assez gros et solides."
+          "Retirer les petites pièces : boutons, capuchons, morceaux détachables.",
+          "Vérifier les jouets : rien de collé, rien de vissé, aucune ficelle ni cordon.",
+          "Offrir des supports sûrs : anneau de dentition, linge propre, objets gros et solides."
         ]
       },
       "geste_doux": {
@@ -157,33 +149,30 @@
         "couleur_texte": "#085041",
         "titre": "Enrichir l'exploration",
         "etapes": [
-          "Varier les textures : tissu, bois lisse, silicone, quelques objets seulement plutôt que dix.",
+          "Varier les textures : tissu, bois lisse, silicone, quelques objets plutôt que dix.",
           "Nommer ce qu'il touche : « c'est dur », « c'est doux », les mots accompagnent la découverte.",
-          "Le laisser explorer ses pieds : à cet âge, ils sont un support d'exploration majeur.",
-          "Laisser durer sans intervenir : quand il porte un objet à la bouche, il travaille.",
-          "S'arrêter s'il se détourne : c'est ainsi qu'il indique qu'il en a assez."
+          "Le laisser explorer ses pieds : à cet âge, ils sont un support d'exploration majeur."
         ]
       },
       "pour_aller_plus_loin": [
         "Sécuriser la maison en avance : ce qu'il n'attrape pas encore, il l'attrapera dans quelques jours.",
-        "Choisir les anneaux d'un seul tenant : une seule pièce de silicone ou de caoutchouc, sans perle ni cordon.",
-        "Ranger les piles boutons hors de portée : télécommandes, balances, cartes musicales, bougies, la pile ne se voit pas dans l'objet."
+        "Choisir des anneaux d'un seul tenant : une pièce de silicone ou de caoutchouc, sans perle ni cordon.",
+        "Ranger les piles boutons hors de portée : télécommandes, balances, cartes musicales, bougies¹."
       ],
       "principe": "Chez le tout-petit, la bouche apprend avant les mains. Il n'y a rien à mettre à la place de ce geste : tout le travail consiste à rendre sûr ce qu'il peut attraper.",
       "erreurs_a_eviter": [
         "Retirer les objets de sa bouche à chaque fois : il perd sa principale source d'information sur le monde.",
         "Laisser à portée des objets assez petits pour passer dans un rouleau de papier toilette : ils peuvent être avalés.",
-        "Laisser un anneau fendu ou abîmé à portée : il se remplace dès qu'il se dégrade."
+        "Laisser un anneau fendu ou abîmé : il se remplace dès qu'il se dégrade."
       ],
       "consulter_si": "Consulter si : bébé a avalé un objet ou une pile bouton, même sans symptôme → appeler le 15. Toux persistante ou gêne à respirer → pédiatre ; le 15 en cas de difficulté à respirer.",
-      "source": "Source : Santé publique France, prévention des ingestions de piles boutons chez le jeune enfant."
+      "source": "Source : ¹ prévention des ingestions de piles boutons chez le jeune enfant, Santé publique France."
     },
     {
       "categorie": "dents",
       "situation": "Le menton irrité / Rouge à force de baver",
       "titre": "Protéger la peau avant qu'elle rougisse",
-      "explication": "La salive coule en permanence, et la peau du menton, du cou et parfois du torse rougit, tiraille, se craquelle. La salive est irritante par nature, et une peau de nourrisson, très fine, s'abîme vite quand elle reste humide des heures durant. Ce n'est pas un problème dentaire, c'est un problème de peau. Les plis du cou, où l'humidité stagne le plus, sont presque toujours la zone qui marque en premier.",
-      "ancrage": "Ce n'est pas la dent qu'on traite ici, c'est la peau. Sécher souvent et protéger avec un produit simple suffit dans la grande majorité des cas.",
+      "explication": "La salive coule en permanence, et la peau du menton, du cou, parfois du torse rougit, tiraille, se craquelle. **La salive est irritante par nature**, et une peau de nourrisson, très fine, s'abîme vite quand elle reste humide des heures. Ce n'est pas un problème dentaire, c'est **un problème de peau**. Les plis du cou, où l'humidité stagne, marquent presque toujours en premier¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -191,9 +180,9 @@
         "etapes": [
           "Tamponner souvent : un linge doux, plusieurs fois par jour, en tapotant plutôt qu'en frottant.",
           "Nettoyer à l'eau tiède : sans savon, une à deux fois par jour.",
-          "Sécher soigneusement : en insistant sous le menton et derrière les oreilles.",
+          "Sécher soigneusement : sous le menton, dans les plis, derrière les oreilles.",
           "Appliquer un émollient simple : sans parfum, en couche fine, sur la zone rouge.",
-          "Changer bavoir et vêtements dès qu'ils sont humides : une couche de tissu mouillé entretient l'irritation."
+          "Changer bavoir et vêtements dès qu'ils sont humides : un tissu mouillé entretient l'irritation."
         ]
       },
       "geste_doux": {
@@ -203,24 +192,21 @@
         "etapes": [
           "Le prévenir avant de commencer : « je vais mettre de la crème », toujours la même phrase.",
           "Réchauffer la crème entre tes doigts : une crème froide sur une peau irritée fait sursauter.",
-          "Poser, ne pas étaler : déposer par petites touches et laisser fondre, sans mouvement de va-et-vient.",
-          "Laisser respirer : quelques minutes sans bavoir, à l'air libre, juste après le soin.",
-          "S'arrêter s'il se crispe : le soin doit rester court, quitte à le finir plus tard."
+          "Poser, ne pas étaler : par petites touches, sans va-et-vient, puis quelques minutes sans bavoir."
         ]
       },
       "pour_aller_plus_loin": [
         "Écarter les produits parfumés : lingettes, laits parfumés et poudres aggravent l'irritation.",
-        "Écarter les huiles essentielles : elles sont contre-indiquées chez le nourrisson.",
-        "Protéger avant l'irritation : appliquer l'émollient le matin, avant les heures de bave intense, plutôt qu'une fois la peau rouge."
+        "Utiliser des huiles essentielles : interdit chez le bébé et le jeune enfant, ni sur la peau ni en diffusion.",
+        "Protéger avant l'irritation : l'émollient le matin, avant les heures de bave intense, plutôt qu'une fois la peau rouge."
       ],
-      "principe": "Une peau que la salive abîme se répare par ce qu'on lui enlève, pas par ce qu'on lui ajoute. C'est le linge passé dix fois dans la journée qui fait le travail, pas la crème la plus riche.",
+      "principe": "Une peau que la salive abîme se répare par ce qu'on lui enlève plus que par ce qu'on lui ajoute : c'est le linge passé dix fois dans la journée qui fait le travail.",
       "erreurs_a_eviter": [
         "Frotter la peau irritée pour la nettoyer : le frottement retire la fine couche qui la protège.",
-        "Utiliser des lingettes parfumées ou du talc : ils irritent une peau déjà à vif.",
         "Multiplier les produits différents : plus la liste s'allonge, plus il devient impossible de savoir lequel irrite."
       ],
       "consulter_si": "Consulter si : la peau suinte, saigne ou se couvre de croûtes jaunâtres, si les plaques s'étendent, ou si bébé a de la fièvre → pédiatre ou médecin traitant.",
-      "source": "Source : ameli.fr (Assurance Maladie), peau sèche et irritations de l'enfant : soins quotidiens et quand consulter."
+      "source": "Source : ¹ peau sèche et irritations de l'enfant : soins quotidiens et quand consulter, ameli.fr (Assurance Maladie)."
     }
   ]
 }

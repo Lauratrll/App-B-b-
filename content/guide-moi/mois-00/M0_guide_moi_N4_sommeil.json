@@ -13,17 +13,15 @@
       "situation": "Le jour et la nuit / Il confond les deux",
       "titre": "Installer les repères dès maintenant",
       "explication": "Ton bébé ne confond pas le jour et la nuit : il ne les distingue pas encore. L'horloge interne qui synchronise le sommeil sur la lumière n'est pas mature à la naissance ; elle se met en place progressivement au cours des premiers mois, chaque bébé à son rythme. Ce que tu peux faire n'est pas de « lui apprendre » la nuit, mais de lui donner les repères qui aideront son horloge à se caler : lumière et bruit le jour, pénombre et calme la nuit, et une régularité tranquille. Rien de tout cela ne donne de résultat immédiat. C'est un semis, pas un interrupteur.",
-      "ancrage": "Tu ne rates rien : cette horloge-là ne s'installe pas sur commande. Poser les repères dès maintenant est utile même si la nuit ne change pas encore.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : marquer la différence jour/nuit",
         "etapes": [
-          "Le jour, vivre normalement : lumière naturelle, volets ouverts, bruits de la maison, siestes dans la pièce de vie.",
+          "Le jour, vivre normalement : volets ouverts dès le matin, lumière naturelle, bruits habituels de la maison.",
           "La nuit, tout réduire : lumière très basse, pas de parole superflue, gestes lents, aucune stimulation.",
           "Changes de nuit minimalistes : couche seulement si nécessaire, dans la pénombre, sans jeu ni échange de regard prolongé.",
-          "Tétées de nuit calmes : nourrir dans le noir ou presque, puis recoucher directement.",
-          "Sortir dehors chaque jour : quelques minutes de lumière naturelle sont le signal le plus puissant pour son horloge."
+          "Tétées de nuit calmes : nourrir dans le noir ou presque, puis recoucher directement."
         ]
       },
       "geste_doux": {
@@ -38,26 +36,25 @@
       },
       "pour_aller_plus_loin": [
         "Répéter la même séquence : le rituel du soir vaut par sa régularité, pas par son contenu.",
-        "Ne pas attendre de résultat rapide : sa propre mélatonine ne démarre que vers 3 mois, et son rythme jour-nuit s'affine ensuite pendant des mois, chaque bébé à son rythme.",
+        "Ne pas attendre de résultat rapide : sa propre mélatonine ne démarre que vers 3 mois, et son rythme jour-nuit s'affine ensuite pendant des mois.",
         "Protéger ton propre sommeil : dormir quand bébé dort, même en journée. Le sommeil parental n'est pas un luxe.",
         "Se relayer la nuit : alterner les levers entre parents, pour que chacun dispose d'un bloc de sommeil continu."
       ],
       "principe": "On n'apprend pas la nuit à un nouveau-né : on lui donne des repères et on laisse son horloge mûrir. La régularité des signaux compte plus que la fermeté des horaires.",
       "erreurs_a_eviter": [
-        "Garder bébé éveillé le jour pour « épuiser sa réserve » : la sur-fatigue dégrade les nuits.",
+        "Le garder éveillé le jour pour qu'il dorme la nuit : réveiller un nouveau-né risque de désynchroniser son rythme de sommeil.",
         "Allumer la lumière franche et parler normalement pendant les réveils nocturnes : cela relance l'éveil.",
         "Comparer aux nuits d'un autre bébé du même âge : la fourchette est très large.",
-        "Chercher à instaurer des horaires stricts dès les premières semaines : le rythme viendra, il ne s'impose pas."
+        "Lui imposer des horaires avant 3 à 4 mois : à cet âge, on suit son rythme."
       ],
       "consulter_si": "Consulter si : bébé est difficile à réveiller pour les prises, dort de façon anormalement continue sans se réveiller pour boire, ou au contraire ne dort quasiment jamais avec une agitation constante et une prise de poids insuffisante → pédiatre ou PMI. Rappel du couchage sûr : toujours sur le dos, dans son lit, matelas ferme, sans objet ni cale, rien autour du cou, dans la chambre des parents les six premiers mois.",
-      "source": "Source : Santé publique France, le couchage sécurisé du nourrisson et la prévention de la mort inattendue du nourrisson."
+      "source": "Source : couchage sécurisé, Santé publique France ; rythme de sommeil, donneurs de temps et lumière, sante.fr (« Sommeil normal du bébé : de la naissance à 3 ans ») ; rythme veille-sommeil, mpedia (AFPA)."
     },
     {
       "categorie": "sommeil",
       "situation": "L'endormissement en bras / Il ne dort que contre moi",
-      "titre": "La co-régulation, et comment en sortir",
-      "explication": "S'endormir seul est une compétence qui se construit. Elle n'est pas disponible à la naissance. Un nouveau-né a besoin d'un autre système nerveux pour calmer le sien : ta chaleur, ton rythme cardiaque, ton odeur et ta respiration lui donnent littéralement le tempo. C'est ce qu'on appelle la co-régulation, et c'est le socle sur lequel s'appuiera plus tard son autonomie de sommeil. S'endormir dans tes bras à cet âge n'est donc pas une mauvaise habitude à corriger : c'est le fonctionnement normal, et la fourchette est large pour la suite.",
-      "ancrage": "Tu ne crées pas de dépendance : tu réponds à un besoin. Les bras, à cet âge, sont l'outil d'endormissement le plus adapté qui existe.",
+      "titre": "Les bras d'abord, le lit ensuite",
+      "explication": "À cet âge, ton bébé a besoin de toi pour se calmer, et ta chaleur, ta voix et tes bras l'apaisent. S'endormir dans tes bras n'est donc pas une mauvaise habitude à corriger : répondre à ce besoin l'aide à développer un attachement sécurisant.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -65,8 +62,8 @@
         "etapes": [
           "Repérer les signaux de fatigue : bâillements, regard qui se perd, agitation, frottement des yeux, proposer le coucher à ce moment-là.",
           "Bercer lentement : mouvement régulier et continu, sans à-coups, ta voix basse en fond.",
-          "Rester éveillé : en bras ou en peau à peau, son visage visible. Si tu sens le sommeil venir, c'est le lit qui prend le relais, jamais le canapé ni le fauteuil.",
-          "Pose contenue : le descendre contre toi, penché sur le côté, puis le remettre sur le dos, une main sur son ventre.",
+          "Rester éveillé toi aussi : en bras ou en peau à peau, son visage visible. Si tu sens le sommeil venir, c'est le lit qui prend le relais, jamais le canapé ni le fauteuil.",
+          "Le poser sur le dos, dans son lit : le garder contre toi jusqu'au matelas, une main sur son ventre.",
           "S'il se réveille, le reprendre : il n'y a rien à prouver, et aucune pose ne réussit à tous les coups."
         ]
       },
@@ -81,27 +78,23 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Varier les modes d'endormissement : bras, portage, lit avec ta main posée, pour qu'aucun ne devienne la seule voie possible.",
         "Faire endormir par l'autre parent : cela desserre la charge et élargit ses repères de sécurité.",
         "Coucher éveillé quand il est très calme : parfois, posé détendu, il s'endort seul, sans jamais en faire un objectif.",
-        "Ne pas chercher l'autonomie maintenant : elle se construira plus tard, chaque enfant à son rythme ; rien n'est à forcer avant plusieurs mois."
+        "Choisir le moment : savoir s'endormir seul est un apprentissage que les parents commencent quand ils le décident, dès les premiers mois pour certains, plus tard pour d'autres."
       ],
-      "principe": "L'autonomie de sommeil ne s'enseigne pas, elle arrive. Ce qui la prépare, c'est la répétition d'endormissements paisibles, peu importe la façon dont ils se font aujourd'hui.",
+      "principe": "Répondre à son besoin de bras ne le rend pas dépendant : à cet âge, c'est ce qui l'apaise.",
       "erreurs_a_eviter": [
-        "Laisser pleurer un nouveau-né pour lui « apprendre » à s'endormir : inefficace à cet âge et source de stress.",
-        "Poser bébé tête la première : la sensation de chute déclenche le réflexe de sursaut.",
-        "Ajouter cale-bébé, coussin ou tour de lit pour recréer les bras : ces objets augmentent le risque d'étouffement.",
-        "Culpabiliser de le bercer : bercer un nouveau-né n'hypothèque rien de son sommeil futur."
+        "Le laisser pleurer pour qu'il se calme seul : c'est une idée fausse, quand il pleure il a besoin qu'on lui réponde rapidement et calmement.",
+        "Ajouter cale-bébé, coussin ou tour de lit pour recréer les bras : ces objets augmentent le risque d'étouffement."
       ],
       "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir, même porté, même nourri, plusieurs jours de suite ; s'il est anormalement mou ou difficile à réveiller ; si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, ou Allo Parents Bébé (0 800 00 34 56). Le couchage reste toujours sur le dos, dans son propre lit, matelas ferme, sans objet autour.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment bien coucher un bébé."
+      "source": "Source : couchage, ameli.fr (Assurance Maladie) ; répondre aux pleurs, Santé publique France (1000 premiers jours, « Calmer les pleurs de bébé ») ; attachement et bras, sante.fr (« Pleurs de mon enfant, les comprendre et les calmer », mpedia, AFPA) ; s'endormir seul, sante.fr (« Les bonnes pratiques pour préserver le sommeil du bébé »)."
     },
     {
       "categorie": "sommeil",
       "situation": "Le réflexe de sursaut / Il sursaute quand je le pose",
       "titre": "Réussir la pose dans le lit",
-      "explication": "Au moment où tu le poses, ton bébé écarte brusquement les bras, ouvre les mains, et se réveille en pleurant. C'est le réflexe de Moro : un réflexe archaïque normal, déclenché par la sensation de perte d'appui. Le corps croit tomber. Il est présent à la naissance et s'atténue de lui-même au cours des premiers mois. On ne le supprime pas : on l'évite, en supprimant la sensation de chute. Cela se joue dans la manière de poser, l'ordre des appuis, et le temps de contact maintenu après la pose.",
-      "ancrage": "Ce n'est pas toi qui « poses mal » : c'est un réflexe que son cerveau n'a pas encore rangé. Il existe une manière de faire qui le déclenche beaucoup moins.",
+      "explication": "Au moment où tu le poses, ton bébé écarte brusquement les bras, ouvre les mains, et se réveille en pleurant. C'est le réflexe de Moro : un réflexe archaïque du nouveau-né, lié à une peur soudaine. Il est caractéristique des premiers mois et s'efface peu à peu quand bébé acquiert le contrôle de ses mouvements. On ne le supprime pas : la manière de le poser peut aider.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -109,9 +102,9 @@
         "etapes": [
           "Attendre qu'il soit détendu : bras relâchés, mains ouvertes, respiration lente et régulière.",
           "Rester tout près : garder bébé contre ton torse en te penchant très près du matelas, puis le tourner sur le dos, sans distance de chute.",
-          "Poser les pieds d'abord : puis le siège, puis le dos, puis la tête, la tête en dernier, toujours.",
-          "Maintenir la pression : garder tes deux mains sur lui, une sur le torse, une sur les jambes, sans bouger.",
-          "Se retirer par étapes : enlever une main, attendre, puis l'autre, ta voix continue pendant le retrait."
+          "Garder tes mains sur lui : une sur le torse, une sur les jambes, sans bouger.",
+          "Se retirer par étapes : enlever une main, attendre, puis l'autre, ta voix continue pendant le retrait.",
+          "Le reprendre s'il sursaute : il a besoin d'être pris dans tes bras et rassuré."
         ]
       },
       "geste_doux": {
@@ -126,24 +119,21 @@
       },
       "pour_aller_plus_loin": [
         "Préparer le lit avant : matelas ferme et plat, gigoteuse adaptée, rien d'autre dans le lit, pour que la pose ne s'improvise pas.",
-        "Préchauffer le lit avec ta main : la différence de température au moment de la pose participe au réveil.",
         "Attendre que le réflexe s'atténue : il diminue de lui-même au fil des mois, chaque bébé à son rythme."
       ],
-      "principe": "On n'annule pas un réflexe archaïque, on évite de le déclencher. Poser pieds d'abord, attendre qu'il soit détendu et garder les mains sur lui après la pose valent mieux que n'importe quel accessoire.",
+      "principe": "On n'annule pas un réflexe archaïque : on rassure bébé quand il se déclenche, et on garde les mains sur lui à la pose.",
       "erreurs_a_eviter": [
-        "Poser bébé tête la première. C'est le geste qui déclenche le plus sûrement le réflexe.",
         "Utiliser cale-bébé, réducteur ou coussin de positionnement : dangereux, ils augmentent le risque d'enfouissement et d'étouffement.",
         "Coucher sur le côté ou sur le ventre pour éviter les sursauts. Le couchage sur le dos reste la seule position sûre."
       ],
       "consulter_si": "Consulter si : le réflexe de sursaut est absent d'un seul côté, si tu observes des mouvements rythmés et répétés que tu ne peux pas arrêter en tenant le membre, une raideur permanente ou une mollesse inhabituelle → pédiatre, et le 15 en cas de mouvements anormaux avec perte de contact. Rappel : couchage sur le dos, matelas ferme, lit vide, rien autour du cou, chambre des parents les six premiers mois.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), le sommeil de bébé et le couchage en sécurité."
+      "source": "Source : réflexe de Moro, sante.fr (mpedia, AFPA, 2024) ; réflexe absent d'un seul côté, MedlinePlus (NIH) ; couchage sûr, 1000-premiers-jours.fr (Santé publique France)."
     },
     {
       "categorie": "sommeil",
       "situation": "Le sommeil agité / Il dort peu et bouge beaucoup",
       "titre": "Ce qui est normal, ce qui se vérifie",
-      "explication": "Le sommeil du nouveau-né n'a rien à voir avec le tien. Il est fait de cycles courts, très riches en sommeil agité : bébé bouge, grogne, grimace, ouvre les yeux, semble se réveiller, alors qu'il dort. Ce sommeil-là n'est pas un mauvais sommeil : c'est celui qui construit son cerveau. L'erreur la plus fréquente est de le prendre dans les bras au moindre bruit, et de le réveiller pour de bon. Les durées varient énormément d'un bébé à l'autre, et la fourchette normale est très large : ce n'est pas une compétition.",
-      "ancrage": "Un bébé qui bouge et grogne n'est pas forcément réveillé. Attendre quelques instants avant d'intervenir est souvent le geste le plus utile de la nuit.",
+      "explication": "Le sommeil du nouveau-né n'a rien à voir avec le tien. Il s'endort toujours en sommeil agité : bébé bouge, grogne, grimace, ouvre les yeux, semble se réveiller, alors qu'il dort. C'est normal, et il n'est pas utile de le réveiller pour le réconforter. Les durées varient énormément d'un bébé à l'autre, et la fourchette normale est très large : ce n'est pas une compétition.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -172,15 +162,15 @@
         "Ne pas viser des nuits complètes : les réveils nocturnes sont normaux et utiles pendant de longs mois.",
         "Tenir un repère simple : quelques notes sur les heures de sommeil suffisent si tu veux en parler au pédiatre."
       ],
-      "principe": "Le sommeil agité du nouveau-né est un sommeil normal, pas un sommeil raté. Attendre avant d'intervenir évite de transformer une agitation passagère en réveil complet.",
+      "principe": "Le sommeil agité est à respecter : ce n'est pas un sommeil raté.",
       "erreurs_a_eviter": [
-        "Prendre bébé dans les bras au premier grognement : c'est souvent le geste qui le réveille.",
+        "Prendre bébé dans les bras au premier grognement : cela le réveille et désynchronise son sommeil.",
         "Surchauffer la chambre ou trop le couvrir. La surchauffe est un facteur de risque, la pièce doit rester entre 18 et 20 °C.",
         "Chercher à obtenir des nuits complètes à cet âge. Cela n'existe pas encore, et le viser fabrique de la déception.",
         "Ajouter des objets dans le lit pour l'apaiser. Le lit reste vide : pas de doudou, ni couverture, ni tour de lit."
       ],
       "consulter_si": "Consulter si : bébé dort très peu et ne prend pas de poids, s'il est agité en permanence et inconsolable, s'il est au contraire difficile à réveiller pour les prises, ou s'il présente une gêne à respirer ou des pauses respiratoires → pédiatre sans délai, et le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide, rien autour du cou, pièce à 18-20 °C.",
-      "source": "Source : Haute Autorité de Santé, prévention des déformations crâniennes positionnelles et de la mort inattendue du nourrisson (fiche mémo)."
+      "source": "Source : sommeil agité, sante.fr (« Quel est le rythme de sommeil de mon bébé ? ») et INSPQ (Québec), sommeil dans les premières semaines de vie ; couchage et déformations crâniennes positionnelles, Haute Autorité de Santé (fiche mémo)."
     }
   ]
 }

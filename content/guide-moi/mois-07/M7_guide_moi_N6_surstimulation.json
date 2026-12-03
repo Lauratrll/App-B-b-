@@ -12,8 +12,7 @@
       "categorie": "stimu",
       "situation": "Le trop de bras / Il s'agite dans leurs bras",
       "titre": "Traduire ses signaux à l'entourage",
-      "explication": "On se le passe, on le chatouille, on l'appelle, on le photographie, et il s'agite, se raidit, finit par hurler. À 7 mois, il ne sait pas dire stop, et il vient en plus d'entrer dans la peur de l'étranger. Il envoie pourtant des signaux clairs : il détourne le regard, se cambre, cherche ton visage, se fige. Personne autour de lui ne les lit.",
-      "ancrage": "Traduire pour lui n'est pas de l'impolitesse : c'est ce que ferait n'importe quel adulte pour quelqu'un qui ne peut pas parler.",
+      "explication": "On se le passe, on le chatouille, on l'appelle, on le photographie, et il s'agite, se raidit, finit par hurler. À 7 mois, **il ne sait pas dire stop**, mais il envoie des signaux clairs : il détourne le regard, se cambre, cherche ton visage, se fige. Personne autour de lui ne les lit.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -21,8 +20,7 @@
         "etapes": [
           "Lire les signaux : regard qui fuit, corps qui se cambre, visage qui se fige, recherche de ton visage.",
           "Le reprendre sans attendre : « il a besoin d'une pause », c'est une phrase complète.",
-          "Ne pas le faire circuler : un ou deux adultes maximum, pas un passage de bras en bras.",
-          "Le garder contre toi : il observe depuis sa base sûre, sans être exposé.",
+          "Limiter les bras : un ou deux adultes, pas de passage de main en main.",
           "Sortir de la pièce si nécessaire : quelques minutes au calme suffisent souvent."
         ]
       },
@@ -31,40 +29,34 @@
         "couleur_texte": "#085041",
         "titre": "Se retirer ensemble",
         "etapes": [
-          "Changer de pièce : un coin calme, loin des voix, avec lui contre toi.",
-          "Lui dire ce qui vient de se passer : « il y avait beaucoup de monde, maintenant c'est fini ».",
-          "Un objet à lui : son doudou ou un livre en tissu, qu'il explore à son rythme.",
-          "Revenir quand il est prêt : il le montre en se tournant à nouveau vers les autres."
+          "Un coin calme : loin des voix, lui contre toi.",
+          "Dire ce qui vient de se passer : « il y avait beaucoup de monde, maintenant c'est fini ».",
+          "Un objet à lui : doudou ou livre en tissu, qu'il explore à son rythme."
         ]
       },
       "pour_aller_plus_loin": [
-        "Cadrer avant : durée courte, un ou deux visiteurs, pas de passage de bras, annoncé avant la visite.",
-        "Expliquer la peur de l'étranger : « il commence à faire la différence, c'est un progrès », cela évite les vexations.",
-        "Ne pas s'excuser de sa réaction : elle est normale et attendue à cet âge.",
-        "Protéger la fin de journée : éviter les visites dans la fenêtre où il est déjà saturé."
+        "Cadrer avant la visite : durée courte, un ou deux visiteurs, annoncés d'avance.",
+        "Protéger la fin de journée : pas de visite dans la fenêtre où il est déjà saturé."
       ],
-      "principe": "À cet âge, un bébé ne peut pas se protéger seul d'un trop-plein de monde : quelqu'un le fait pour lui, et c'est le rôle du parent.",
+      "principe": "À cet âge, un bébé ne peut pas se protéger seul d'un trop-plein de monde : quelqu'un le fait pour lui, et c'est toi.",
       "erreurs_a_eviter": [
         "Le faire passer de bras en bras pour ne vexer personne : chaque nouveau visage relance la charge.",
-        "Forcer le contact avec une personne qu'il ne connaît pas : il apprend que son signal ne sert à rien.",
         "Réveiller bébé pour qu'il « profite » des visiteurs : la visite se fait sur un sommeil qu'il n'a pas."
       ],
-      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, s'il refuse de boire, présente de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), les étapes du développement de bébé."
+      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, refuse de boire, a de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence."
     },
     {
       "categorie": "stimu",
       "situation": "L'immobilisation en sortie / Il se débat en poussette",
       "titre": "Bouger avant, pas pendant",
-      "explication": "Depuis qu'il se déplace au sol, rester sanglé est devenu une contrainte physique, plus seulement un ennui. Un enfant qui vient de découvrir qu'il peut aller chercher lui-même ce qu'il voit supporte mal qu'on l'attache face à des rayons pleins de choses hors de portée. Ce n'est donc plus la durée de la sortie qui décide, c'est le rapport entre le temps immobile et le temps où il a pu bouger avant. Une sortie qui suit une heure au sol se passe tout autrement qu'une sortie qui suit une sieste et un trajet en voiture.",
-      "ancrage": "Courses, rendez-vous : tu n'as pas toujours le choix du moment. Quand tu ne peux pas, même un court moment au sol avant de partir compte.",
+      "explication": "Depuis qu'il se déplace au sol, rester sanglé est devenu **une contrainte physique**, plus seulement un ennui. Maintenant qu'il peut aller chercher ce qu'il voit, il supporte mal d'être attaché face à des rayons pleins de choses hors de portée. Ce n'est plus la durée de la sortie qui décide, c'est **le rapport entre le temps immobile et le temps où il a pu bouger avant**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : sortir après le sol",
         "etapes": [
-          "30 minutes au sol avant de partir : c'est le réglage le plus efficace.",
-          "Lui donner quelque chose à tenir : un objet à lui, jamais un produit du rayon.",
+          "Du sol avant de partir : le plus longtemps possible, c'est le réglage le plus efficace.",
+          "Lui donner quelque chose à tenir : un objet à lui, pas un produit du rayon.",
           "Le sortir une fois à mi-parcours : le porter 2 minutes suffit à relâcher le corps.",
           "Nommer ce qu'il voit : sa main ne peut pas attraper, ta voix peut désigner.",
           "Partir au premier raidissement : il se cambre avant de crier."
@@ -73,43 +65,37 @@
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Réflexologie : décharger le trop-plein",
-        "etapes": [],
-        "lien_reflexologie": {
-          "id": "frustration-motrice",
-          "titre": "Frustration motrice"
-        }
+        "titre": "Un portage qui bouge avec toi",
+        "etapes": [
+          "Le porter contre toi pour les sorties courtes : son corps bouge avec le tien.",
+          "Marcher à pas lents : sans te balancer, le temps qu'il relâche ses épaules."
+        ]
       },
       "pour_aller_plus_loin": [
-        "Éviter d'enchaîner la voiture et le caddie : deux immobilisations d'affilée, c'est ce qui casse une sortie.",
-        "Préférer le portage pour les sorties courtes : son corps bouge avec le tien.",
+        "Éviter d'enchaîner la voiture et le caddie : deux immobilisations d'affilée cassent une sortie.",
         "Garder un objet réservé aux sorties : sorti seulement là, il garde son intérêt.",
         "Reporter sans culpabiliser : une course remise à demain vaut mieux qu'une course finie en crise."
       ],
       "principe": "Un enfant qui vient d'apprendre à se déplacer tolère l'immobilité en proportion de ce qu'il a bougé avant.",
       "erreurs_a_eviter": [
-        "Le rattacher aussitôt qu'il proteste : son corps a besoin de quelques secondes libres, pas d'une lutte.",
-        "Lui donner un produit du rayon pour le calmer : il faudra le reprendre, et la crise arrivera là.",
         "Prolonger « puisqu'on y est » : le temps immobile s'additionne, il ne se remet pas à zéro.",
-        "Le laisser debout dans le caddie : les chutes de caddie envoient chaque année des enfants aux urgences."
+        "Le laisser debout dans le caddie : les chutes de caddie envoient des enfants aux urgences."
       ],
-      "consulter_si": "Consulter si : il se raidit fortement et de façon répétée dès qu'on le porte ou l'installe, s'il ne se détend jamais au sol, s'il refuse toute position sur le ventre, ou s'il paraît douloureux quand on le manipule → pédiatre ou médecin traitant."
+      "consulter_si": "Consulter si : il se raidit fortement et de façon répétée dès qu'on le porte ou l'installe, ne se détend jamais au sol, refuse toute position sur le ventre, ou paraît douloureux quand on le manipule → pédiatre ou médecin traitant."
     },
     {
       "categorie": "stimu",
       "situation": "La télé de compagnie / Je suis seule, je l'allume",
       "titre": "Remplacer l'image par du son",
-      "explication": "Ce qui gêne dans l'écran allumé, ce n'est pas le bruit, c'est l'image qui change. Elle capte le regard d'un bébé de 7 mois qui vient tout juste de pouvoir se déplacer vers ce qui l'attire, elle interrompt son exploration à chaque plan, et elle réduit le nombre de mots que les adultes lui adressent. La recommandation nationale est nette : pas d'écran avant 3 ans, bruit de fond compris. Le son seul ne produit rien de tout cela.",
-      "ancrage": "Allumer la télévision quand on passe des journées seule avec un bébé, c'est humain, et cela ne dit rien de toi comme mère.",
+      "explication": "Ce qui gêne dans l'écran allumé, ce n'est pas le bruit, c'est **l'image qui change**. Elle capte le regard d'un bébé qui vient de pouvoir aller vers ce qui l'attire, interrompt son exploration, et réduit les mots que les adultes lui adressent. La recommandation nationale est nette : **pas d'écran avant 3 ans, bruit de fond compris**¹. Le son seul, lui, ne coûte rien à son attention.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : échanger la source",
         "etapes": [
           "Éteindre l'écran, allumer la radio : le bruit humain reste, l'image disparaît.",
-          "Choisir un podcast ou de la musique : une voix continue tient très bien compagnie.",
-          "Garder l'écran pour un moment choisi : quand il dort, ou quand il n'est pas dans la pièce.",
-          "Poser une règle simple : pas d'image allumée quand il joue au sol.",
+          "Choisir une musique ou un podcast : une voix continue tient très bien compagnie.",
+          "Garder l'écran pour un moment choisi : quand il dort ou n'est pas dans la pièce.",
           "Commenter ce que tu fais à voix haute : c'est ce qui lui apporte le plus, et cela te fait parler."
         ]
       },
@@ -118,33 +104,29 @@
         "couleur_texte": "#085041",
         "titre": "Lui rendre le sol",
         "etapes": [
-          "T'asseoir au sol : à sa hauteur, avec un seul jouet entre vous.",
+          "T'asseoir à sa hauteur : un seul jouet entre vous.",
           "Nommer ce que tu fais : « je prends le panier, je le pose », tout bas.",
-          "Chanter une comptine lente : la même, deux ou trois fois de suite.",
           "Te laisser guider : il montre l'objet qui l'intéresse, tu le suis."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir la recommandation : pas d'écran avant trois ans, bruit de fond compris.",
         "Repérer les moments où l'écran s'allume tout seul : le repas, la fin de journée, le retour des courses.",
-        "Ne pas viser le zéro absolu du jour au lendemain : commencer par les heures de jeu au sol.",
+        "Ne pas viser le zéro du jour au lendemain : commencer par les heures de jeu au sol.",
         "Chercher une compagnie réelle en parallèle : la radio comble le silence, elle ne remplace pas un contact."
       ],
-      "principe": "Une voix qui parle dans une pièce ne coûte rien à son attention, une image lui en coûte à chaque plan.",
+      "principe": "Allumer la télévision quand on passe des journées seule avec un bébé, c'est humain. Un son tient compagnie, une image coûte à son attention.",
       "erreurs_a_eviter": [
         "Baisser le son plutôt qu'éteindre : une image muette reste une lumière qui change.",
-        "Se dire qu'il est trop petit pour être gêné : c'est à cet âge que l'attention se construit.",
-        "Utiliser une vidéo pour le calmer : l'apaisement est immédiat, et le contrecoup arrive juste après."
+        "Utiliser une vidéo pour le calmer : l'apaisement est immédiat, le contrecoup arrive juste après."
       ],
-      "consulter_si": "Consulter si : il ne réagit ni aux sons ni à ton appel, s'il ne suit pas des yeux un objet qui bouge, s'il ne babille pas du tout, ou s'il paraît absent quand on lui parle → pédiatre ou PMI. Le sujet des écrans se discute aussi lors du bilan des neuf mois.",
-      "source": "Source : Haut Conseil de la santé publique, avis sur les effets de l'exposition des enfants et des jeunes aux écrans ; repères du carnet de santé."
+      "consulter_si": "Consulter si : il ne réagit ni aux sons ni à ton appel, ne suit pas des yeux un objet qui bouge, ne babille pas du tout, ou paraît absent quand on lui parle → pédiatre ou PMI. Le sujet des écrans se discute aussi lors des examens du carnet de santé.",
+      "source": "Source : ¹ avant 3 ans, exposition aux écrans proscrite, y compris en bruit de fond, ministère des Solidarités, « Écrans : des risques pour la santé physique et mentale des enfants, un accompagnement nécessaire »."
     },
     {
       "categorie": "stimu",
       "situation": "La relance sans fin / Il ne sait plus s'arrêter",
       "titre": "Remplacer le jeu, pas seulement l'arrêter",
-      "explication": "À 7 mois, il ne reçoit plus le jeu, il le réclame : il tape ta main, tend les bras, refait lui-même le geste qui t'a fait rire. Arrêter ne suffit donc plus, puisque c'est lui qui relance. Cette relance ressemble à une demande, mais c'est un système nerveux monté trop haut qui cherche à retrouver ce qui l'a mis là. Il se déplace maintenant, et un changement de plan au sol fait le travail que le silence faisait deux mois plus tôt.",
-      "ancrage": "Tu n'as pas à négocier avec sa relance, ni à te sentir cruelle de ne pas céder : tu proposes autre chose, et c'est une façon de jouer aussi.",
+      "explication": "À 7 mois, il ne reçoit plus le jeu, il le réclame : il refait lui-même le geste qui t'a fait rire. **Arrêter ne suffit plus**, puisque c'est lui qui relance. Cette relance ressemble à une demande, mais c'est **un corps monté trop haut** qui cherche à retrouver ce qui l'a mis là. Il se déplace maintenant, et **un changement de plan au sol** fait le travail que le face-à-face ne fait plus.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -163,25 +145,21 @@
         "titre": "Un geste lent à deux",
         "etapes": [
           "Une balle ou un tissu : le faire rouler très lentement entre vous, au sol.",
-          "Baisser la voix d'un cran : puis encore un, jusqu'au murmure.",
-          "Dire au revoir au jeu : « c'est fini, on dit au revoir », et ranger un objet avec lui.",
-          "Tourner vers la fenêtre ou la lumière douce : un seul endroit à regarder ensemble."
+          "Baisser la voix : d'un cran, puis encore un, jusqu'au murmure.",
+          "Dire au revoir au jeu : « c'est fini, on dit au revoir », et ranger un objet avec lui."
         ]
       },
       "pour_aller_plus_loin": [
-        "Décaler les jeux vifs : les garder pour le matin, jamais dans l'heure qui précède le coucher.",
+        "Décaler les jeux vifs : le matin plutôt que dans l'heure qui précède le coucher.",
         "Prévenir celui qui le fait rire : c'est souvent l'adulte qui rentre le soir qui relance sans le savoir.",
-        "Compter les relances plutôt que les minutes : trois reprises d'affilée annoncent la chute mieux qu'une durée.",
-        "Observer où il redescend le mieux : au sol pour certains, en portage pour d'autres, cela se repère en quelques jours."
+        "Compter les relances plutôt que les minutes : trois reprises d'affilée annoncent la chute."
       ],
       "principe": "Redescendre, un bébé ne sait pas encore le faire seul : c'est l'adulte qui lui prête son frein.",
       "erreurs_a_eviter": [
-        "Céder à la relance parce qu'il rit : le rire de trop est déjà le signe que ça déborde.",
         "Arrêter net sans rien proposer : le vide relance l'excitation au lieu de la faire tomber.",
-        "Le passer à un autre adulte pour continuer : le jeu repart à zéro avec un corps déjà saturé.",
-        "Le gronder quand il s'effondre : il ne contrôle pas ce qui vient de lâcher."
+        "Le passer à un autre adulte pour continuer : le jeu repart à zéro avec un corps déjà saturé."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à redescendre, même porté et au calme, s'il reste inconsolable plus d'une heure, s'il ne réagit ni à ta voix ni à ton visage, ou s'il paraît inhabituellement mou ou éteint → pédiatre ou PMI."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à redescendre, même porté et au calme, reste inconsolable plus d'une heure, ne réagit ni à ta voix ni à ton visage, ou paraît inhabituellement mou ou éteint → pédiatre ou PMI."
     }
   ]
 }

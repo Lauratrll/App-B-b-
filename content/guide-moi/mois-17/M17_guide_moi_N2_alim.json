@@ -100,52 +100,6 @@
     },
     {
       "categorie": "alim",
-      "situation": "Les morceaux qui bloquent / Il s'étouffe facilement",
-      "titre": "Préparer l'assiette avant de servir",
-      "explication": "Il a encore toussé au dîner, et depuis tu ne quittes plus sa bouche des yeux. Certains enfants gardent longtemps une bouche qui se laisse surprendre : la mastication est encore inégale, le morceau part en arrière avant d'avoir été broyé, et la toux arrive. À dix-7 mois, cela ne veut pas dire qu'il y a un problème, mais cela veut dire que la découpe compte davantage chez lui que chez un autre. Deux repères officiels tiennent presque tout : les aliments petits, durs et ronds ne se donnent pas avant cinq ans, et les aliments mous, ronds ou ovales se coupent avant d'arriver dans l'assiette.",
-      "ancrage": "Tu n'as pas à surveiller chaque bouchée, tu as à préparer l'assiette en amont. Ce qui est bien coupé avant de partir à table n'a plus besoin d'être surveillé pendant.",
-      "action_immediate": {
-        "couleur_fond": "#FCEBEB",
-        "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : au moment de préparer l'assiette",
-        "etapes": [
-          "Couper le rond et l'ovale : tomate cerise, raisin, olive, mozzarella, saucisse, rien n'arrive entier.",
-          "Écarter jusqu'à cinq ans : cacahuètes, noisettes, amandes, bonbons durs, pop-corn, morceaux de carotte crue.",
-          "Retirer ce qui file : peaux de fruits, gros nerfs de viande, arêtes, fils de haricot ou de céleri.",
-          "Assis et tourné vers sa table : le tronc droit, pas de dos, pas debout, pas en marchant.",
-          "Un adulte à table du début à la fin : pas dans la cuisine à côté, à table avec lui."
-        ]
-      },
-      "geste_doux": {
-        "couleur_fond": "#E1F5EE",
-        "couleur_texte": "#085041",
-        "titre": "Si ça arrive : le geste qui débloque",
-        "etapes": [
-          "Toux, cris, larmes : tout ce qui fait du bruit signifie que l'air passe, on n'intervient pas et on reste près de lui.",
-          "Le silence est le signal : plus un son, le visage qui vire, les mains qui vont à la gorge.",
-          "Un adulte appelle, l'autre agit : le 15 ou le 112 en haut-parleur, et les gestes commencent tout de suite.",
-          "Cinq claques entre les omoplates : penché en avant, du plat de la main, fermement.",
-          "Cinq compressions abdominales : à genoux derrière lui, le poing entre nombril et sternum, vers le haut, puis on alterne."
-        ]
-      },
-      "pour_aller_plus_loin": [
-        "Faire une liste sur le frigo : ce qui se coupe et ce qui attend, lisible par toute personne qui le nourrit.",
-        "Prévenir la famille élargie : c'est souvent chez les grands-parents que la cacahuète arrive dans une main.",
-        "Travailler la mastication autrement : bâtonnets fermes à croquer plutôt que petits morceaux à avaler.",
-        "Faire vérifier après un épisode marquant : une toux qui traîne ou un souffle bruyant s'examine, même si l'aliment est ressorti."
-      ],
-      "principe": "La sécurité d'un repas se joue dans la cuisine, avant qu'il soit servi, et non dans la vigilance pendant qu'il mange. Un enfant ne peut pas apprendre à se protéger d'un aliment qui n'aurait pas dû arriver dans son assiette.",
-      "erreurs_a_eviter": [
-        "Se fier à ce qu'il a réussi une fois : un aliment avalé sans encombre hier peut bloquer demain.",
-        "Le laisser manger dans la voiture ou en poussette : le corps en mouvement rend la fausse route plus facile.",
-        "Mettre les doigts dans sa bouche pour attraper un morceau : le geste enfonce plus souvent qu'il ne retire.",
-        "Repasser tout au mixeur après une frayeur : la mastication cesse de progresser et la difficulté revient plus tard."
-      ],
-      "consulter_si": "Consulter si : le bruit s'arrête et que sa respiration se bloque → appeler immédiatement le 15 ou le 112. Consulter si, par ailleurs : il tousse à presque tous les repas, s'il garde une toux ou une respiration bruyante après un épisode, si un aliment ressort par le nez, ou si la gêne à avaler existe aussi avec les liquides → pédiatre ou médecin traitant sans délai, qui pourront orienter vers un orthophoniste ou un examen ORL.",
-      "source": "Source : ne pas donner d'aliments petits, durs et ronds avant 5 ans, couper les aliments mous ronds ou ovales, enfant assis et surveillé pendant tout le repas, Santé publique France, programme national nutrition santé (mangerbouger.fr) ; conduite à tenir en cas d'inhalation de corps étranger, Assurance Maladie, ameli.fr."
-    },
-    {
-      "categorie": "alim",
       "situation": "Le bras de fer du repas / Il refuse pour refuser",
       "titre": "Rendre la quantité à l'enfant",
       "explication": "Tu as tout essayé : l'avion, la cuillère pour quelqu'un d'autre, le dessert négocié. Il a la bouche fermée et il te regarde. Vers dix-7 mois, dire non devient une découverte en soi, et le repas est l'un des rares endroits où l'enfant a un pouvoir total : personne ne peut avaler à sa place. Quand la table est devenue un terrain de négociation, le refus n'a plus grand-chose à voir avec l'aliment. Il dit : je décide de quelque chose. Chaque insistance lui confirme qu'il tient là un levier.",

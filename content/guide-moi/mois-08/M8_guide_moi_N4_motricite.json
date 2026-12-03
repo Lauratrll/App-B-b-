@@ -12,8 +12,7 @@
       "categorie": "motricite",
       "situation": "Le ramper sur le ventre / Il ne fait pas quatre pattes",
       "titre": "La forme n'annonce rien",
-      "explication": "Il se déplace en se tirant sur les bras, parfois de travers, parfois en reculant. Autour de toi, on s'étonne qu'il ne fasse pas de quatre pattes. Or la façon de se déplacer ne prédit ni la marche, ni la suite : certains bébés rampent, d'autres roulent, d'autres se déplacent très peu au sol avant de se mettre debout, et tous marchent. Ce qui compte n'est pas la forme du mouvement, c'est qu'il ait trouvé un moyen d'aller vers ce qu'il veut et qu'il progresse de semaine en semaine.",
-      "ancrage": "Il a trouvé sa solution, et elle fonctionne. Les comparaisons entre bébés du même âge inquiètent beaucoup et renseignent très peu.",
+      "explication": "Il se déplace en se tirant sur les bras, parfois de travers, parfois en reculant. Autour de toi, on s'étonne qu'il ne fasse pas de quatre pattes. Or **la façon de se déplacer varie beaucoup d'un bébé à l'autre** : certains rampent, d'autres roulent, d'autres se déplacent peu au sol avant de se mettre debout. Ce qui compte n'est pas la forme du mouvement, c'est qu'il ait trouvé **un moyen d'aller vers ce qu'il veut** et qu'il progresse de semaine en semaine.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -23,7 +22,7 @@
           "Un objet posé à peine hors de portée : dans son axe, pour lui donner une raison d'avancer.",
           "Le laisser dans la position qu'il choisit : sans l'installer ni le remettre en quatre pattes.",
           "Varier les surfaces : un tapis un peu rugueux accroche mieux qu'un parquet lisse.",
-          "Limiter les temps attaché : transat, coque, poussette et chaise haute, pas plus d'une heure d'affilée."
+          "Limiter les temps attaché : pas plus d'une heure d'affilée assis ou allongé hors sommeil, transat, poussette et chaise haute compris¹."
         ]
       },
       "geste_doux": {
@@ -32,44 +31,43 @@
         "titre": "Être là sans intervenir",
         "etapes": [
           "T'allonger au sol à côté de lui : ta présence à sa hauteur suffit à le lancer.",
-          "Deux objets, pas dix : la profusion disperse son attention au lieu de la nourrir.",
+          "Deux objets, pas dix : la profusion disperse son attention.",
           "Le laisser râler un peu : l'effort et l'agacement font partie de l'apprentissage.",
           "Mettre des mots sur ce qu'il fait : « tu avances », « tu y es presque ».",
-          "T'arrêter quand il se détourne : quelques minutes de qualité valent mieux qu'une longue séance."
+          "T'arrêter quand il se détourne : un court moment de qualité vaut mieux qu'une longue séance."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir une bonne fois que le quatre pattes n'est pas une étape obligatoire : beaucoup d'enfants ne le font jamais.",
-        "Éviter le trotteur et le youpala : ils sont déconseillés et à l'origine d'accidents graves.",
+        "Retenir que le quatre pattes n'est pas une étape obligatoire.",
+        "Éviter le trotteur : il est source d'accidents domestiques graves².",
         "Ne pas chercher à l'entraîner : une acquisition motrice ne s'accélère pas, elle se prépare par du temps libre au sol.",
-        "Garder tes questions pour la consultation de suivi : c'est exactement le lieu pour les poser."
+        "Garder tes questions pour la consultation de suivi : c'est le lieu pour les poser."
       ],
       "principe": "Une acquisition motrice se juge au progrès dans le temps, jamais à la forme qu'elle prend. Deux bébés en bonne santé peuvent apprendre le même mouvement par deux chemins différents.",
       "erreurs_a_eviter": [
         "L'installer ou le maintenir en position quatre pattes : il subit une position au lieu de construire la sienne.",
-        "Utiliser un trotteur ou un youpala : ils ne font pas marcher plus tôt et provoquent des chutes dans les escaliers.",
+        "Utiliser un trotteur : il n'aide pas à marcher et expose aux chutes².",
         "Comparer sa progression à celle d'un autre bébé du même âge : la comparaison alimente une inquiétude que rien ne justifie.",
         "Le caler assis avec des coussins ou le mettre debout pour l'aider : sans l'appui qu'il aurait construit lui-même, il tombe plus souvent."
       ],
-      "consulter_si": "Consulter si : bébé ne se déplace d'aucune manière vers dix mois, ne se sert que d'un seul côté du corps, ne tient pas assis vers neuf mois, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre, PMI ou médecin traitant, qui orientera si besoin.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), l'activité physique et la motricité libre du tout-petit."
+      "consulter_si": "Consulter si : bébé ne cherche à se déplacer d'aucune manière, ne se sert que d'un seul côté du corps, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre, PMI ou médecin traitant, qui orientera si besoin.",
+      "source": "Source : ¹ pas plus d'une heure d'affilée assis ou allongé hors sommeil, sante.fr, « Les recommandations pour les enfants jusqu'à 5 ans » (Santé publique France, mangerbouger.fr) ; ² accidents domestiques et trotteur, sante.fr, « Accidents domestiques : protéger au quotidien votre enfant »."
     },
     {
       "categorie": "motricite",
       "situation": "La mise debout / Il se hisse et reste bloqué",
       "titre": "La colère d'être coincé",
-      "explication": "Il se hisse sur le canapé, la table basse, tes jambes, puis il reste planté debout à hurler. Ce qu'il vit à ce moment-là, c'est une colère d'impuissance : son corps est allé quelque part et ne sait pas encore en revenir. Chez un bébé de 8 mois, cette frustration monte très vite, parce qu'il n'a encore aucun moyen interne de la calmer. Et pendant ces quelques semaines, il attrape désormais tout ce qui est en hauteur, ce qui change complètement la liste de ce qui est dangereux chez toi.",
-      "ancrage": "Sa colère n'est pas dirigée contre toi, elle est dirigée contre un corps qui ne suit pas encore. Tu peux l'aider deux fois : en le laissant chercher un peu, et en rendant sa chute sans conséquence.",
+      "explication": "Il se hisse sur le canapé, la table basse, tes jambes, puis il reste planté debout à hurler. Ce qu'il vit, c'est **une colère d'impuissance** : son corps est allé quelque part et ne sait pas encore en revenir. Cette frustration monte très vite, parce qu'il n'a encore aucun moyen de la calmer seul. Et pendant ces quelques semaines, **il attrape tout ce qui est en hauteur**, ce qui change la liste de ce qui est dangereux chez toi.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : quand il est coincé",
         "etapes": [
           "Aller vers lui sans le rasseoir tout de suite : nommer ce qui se passe, « tu es debout et tu veux descendre ».",
-          "Lui laisser quelques secondes d'essai : c'est en cherchant que le mouvement se construit.",
+          "Lui laisser quelques instants d'essai : c'est en cherchant que le mouvement se construit.",
           "Lui montrer la descente : à sa hauteur, plier tes propres genoux devant lui, sans toucher les siens.",
-          "Le reprendre avant l'effondrement : quand la colère devient détresse, il n'apprend plus rien.",
-          "Le reposer au sol et passer à autre chose : l'entraînement reprendra tout seul dans 10 minutes."
+          "Le reprendre avant l'effondrement : quand la colère devient détresse, ce n'est plus le moment d'essayer.",
+          "Le reposer au sol et passer à autre chose : l'entraînement reprendra tout seul."
         ]
       },
       "geste_doux": {
@@ -83,37 +81,36 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Fixer au mur tout ce qui peut basculer : commode, étagère, téléviseur, dès aujourd'hui.",
+        "Fixer au mur tout ce qui peut basculer : commode, étagère, téléviseur, dès aujourd'hui¹.",
         "Retirer les appuis instables de son parcours : tabourets, chaises légères, tables basses à roulettes.",
-        "Sécuriser les fenêtres : entrebâilleur posé, et jamais de meuble ni de carton sous une fenêtre.",
-        "Compter en semaines : redescendre s'acquiert quelques semaines après se hisser, chez la plupart des bébés."
+        "Poser des barrières en haut et en bas des escaliers¹, et bloquer l'accès aux fenêtres, aux balcons et aux escaliers³.",
+        "Compter en semaines : redescendre s'acquiert un peu après se hisser."
       ],
       "principe": "La frustration motrice est le moteur de l'apprentissage tant qu'elle reste supportable. Le rôle de l'adulte est de doser le temps d'effort, pas de le supprimer.",
       "erreurs_a_eviter": [
         "Le rasseoir immédiatement à chaque fois : il attend d'être délivré au lieu d'essayer.",
-        "Le laisser hurler debout longtemps pour qu'il y arrive seul : passé un certain niveau, la colère bloque l'apprentissage.",
-        "Laisser un meuble non fixé dans la pièce où il s'entraîne : il tire dessus pour se hisser et le fait tomber sur lui.",
-        "Utiliser un trotteur pour le stabiliser : il se déplace sans construire l'équilibre, et l'engin est une cause connue d'accidents graves."
+        "Le laisser hurler debout longtemps pour qu'il y arrive seul : l'effort devient détresse.",
+        "Laisser un meuble non fixé dans la pièce où il s'entraîne : il tire dessus pour se hisser et peut le faire tomber sur lui¹.",
+        "Utiliser un trotteur pour le stabiliser : il se déplace sans construire l'équilibre, et expose aux chutes²."
       ],
-      "consulter_si": "Consulter si : après une chute, son comportement te paraît inhabituel (somnolence, vomissements, pâleur, pleurs inconsolables) → appeler le 15 sans attendre. Après une chute d'une hauteur, faire examiner bébé même s'il semble aller bien.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), l'activité physique et la motricité libre du tout-petit."
+      "consulter_si": "Consulter si : après une chute ou un choc à la tête, bébé a perdu connaissance → l'allonger sur le côté et appeler le 15, sans jamais le secouer. S'il n'est pas comme d'habitude (comportement changé, vomissements répétés, faiblesse, pâleur qui dure, plainte de la tête) → consulter ton médecin. Un bébé qui ne marche pas encore est plus fragile : consulter ton médecin dans tous les cas. Choc violent ou chute de haut → appeler le 15³.",
+      "source": "Source : ¹ meubles fixés, barrières d'escalier, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; ² accidents domestiques et trotteur, sante.fr, « Accidents domestiques : protéger au quotidien votre enfant » ; ³ conduite après un choc à la tête (surveillance 48 heures, réveil complet toutes les 4 heures la nuit, signes qui font consulter, bébé qui ne marche pas encore plus fragile), ARS Normandie, « Mon enfant s'est cogné la tête ? » (d'après le carnet de santé, Direction générale de la santé, août 2024)."
     },
     {
       "categorie": "motricite",
       "situation": "Le jeu tout seul / Il ne joue jamais sans moi",
       "titre": "Un coin sûr, toi à côté",
-      "explication": "Vers 8 ou 9 mois, il veut ta présence, et c'est normal : les premières difficultés de séparation apparaissent à cet âge³. Jouer seul lui est pourtant bénéfique, à condition qu'il soit en sécurité et que cela ne dure pas trop longtemps : ce jeu libre, à son rythme, développe son autonomie et sa créativité¹. Il se construit à petits pas : quelques minutes, toi dans la pièce, puis un peu plus. Pour que tu puisses lui faire confiance et te détendre, l'espace doit être sûr².",
-      "ancrage": "S'il ne joue pas sans toi, ce n'est pas que tu l'as « trop porté » : il est à l'âge où il a besoin de te sentir près. Tu peux l'accompagner vers le jeu seul sans le presser.",
+      "explication": "Il veut ta présence, et c'est normal à cet âge. Jouer seul lui est pourtant bénéfique, à condition qu'il soit en sécurité : **ce jeu libre, à son rythme**, développe son autonomie et sa créativité¹. Il se construit à petits pas : quelques minutes, toi dans la pièce, puis un peu plus. Pour que tu puisses lui faire confiance et te détendre, **l'espace doit être sûr**².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : sécuriser, puis s'éloigner d'un pas",
+        "titre": "Action immédiate : sécuriser, puis t'éloigner d'un pas",
         "etapes": [
           "Parcourir la pièce à quatre pattes : tu vois ce qu'il verra, tout ce qu'il peut attraper.",
           "Protéger les prises : cache-prises, câbles et rallonges hors de portée².",
-          "Ranger en hauteur ce qui intoxique : produits ménagers et médicaments dans un meuble fermé à clé ou un tiroir inaccessible².",
+          "Ranger en hauteur ce qui intoxique : produits ménagers et médicaments dans un meuble fermé ou un tiroir inaccessible².",
           "Fermer l'accès aux escaliers : une barrière en bas et en haut².",
-          "Poser deux ou trois jouets seulement : tu les renouvelles de temps en temps³."
+          "Limiter les jouets : deux ou trois seulement à la fois."
         ]
       },
       "geste_doux": {
@@ -124,24 +121,24 @@
           "T'installer dans la pièce : assise près de lui, avec une tâche calme, un livre ou un thé.",
           "Le regarder jouer : un sourire, un regard, sans le diriger.",
           "Nommer doucement ce qu'il fait : « tu explores le tissu », en quelques mots.",
-          "Ne pas l'interrompre quand il est absorbé : un jeu qui se prolonge est un jeu qui marche³.",
+          "Ne pas l'interrompre quand il est absorbé : un jeu qui se prolonge est un jeu qui marche.",
           "T'éloigner d'un pas, puis d'un autre : rester visible ou audible, revenir sans attendre qu'il pleure."
         ]
       },
       "pour_aller_plus_loin": [
         "Alterner jeu avec toi et jeu libre : coucou, cache-cache, chansons, puis un temps à lui¹.",
         "Garder des temps calmes dans la journée : ils sont indispensables, eux aussi¹.",
-        "Renouveler les jouets de temps en temps : plutôt que de les accumuler³.",
-        "Se rappeler que ça vient : son envie de jouer seul augmentera avec le temps, à son rythme."
+        "Renouveler les jouets de temps en temps : plutôt que de les accumuler.",
+        "Te rappeler que ça vient : son envie de jouer seul augmentera avec le temps, à son rythme."
       ],
       "principe": "Jouer seul s'apprend près de toi, pas loin de toi. Un espace sûr et ta présence discrète lui donnent la confiance d'explorer, et à toi celle de le laisser faire.",
       "erreurs_a_eviter": [
-        "L'interrompre sans cesse pour l'animer : il perd le fil de son jeu et attend que tu relances³.",
-        "Compter sur son calme pour baisser la garde : à cet âge il se déplace vite, et la surveillance reste la tienne².",
+        "L'interrompre sans cesse pour l'animer : il perd le fil de son jeu et attend que tu relances.",
+        "Compter sur son calme pour baisser la garde : il se déplace vite, et la surveillance reste la tienne².",
         "Le laisser pleurer seul pour qu'il « apprenne » : le jeu seul vient de la confiance, pas de la détresse."
       ],
       "consulter_si": "Consulter si : bébé ne s'intéresse à aucun objet, ne réagit pas aux sons, ne cherche pas ton regard, ou paraît anormalement mou ou raide → pédiatre ou PMI.",
-      "source": "Source : ¹ jouer tout seul, jeu libre, temps calmes, coucou et cache-cache, sante.fr (Santé publique France, 1000 premiers jours, Les activités avec bébé), 2025 ; ² prises, produits rangés en hauteur, escaliers, surveillance, sante.fr (Santé publique France, 1000 premiers jours, Éviter les accidents domestiques des enfants), juillet 2025 ; ³ deux à trois jouets, ne pas interrompre un enfant absorbé, premières difficultés de séparation vers 8-9 mois, Éveil et jeux de l'enfant de 0 à 12 mois, Département de la Marne (PMI), 2018."
+      "source": "Source : ¹ jouer tout seul, jeu libre, temps calmes, coucou et cache-cache, sante.fr (Santé publique France, 1000 premiers jours, Les activités avec bébé) ; ² prises, produits rangés en hauteur, escaliers, surveillance, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours)."
     }
   ]
 }

@@ -12,17 +12,16 @@
       "categorie": "sommeil",
       "situation": "La descente qui manque / Il reste debout la nuit",
       "titre": "Elle s'apprend le jour, pas à minuit",
-      "explication": "Tu le retrouves debout, cramponné aux barreaux, en larmes, incapable de se rasseoir. Son corps a appris à se hisser avant d'apprendre à redescendre, et cet ordre est le même chez tous les bébés : redescendre demande de plier les genoux et de lâcher les barreaux en même temps, deux gestes qu'il ne sait pas encore coordonner. La nuit, il ne peut donc que rester debout et appeler. Ce n'est ni de l'opposition ni un sommeil qui se dérègle : c'est un mouvement commencé et pas encore terminé.",
-      "ancrage": "Il sait monter, la descente viendra. Ce que tu fais à minuit ne la lui apprendra pas ; ce qui règle la nuit se joue au sol, en journée, quand vous êtes tous les deux disponibles.",
+      "explication": "Tu le retrouves debout, cramponné aux barreaux, en larmes, incapable de se rasseoir. Son corps a appris à se hisser avant d'apprendre à redescendre : redescendre demande de plier les genoux et de lâcher les barreaux en même temps, **deux gestes qu'il ne sait pas encore coordonner**. La nuit, il ne peut donc que rester debout et appeler. Ce n'est ni de l'opposition ni un sommeil qui se dérègle : **c'est un mouvement commencé et pas encore terminé**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : la nuit, faire court",
         "etapes": [
           "Le rasseoir une fois, calmement : lumière éteinte, peu de mots, aucun jeu.",
-          "Rester 1 minute près du lit : une main posée, puis se retirer.",
+          "Rester près du lit un court moment : une main posée, puis te retirer.",
           "Descendre le matelas au cran le plus bas : dès le premier soir où il se met debout.",
-          "Vérifier ce qui entoure le lit : rien à escalader, rien d'accroché aux barreaux.",
+          "Vérifier ce qui entoure le lit : rien à escalader, rien d'accroché aux barreaux¹.",
           "Attendre un peu avant d'entrer : toutes les agitations ne sont pas des réveils."
         ]
       },
@@ -34,32 +33,32 @@
           "Au sol, près d'un meuble stable : c'est là qu'il s'entraîne, pas dans son lit.",
           "Poser un jouet un peu plus bas : en le cherchant, il fléchit les genoux de lui-même.",
           "Rester à côté, les mains libres : tu surveilles, sans le guider ni le retenir.",
-          "Le laisser chercher seul : plusieurs essais par jour, très courts.",
-          "S'arrêter dès qu'il se lasse : quelques minutes valent mieux qu'une longue séance."
+          "Le laisser chercher seul : plusieurs essais très courts dans la journée.",
+          "T'arrêter dès qu'il se lasse : un court moment vaut mieux qu'une longue séance."
         ]
       },
       "pour_aller_plus_loin": [
-        "Beaucoup de temps libre au sol dans la journée : c'est le seul entraînement qui compte.",
-        "Fixer les meubles au mur : dès qu'il se hisse, une commode ou une étagère peut basculer.",
-        "Limiter le transat et le siège-coque : assis attaché, il ne s'entraîne pas.",
-        "Compter en semaines : la descente arrive quelques semaines après la montée, et elle arrive toujours."
+        "Beaucoup de temps libre au sol dans la journée : c'est là que le mouvement s'entraîne.",
+        "Fixer les meubles au mur : dès qu'il se hisse, une commode ou une étagère peut basculer².",
+        "Limiter les temps attaché : pas plus d'une heure d'affilée assis ou allongé hors sommeil, transat et poussette compris³.",
+        "Compter en semaines : la descente arrive après la montée, à son rythme.",
+        "Limiter le transat et le siège-coque : assis attaché, il ne s'entraîne pas."
       ],
       "principe": "Un mouvement s'apprend là où le corps est disponible, pas là où il est épuisé. Ce qui se joue la nuit s'entraîne dans la journée.",
       "erreurs_a_eviter": [
-        "Le rasseoir vingt fois en jouant avec lui : la nuit devient un moment amusant, et il rappelle.",
+        "Le rasseoir à répétition en jouant avec lui : la nuit devient un moment amusant, et il rappelle.",
         "Laisser le matelas en position haute : debout, il peut basculer par-dessus les barreaux.",
-        "Glisser des coussins ou un cale-bébé pour l'empêcher de bouger : ces objets sont un risque d'étouffement, et ils sont déconseillés.",
+        "Glisser des coussins ou un tour de lit pour l'empêcher de bouger : rien ne doit rester dans le lit¹.",
         "Réduire le temps au sol de peur qu'il se fatigue : moins il s'entraîne, plus la phase dure."
       ],
       "consulter_si": "Consulter si : bébé perd une compétence qu'il avait acquise, paraît anormalement mou ou raide, montre une différence nette entre son côté droit et son côté gauche, ou présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; appeler le 15 en cas de trouble respiratoire.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), l'activité physique et la motricité libre du tout-petit."
+      "source": "Source : ¹ coucher sur le dos, à plat, sur un matelas ferme, sans oreiller, coussin, couverture, tour de lit ni doudou à proximité, sante.fr, « Le sommeil de bébé » et « Comment coucher votre bébé pour lui assurer confort et sécurité ? » (Santé publique France, 1000 premiers jours). ² meubles fixés, barrières d'escalier, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; ³ pas plus d'une heure d'affilée assis ou allongé hors sommeil, sante.fr, « Les recommandations pour les enfants jusqu'à 5 ans » (Santé publique France, mangerbouger.fr)."
     },
     {
       "categorie": "sommeil",
       "situation": "Les nuits hachées / Depuis qu'il se déplace",
       "titre": "La phase passe si le cadre tient",
-      "explication": "Depuis qu'il se déplace, il se réveille plusieurs fois. Chaque grande acquisition motrice agite le sommeil : le cerveau rejoue la nuit ce qu'il a travaillé le jour, et le corps s'entraîne même endormi, ce qui multiplie les micro-réveils entre deux cycles. C'est un mécanisme connu, il est temporaire, et il reviendra à chaque étape suivante, quand il se hissera, puis quand il marchera. Le sommeil ne recule pas : il est occupé ailleurs.",
-      "ancrage": "Des semaines de nuits coupées, cela use vraiment. L'épuisement, l'agacement au troisième réveil, l'impression de tout rater : c'est ce que traversent la plupart des parents à cette période, et cela ne dit rien de ce que tu vaux pour lui. Ce dont il a besoin en ce moment, ce n'est pas d'une nouvelle méthode, c'est de la même, quelques semaines de plus.",
+      "explication": "Depuis qu'il se déplace, il se réveille plusieurs fois. Chaque grande acquisition motrice agite le sommeil : **le corps s'entraîne même endormi**, ce qui multiplie les micro-réveils entre deux cycles. C'est temporaire, et cela peut revenir à chaque étape suivante, quand il se hissera, puis quand il marchera. Le sommeil ne recule pas : **il est occupé ailleurs**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -69,7 +68,7 @@
           "Garder les mêmes horaires : le coucher au même moment, y compris après une mauvaise nuit.",
           "Intervenir par paliers : la voix d'abord, puis la main posée, le portage seulement si cela ne suffit pas.",
           "Offrir plusieurs temps de mouvement libre dans la journée : le corps a besoin de s'entraîner éveillé.",
-          "Se relayer avec l'autre parent : chacun un bloc de sommeil continu, en alternant les nuits."
+          "Te relayer avec l'autre parent : chacun un bloc de sommeil continu, en alternant les nuits."
         ]
       },
       "geste_doux": {
@@ -84,35 +83,34 @@
       },
       "pour_aller_plus_loin": [
         "Compter en semaines : la phase dure le temps que le mouvement soit maîtrisé.",
-        "S'attendre à ce que cela revienne : à chaque nouvelle grande acquisition.",
+        "T'attendre à ce que cela revienne : à chaque nouvelle grande acquisition.",
         "Alléger le reste sur cette période : moins de sorties, moins d'engagements, moins d'exigences.",
         "Demander de l'aide autour de toi : une sieste rattrapée en journée change la nuit suivante."
       ],
-      "principe": "Chaque progrès moteur désorganise les nuits pendant quelques semaines. Ce qui allonge cette période, ce n'est jamais le progrès, c'est de changer de cadre en plein milieu.",
+      "principe": "Chaque progrès moteur désorganise les nuits pendant un temps. Ce qui allonge cette période, ce n'est pas le progrès, c'est de changer de cadre en plein milieu.",
       "erreurs_a_eviter": [
         "Changer de méthode de sommeil pendant la phase : il repart de zéro, et la période s'allonge.",
-        "Le laisser pleurer seul pour rétablir les nuits : à 8 mois, seul dans le noir, il n'a aucun moyen de se calmer.",
-        "Repousser le coucher en espérant qu'il dorme mieux : un bébé trop fatigué s'endort moins bien et se réveille davantage.",
+        "Le laisser pleurer seul pour rétablir les nuits : il appelle parce qu'il a besoin de toi pour se calmer.",
+        "Repousser le coucher en espérant qu'il dorme mieux : un bébé trop fatigué s'endort plus difficilement.",
         "Mettre tous les réveils sur le compte des dents : la vraie cause reste sans réponse."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu sur l'ensemble des 24 heures et ne prend pas de poids, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin traitant, ou Allo Parents Bébé (0 800 00 34 56)."
+      "consulter_si": "Consulter si : bébé dort très peu sur l'ensemble des 24 heures et ne prend pas de poids, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin traitant, ou Allo Parents Bébé (0 800 00 34 56, gratuit)."
     },
     {
       "categorie": "sommeil",
       "situation": "La mobilité nocturne / Je le retrouve en travers",
       "titre": "C'est le lit qui protège, pas la position",
-      "explication": "Tu le couches dans un sens, tu le retrouves en travers, la tête contre les barreaux ou à l'autre bout du lit. Cette mobilité nocturne est normale à cet âge : il roule, il se pousse, il se déplace même endormi, et il ne souffre pas de finir la nuit ailleurs. Ce qui change, en revanche, c'est ce qu'il atteint désormais : un bébé qui se déplace attrape ce qui est autour de lui, et un objet mou ramené contre son visage devient un risque d'étouffement, y compris pendant son sommeil.",
-      "ancrage": "Sa position ne te demande rien. Le lit, lui, se vérifie une fois, le soir, et tu peux dormir dessus le reste de la nuit.",
+      "explication": "Tu le couches dans un sens, tu le retrouves en travers, la tête contre les barreaux ou à l'autre bout du lit. Cette mobilité nocturne est normale à cet âge : **il roule, il se pousse, il se déplace même endormi**. Ce qui change, c'est ce qu'il atteint désormais : un bébé qui se déplace attrape ce qui est autour de lui, et **un objet mou ramené contre son visage** devient un risque, y compris pendant son sommeil.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le lit ce soir",
         "etapes": [
-          "Une gigoteuse à sa taille : elle remplace toute couverture, qui n'a pas sa place dans le lit.",
-          "Un matelas ferme et un drap bien tendu : rien qui puisse se soulever et couvrir son visage.",
-          "Un lit vide : ni coussin, ni tour de lit, ni peluche volumineuse.",
-          "Le coucher sur le dos : c'est la règle à la mise au lit, quelle que soit la position qu'il prendra ensuite.",
-          "Le laisser où il est : sa position n'a aucune importance, et le repositionner ne fait que le réveiller."
+          "Une gigoteuse à sa taille : elle remplace toute couverture, qui n'a pas sa place dans le lit¹.",
+          "Un matelas ferme et un drap bien tendu : rien qui puisse se soulever et couvrir son visage¹.",
+          "Un lit vide : ni coussin, ni tour de lit, ni doudou à proximité¹.",
+          "Le coucher sur le dos, à plat : c'est la règle à la mise au lit, quelle que soit la position qu'il prendra ensuite¹.",
+          "Le laisser où il est : sa position n'a pas d'importance, et le repositionner ne fait que le réveiller."
         ]
       },
       "geste_doux": {
@@ -126,27 +124,28 @@
         ]
       },
       "pour_aller_plus_loin": [
-        "Refaire le tour du lit une fois par mois : un couchage sûr à 6 mois ne l'est plus forcément à huit.",
+        "Refaire le tour du lit de temps en temps : un couchage sûr à 6 mois ne l'est plus forcément quand il se déplace.",
+        "Garder la chambre entre 18 et 20 °C¹, avec une gigoteuse adaptée à la taille de bébé.",
+        "Sécuriser autour du lit : meubles fixés au mur, rien à portée de bras².",
+        "Retenir une fois pour toutes la règle du lit vide : une fois vérifiée, tu n'as plus à y repenser chaque nuit.",
         "Retirer cale-bébé, réducteur et coussin de positionnement : ils sont déconseillés pour le sommeil.",
-        "Garder la chambre entre 18 et 20 °C : la surchauffe est un facteur de risque reconnu.",
-        "Sécuriser autour du lit : meubles fixés au mur, cordons de rideaux hors d'atteinte, rien à portée de bras."
+        "Surveiller la chaleur de la chambre : la surchauffe est un facteur de risque reconnu."
       ],
       "principe": "La position dans laquelle tu le retrouves ne dit rien de son confort. Ce qui le protège, c'est ce que tu as retiré du lit, pas ce que tu y as ajouté.",
       "erreurs_a_eviter": [
-        "Ajouter un coussin ou un tour de lit pour qu'il ne se cogne pas : ces objets augmentent le risque d'étouffement dans le lit.",
-        "Utiliser un cale-bébé ou un réducteur : ils bloquent le mouvement et ne protègent de rien.",
-        "Mettre une couverture libre : elle remonte sur le visage sans qu'il puisse la repousser.",
-        "Passer la nuit à le remettre droit : tu perds ton sommeil et le sien, pour un résultat qui ne tient pas 10 minutes."
+        "Ajouter un coussin ou un tour de lit pour qu'il ne se cogne pas : rien ne doit rester dans le lit¹.",
+        "Mettre une couverture libre : elle peut remonter sur son visage sans qu'il puisse la repousser.",
+        "Passer la nuit à le remettre droit : tu perds ton sommeil et le sien, pour un résultat qui ne tient pas.",
+        "Utiliser un cale-bébé ou un réducteur : ils bloquent le mouvement et ne protègent de rien."
       ],
       "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, ou si tu as le moindre doute sur la sécurité de son couchage → pédiatre, PMI ou médecin traitant ; appeler le 15 en cas de trouble respiratoire.",
-      "source": "Source : ameli.fr (Assurance Maladie), le couchage sécurisé du nourrisson et la prévention de la mort inattendue du nourrisson."
+      "source": "Source : ¹ coucher sur le dos, à plat, sur un matelas ferme, sans oreiller, coussin, couverture, tour de lit ni doudou à proximité, sante.fr, « Le sommeil de bébé » et « Comment coucher votre bébé pour lui assurer confort et sécurité ? » (Santé publique France, 1000 premiers jours). ² meubles fixés, objets hors de portée, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; la température de 18 à 20 °C figure dans « Le sommeil de bébé »."
     },
     {
       "categorie": "sommeil",
       "situation": "Le réveil 20 min après / Il se réveille quand je sors",
       "titre": "Se réveiller dans le décor du coucher",
-      "explication": "Il s'endort dans tes bras, tu le poses, tu sors, et 20 minutes plus tard il appelle. Entre deux cycles de sommeil, un bébé remonte brièvement à la surface et vérifie sans se réveiller vraiment que rien n'a changé autour de lui. S'il s'est endormi contre ton épaule et qu'il émerge seul dans le noir, l'écart est trop grand pour qu'il se rendorme seul : il appelle pour retrouver ce qu'il avait en s'endormant. Ce n'est pas ton départ qu'il repère, c'est la différence entre les deux décors.",
-      "ancrage": "Il ne te réclame pas plus longtemps, il te réclame au même endroit. Poser un bébé encore un peu éveillé demande quelques soirs d'ajustement, et cela se fait par petits pas, pas d'un coup.",
+      "explication": "Il s'endort dans tes bras, tu le poses, tu sors, et il appelle un peu plus tard. Entre deux cycles de sommeil, un bébé remonte brièvement à la surface et **vérifie que rien n'a changé** autour de lui. S'il s'est endormi contre ton épaule et qu'il émerge seul dans le noir, l'écart est trop grand : il appelle pour retrouver ce qu'il avait en s'endormant. Ce n'est pas ton départ qu'il repère, c'est **la différence entre les deux décors**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -154,9 +153,9 @@
         "etapes": [
           "Le poser somnolent : paupières lourdes, mais encore un peu présent.",
           "Rester contre le lit : une main posée, une voix basse, la présence continue même si la position change.",
-          "Le laisser terminer son endormissement dans le lit : c'est ce décor qu'il retrouvera tout à l'heure.",
-          "Se retirer par étapes : d'abord la main, puis un pas en arrière, puis la porte.",
-          "Revenir s'il pleure : à 8 mois, on répond toujours."
+          "Le laisser terminer son endormissement dans le lit : c'est ce décor qu'il retrouvera au réveil.",
+          "Te retirer par étapes : d'abord la main, puis un pas en arrière, puis la porte.",
+          "Revenir s'il pleure : à cet âge, on répond toujours."
         ]
       },
       "geste_doux": {
@@ -166,7 +165,7 @@
         "etapes": [
           "Descendre en gardant le contact : ton avant-bras sous son dos jusqu'à ce que le matelas le porte.",
           "Poser une main large et immobile sur son torse : le poids constant remplace le portage.",
-          "Respirer lentement à côté de lui : les bébés calent souvent leur respiration sur celle de l'adulte proche.",
+          "Respirer lentement à côté de lui : il cale souvent son rythme sur le tien.",
           "Alléger la main petit à petit : moins de poids, puis juste les doigts, puis plus rien.",
           "Attendre trois respirations calmes : si elles restent régulières, tu peux te lever."
         ]
@@ -177,21 +176,20 @@
         "Confier des couchers à l'autre parent : un deuxième repère d'endormissement allège les nuits de tout le monde.",
         "Choisir une semaine calme pour commencer : ni déménagement, ni reprise de garde, ni voyage."
       ],
-      "principe": "Un bébé se rendort seul quand il se réveille dans le décor où il s'est endormi. Ce n'est pas la durée de la présence qui compte, c'est sa continuité entre le coucher et le réveil.",
+      "principe": "Un bébé se rendort plus facilement quand il se réveille dans le décor où il s'est endormi. Ce n'est pas la durée de la présence qui compte, c'est sa continuité entre le coucher et le réveil.",
       "erreurs_a_eviter": [
-        "Le poser toujours profondément endormi : il continue de se réveiller ailleurs que là où il s'est endormi, et les appels reviennent chaque cycle.",
-        "Sortir de la chambre d'un coup : la disparition brutale est précisément ce qui l'alerte.",
+        "Le poser toujours profondément endormi : le réveil se fait dans un autre décor, et les appels reviennent à chaque cycle.",
+        "Sortir de la chambre d'un coup : la disparition brutale est ce qui l'alerte.",
         "Le laisser pleurer seul pour qu'il s'y fasse : il reste seul avec une détresse qu'il ne sait pas calmer.",
         "Changer de stratégie chaque soir : sans repère stable, chaque coucher recommence à zéro."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme et régulier, s'il est inconsolable, difficile à réveiller, s'il ne prend pas de poids, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin traitant, ou Allo Parents Bébé (0 800 00 34 56)."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme et régulier, s'il est inconsolable, difficile à réveiller, s'il ne prend pas de poids, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin traitant, ou Allo Parents Bébé (0 800 00 34 56, gratuit)."
     },
     {
       "categorie": "sommeil",
       "situation": "Les micro-siestes / Il dort 20 min, journée intenable",
       "titre": "Compléter le cycle, caler les éveils",
-      "explication": "Il s'endort, et 20 minutes plus tard il est réveillé, grognon. À cet âge, un cycle de sommeil dure environ une heure¹ : 20 minutes, c'est le début d'un cycle, pas une sieste complète. Deux choses peuvent l'interrompre : un temps d'éveil devenu trop long, car son besoin de sommeil monte vite³, et une nouvelle compétence motrice, comme se hisser ou se déplacer, qui perturbe son sommeil un temps². Cela se voit dans la journée : il est irritable, collant, difficile à distraire.",
-      "ancrage": "Une sieste courte ne veut pas dire que tu fais mal. Tu peux ajuster deux ou trois choses, et accepter les jours où ça ne marche pas.",
+      "explication": "Il s'endort, et peu après il est réveillé, grognon. Un cycle de sommeil dure entre 45 minutes et 1h15 selon les bébés : une sieste très courte est souvent **le début d'un cycle, pas une sieste complète**. Deux choses peuvent l'interrompre : un temps d'éveil devenu trop long, parce que son besoin de sommeil monte vite, et une nouvelle compétence motrice, comme se hisser ou se déplacer, qui agite son sommeil un temps. Cela se voit dans la journée : **il est irritable, collant, difficile à distraire**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -199,8 +197,8 @@
         "etapes": [
           "Attendre quelques instants : il se tourne, grogne, et se rendort parfois seul.",
           "Le rendormir en douceur : voix basse, main posée, bercer s'il en a besoin, sans le prendre d'emblée.",
-          "Accepter une sieste finie : s'il est vraiment réveillé, le prendre, ce n'est pas un échec.",
-          "Raccourcir un peu l'éveil suivant : ses signes de fatigue te guident, plus que l'horloge⁴.",
+          "Accepter une sieste finie : s'il est vraiment réveillé, le prendre n'est pas un échec.",
+          "Raccourcir un peu l'éveil suivant : ses signes de fatigue te guident, plus que l'horloge¹.",
           "Protéger la sieste de l'après-midi : un moment calme, sans sortie ni visite."
         ]
       },
@@ -210,26 +208,26 @@
         "titre": "Préparer la sieste en douceur",
         "etapes": [
           "Baisser la lumière : fermer les volets, une pièce calme.",
-          "Garder les mêmes gestes avant chaque sieste : le rituel signale que le sommeil approche⁴.",
+          "Garder les mêmes gestes avant chaque sieste : le rituel signale que le sommeil approche¹.",
           "Le tenir contre toi quelques minutes : calme, sans parler beaucoup, avant de le poser.",
-          "Le poser éveillé mais calme : sur le dos, dans son lit.",
+          "Le poser éveillé mais calme : sur le dos, dans son lit¹.",
           "Rester près de lui : ta voix basse, une main posée, jusqu'à l'endormissement."
         ]
       },
       "pour_aller_plus_loin": [
-        "Avancer ou reculer un peu la sieste : en observant ses signes plutôt que l'horloge⁴.",
-        "Lui laisser du temps au sol dans la journée : l'acquisition motrice se construit en éveil, pas la nuit.",
-        "Garder une idée de son sommeil total : 12 à 16 heures sur 24, siestes comprises, avec des écarts d'un bébé à l'autre⁴.",
-        "Accepter les jours courts : le nombre de siestes varie d'un bébé à l'autre⁵."
+        "Avancer ou reculer un peu la sieste : en observant ses signes (bâillements, frottements d'yeux, pleurnichements, agitation) plutôt que l'horloge¹.",
+        "Lui laisser du temps au sol dans la journée : l'acquisition motrice se construit en éveil.",
+        "Garder une idée de son sommeil total : 12 à 16 heures sur 24, siestes comprises, entre 4 et 11 mois¹.",
+        "Accepter les jours courts : certaines siestes resteront courtes malgré tout."
       ],
-      "principe": "Une sieste de 20 minutes est un début, pas une fin. Un éveil mieux calé et des signes de fatigue observés l'aident souvent à rester endormi ; les jours où ça ne passe pas, un temps calme compte aussi.",
+      "principe": "Une sieste courte est un début, pas une fin. Un éveil mieux calé et des signes de fatigue observés l'aident souvent à rester endormi ; les jours où ça ne passe pas, un temps calme compte aussi.",
       "erreurs_a_eviter": [
         "Le prendre dès le premier bruit : il sort d'un cycle qu'il aurait peut-être poursuivi.",
         "Tenir un horaire malgré ses signes : l'horloge ne décide pas de sa fatigue, c'est lui qui la montre.",
-        "Te juger parce qu'il dort peu : le nombre et la durée des siestes varient beaucoup d'un bébé à l'autre⁵."
+        "Te juger parce qu'il dort peu : le nombre et la durée des siestes varient beaucoup d'un bébé à l'autre."
       ],
       "consulter_si": "Consulter si : bébé ronfle presque toutes les nuits hors rhume, dort la bouche ouverte, présente des pauses respiratoires ou une respiration bruyante, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre ; appeler le 15 en cas de pauses respiratoires.",
-      "source": "Source : ¹ durée du cycle de sommeil au cours de la première année, Hammad et al., Sleep, 2026 ; ² perturbation du sommeil autour d'une acquisition motrice, Atun-Einy et Scher, Infant Behavior and Development, 2016 ; ³ pression de sommeil qui s'accumule vite, Webb, Phillips et Roberts, PLOS Computational Biology, 2024 ; ⁴ signes de fatigue, rituel, durée de sommeil, horaires non forcés, sante.fr (Santé publique France, 1000 premiers jours, Le sommeil de bébé), décembre 2024 ; ⁵ nombre de siestes de 6 à 11 mois, Galland et al., Sleep Medicine Reviews, 2012."
+      "source": "Source : ¹ signes de fatigue, rituel, 12 à 16 heures de sommeil sur 24 de 4 à 11 mois, couchage sur le dos, sante.fr, « Le sommeil de bébé » (Santé publique France, 1000 premiers jours)."
     }
   ]
 }

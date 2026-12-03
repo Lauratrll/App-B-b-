@@ -12,8 +12,7 @@
       "categorie": "stimu",
       "situation": "L'après-grosse journée / Il est débordé et inconsolable",
       "titre": "Voir la saturation venir",
-      "explication": "Sorties, visites, jeux, découvertes : la journée a été belle, et il s'effondre le soir. Un bébé de 6 mois enregistre bien plus qu'il ne trie, et sa saturation ne s'annonce pas par des pleurs. Elle se voit avant, dans de tout petits signes : le regard qui se détourne de ce qu'on lui montre, les mains qui se crispent, les mouvements qui s'accélèrent sans but, une agitation qui monte alors qu'il vient de rire. Ce langage-là précède les pleurs, parfois de longues minutes.",
-      "ancrage": "Si tu les as manqués jusque-là, c'est que personne ne les voit la première fois : ces signes sont très discrets, et tu viens d'apprendre à les repérer.",
+      "explication": "Sorties, visites, jeux, découvertes : la journée a été belle, et il s'effondre le soir. À 6 mois, il enregistre bien plus qu'il ne trie. Sa saturation ne s'annonce pas par des pleurs : **elle se voit avant, dans de tout petits signes**. Le regard se détourne de ce qu'on lui montre, les mains se crispent, les mouvements s'accélèrent sans but, une agitation monte alors qu'il vient de rire. Ce langage précède les pleurs, parfois de longues minutes.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -22,8 +21,7 @@
           "Repérer le signal : regard qui fuit, mains crispées, agitation sans but, bâillements.",
           "Ouvrir un temps de rien : 15 à 20 minutes sans rien lui proposer, avant le rituel du soir.",
           "Pièce sombre et silencieuse : lumière basse, aucun bruit de fond, aucun écran.",
-          "Un seul adulte auprès de lui : sans passage de bras, sans visite qui prolonge.",
-          "Un seul canal à la fois : la voix ou le toucher, plutôt que les deux ensemble."
+          "Un seul adulte auprès de lui : sans passage de bras, sans visite qui prolonge."
         ]
       },
       "geste_doux": {
@@ -32,71 +30,66 @@
         "titre": "Regarder le jour tomber",
         "etapes": [
           "Regarder par la fenêtre : un seul endroit à regarder, loin des jouets, et tu nommes à voix basse ce que vous voyez.",
-          "Un tissu à tenir : un doudou ou un linge doux dans ses mains, il le tripote à son rythme.",
-          "Un seul son doux, ou le silence : ta voix tout bas, toujours la même phrase."
+          "Un tissu à tenir : un doudou ou un linge doux dans ses mains, qu'il tripote à son rythme.",
+          "Ta voix tout bas, ou le silence : toujours la même phrase."
         ]
       },
       "pour_aller_plus_loin": [
         "Placer le sas au même moment chaque jour : un temps calme prévu à heure fixe se défend mieux qu'un temps improvisé.",
-        "Épurer l'espace de jeu : deux ou trois objets à la fois, sans jouet sonore ni lumineux.",
-        "Tenir un mini-relevé : les jours où il s'effondre et ce que contenait la journée, le lien saute aux yeux en une semaine.",
-        "Partager la lecture des signaux : co-parent, nounou ou crèche, tout le monde gagne à repérer les mêmes."
+        "Tenir un mini-relevé : les jours où il s'effondre et le contenu de la journée, le lien saute aux yeux en une semaine.",
+        "Partager la lecture des signaux : co-parent, nounou ou crèche gagnent à repérer les mêmes."
       ],
       "principe": "Ces petits signes sont ce qu'un bébé de 6 mois a de plus proche d'un mot.",
       "erreurs_a_eviter": [
-        "Compenser une journée chargée par un moment de jeu très animé : l'intention est bonne, la charge s'ajoute.",
         "Confondre l'excitation avec de l'énergie : un bébé qui rit très fort en fin de journée est souvent déjà au-delà de sa limite.",
         "Prévoir plusieurs sorties le même jour : chacune est raisonnable seule, l'addition ne l'est pas."
       ],
-      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, s'il refuse de boire, présente de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence."
+      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, refuse de boire, a de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre ; le 15 selon l'urgence."
     },
     {
       "categorie": "stimu",
-      "situation": "Le creux du soir / Il craque dans le creux du soir",
-      "titre": "Tout se joue 2 heures avant",
-      "explication": "Chaque jour, la même chose entre 17h et 19h : il pleure, rien ne le console, et toute la maison se tend. Ce creux cumule deux choses, une fatigue accumulée depuis le matin et une charge sensorielle qui n'a pas été évacuée. Chez la plupart des bébés, il s'atténue nettement entre 3 et 6 mois, puis disparaît de lui-même.",
-      "ancrage": "À cette heure-là, tu es toi aussi au bout de ta journée, et la maison se tend : ce moment est difficile pour n'importe quel parent, sans que tu y sois pour rien.",
+      "situation": "Les jouets qui s'allument / Il se fige ou il hurle",
+      "titre": "Un jouet à la fois, sans bruit",
+      "explication": "Le jouet qui chante, clignote et bouge l'attire tout de suite. Puis il se fige, détourne les yeux, ou se met à hurler. **Une stimulation qui s'enchaîne toute seule ne laisse aucun temps à son cerveau pour trier**, et un regard capté n'est pas un regard nourri. Ce n'est pas qu'il n'aime pas ce jouet : **il en reçoit trop à la fois**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : préparer le creux",
+        "titre": "Action immédiate : faire baisser le volume",
         "etapes": [
-          "Baisser le niveau dès le milieu d'après-midi : moins de lumière, moins de bruit, moins de sollicitations.",
-          "Protéger la dernière sieste : une fin de journée sans sommeil rend ce creux ingérable.",
-          "Coucher plus tôt : très souvent, la solution du soir est un coucher avancé de 20 à 30 minutes.",
-          "Un seul adulte auprès de lui : sans passage de bras, sans visite dans cette fenêtre.",
-          "Se relayer par tranches : 20 minutes chacun, montre en main, avant que l'énervement monte."
+          "Couper le son ou retirer le jouet : doucement, sans le lui arracher, en le remplaçant par un objet simple.",
+          "Ne garder que deux ou trois objets à portée : le reste part dans un panier.",
+          "Lui proposer un objet qui ne fait rien tout seul : un linge, une cuillère en bois, une boîte.",
+          "Rester à côté et nommer : « tu le tiens, c'est doux », ta voix remplace la musique.",
+          "Reprendre plus tard : quelques minutes de jeu calme suffisent, le jouet bruyant peut revenir de temps en temps."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Réflexologie : préparer la fin de journée",
-        "etapes": [],
-        "lien_reflexologie": {
-          "id": "sommeil",
-          "titre": "Sommeil paisible"
-        }
+        "titre": "Un jouet à la fois",
+        "etapes": [
+          "Un seul objet posé devant lui : il le regarde, le touche, le porte à sa bouche à son rythme.",
+          "Ses mains, ses pieds, ton visage : ce sont déjà des jouets qui ne s'éteignent jamais de force.",
+          "Un linge qui disparaît puis réapparaît : un jeu qui laisse place à son attention."
+        ]
       },
       "pour_aller_plus_loin": [
-        "Alléger la fin de journée : dîner préparé à l'avance, aucune tâche prévue dans cette fenêtre.",
-        "Sortir dehors quelques minutes : l'air frais et le changement de lumière coupent souvent la spirale.",
-        "Prévenir l'entourage : dire que la maison est injoignable entre 17h et 19h évite d'avoir à s'en justifier chaque jour."
+        "Préférer les jouets qu'il déclenche lui-même : le bruit vient de son geste, pas d'un programme.",
+        "Faire tourner les jouets : trois dans un panier, trois dans l'armoire, on change chaque semaine.",
+        "Regarder après quel jouet il craque : le lien se voit vite sur une semaine."
       ],
-      "principe": "La fatigue d'un tout-petit ne se voit pas quand elle arrive, elle se voit le soir, d'un coup.",
+      "principe": "Un jouet qui fait tout ne laisse rien à faire à l'enfant. Moins il en reçoit, plus il en fait.",
       "erreurs_a_eviter": [
-        "Distraire avec des jouets, une promenade animée ou un écran : la distraction ajoute une entrée à un système qui n'en trie plus aucune.",
-        "Vouloir cuisiner, ranger et le porter en même temps : l'agacement de l'adulte devient à son tour une stimulation."
+        "Multiplier les jouets lumineux pour le calmer : la stimulation s'ajoute à celle qui le déborde.",
+        "Le laisser seul avec un jouet qui s'enchaîne : il ne sait pas dire stop, c'est à l'adulte de le faire."
       ],
-      "consulter_si": "Consulter si : les pleurs deviennent inconsolables plusieurs heures par jour, s'ils s'accompagnent de fièvre, de vomissements, d'un refus de boire, ou d'un bébé anormalement mou → pédiatre. Si tu sens la perte de contrôle monter : poser bébé sur le dos dans son lit, sortir de la pièce, appeler un proche ou Allo Parents Bébé (0 800 00 34 56).",
-      "source": "Source : Haute Autorité de Santé, recommandation « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
+      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, refuse de boire, a de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre ; le 15 selon l'urgence."
     },
     {
       "categorie": "stimu",
       "situation": "Le bain qui excite / Il ressort du bain surexcité",
       "titre": "Le déplacer dans la journée",
-      "explication": "On te dit que le bain apaise et prépare au sommeil. Chez ton bébé, c'est l'inverse : il en sort surexcité, il crie, il ne s'endort plus. Le bain est en réalité une expérience sensorielle intense, qui cumule en quelques minutes le déshabillage, le changement de température, la nudité, l'eau, la lumière et beaucoup de manipulation. Chez certains bébés cela détend, chez d'autres cela réveille tout. Les deux réactions sont normales et n'annoncent rien de particulier.",
-      "ancrage": "Si tout le monde t'a dit que le bain du soir apaise, un bébé qui hurle peut donner l'impression d'avoir mal fait : tu n'as rien fait de travers, tu as observé ton bébé.",
+      "explication": "On te dit que le bain apaise et prépare au sommeil. Chez ton bébé, c'est l'inverse : il en sort surexcité, il crie, il ne s'endort plus. **Le bain est une expérience sensorielle intense** : déshabillage, changement de température, nudité, eau, lumière, manipulation, tout en quelques minutes. Chez certains bébés cela détend, chez d'autres cela réveille tout. Les deux réactions sont normales.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -105,7 +98,6 @@
           "Le déplacer en journée : le matin ou en début d'après-midi, hors du rituel du soir.",
           "Le raccourcir : 5 minutes suffisent, l'excitation monte avec la durée.",
           "Baisser les stimulations : lumière douce, silence, sans jouet ni jeu d'eau.",
-          "Espacer les bains : un bain tous les 2 ou 3 jours suffit largement à cet âge.",
           "Ne jamais le laisser seul dans l'eau : même une seconde, même avec un transat de bain."
         ]
       },
@@ -120,35 +112,34 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Vérifier la température : autour de 37 °C, contrôlée avant chaque bain, au thermomètre plutôt qu'au coude.",
-        "Observer ce qui l'excite précisément : l'eau, la nudité ou le déshabillage, chacun appelle un réglage différent.",
-        "Reconstruire un rituel sans bain : trois étapes simples, toujours dans le même ordre, toujours au même endroit.",
-        "Se donner le droit : aucun texte n'impose un bain quotidien, ni un bain le soir."
+        "Vérifier la température : autour de 37 °C, au thermomètre plutôt qu'au coude.",
+        "Observer ce qui l'excite : l'eau, la nudité ou le déshabillage, chacun appelle un réglage différent.",
+        "Reconstruire un rituel sans bain : trois étapes simples, dans le même ordre, au même endroit.",
+        "Se donner le droit : aucun texte n'impose un bain le soir, ni un bain quotidien."
       ],
       "principe": "Ce qui endort un enfant, c'est de reconnaître la suite des étapes, quelles qu'elles soient.",
       "erreurs_a_eviter": [
         "Ajouter des jouets d'eau pour le calmer : le jeu transforme le bain en moment d'activité.",
         "Changer d'horaire tous les 2 jours : sans régularité, aucun réglage ne peut être évalué."
       ],
-      "consulter_si": "Consulter si : bébé reste inconsolable après chaque bain malgré ces ajustements, s'il présente une peau très irritée ou des lésions, ou s'il se raidit fortement dès qu'on le manipule → pédiatre, médecin traitant ou PMI.",
-      "source": "Source : ameli.fr (Assurance Maladie), le bain de bébé : température, fréquence et sécurité."
+      "consulter_si": "Consulter si : bébé reste inconsolable après chaque bain malgré ces ajustements, a une peau très irritée ou des lésions, ou se raidit fortement dès qu'on le manipule → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : le bain de bébé : température et sécurité, ameli.fr (Assurance Maladie)."
     },
     {
       "categorie": "stimu",
       "situation": "La décharge d'après-visite / Il craque au départ",
       "titre": "Cadrer avant, accueillir après",
-      "explication": "Il a été charmant pendant 2 heures, et il s'effondre dès la porte fermée. Ce n'est ni un rejet des personnes venues, ni de l'ingratitude. Pendant la visite, il tient : il absorbe les voix, les visages, les bras, les odeurs, sans pouvoir dire stop. À 6 mois, il commence en plus à trier les visages et à préférer les familiers, ce qui rend la circulation de bras en bras beaucoup plus coûteuse qu'à 3 mois. La décharge arrive quand la tension peut enfin sortir.",
-      "ancrage": "Ces pleurs sont une décharge, pas un reproche. C'est auprès de toi qu'il lâche, et cela dit exactement où se trouve sa sécurité.",
+      "explication": "Il a été charmant pendant 2 heures, et il s'effondre dès la porte fermée. Ce n'est ni un rejet des personnes venues, ni de l'ingratitude. Pendant la visite, **il tient** : il absorbe voix, visages, bras, odeurs, sans pouvoir dire stop. À 6 mois, il commence aussi à **trier les visages et à préférer les familiers**, ce qui rend la circulation de bras en bras bien plus coûteuse qu'à 3 mois. La décharge arrive quand la tension peut enfin sortir.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : cadrer la visite",
         "etapes": [
-          "Annoncer la durée à l'avance : une heure, dite au moment où on fixe le rendez-vous.",
+          "Annoncer la durée à l'avance : une heure, dite au moment de fixer le rendez-vous.",
           "Limiter le nombre de bras : une ou deux personnes le portent, pas toute la tablée.",
           "Traduire ses signaux à voix haute : « il détourne le regard, il a besoin d'une pause ».",
           "Prévoir une pièce de repli : le sortir du groupe 10 minutes avant qu'il craque.",
-          "Fermer la porte et revenir au calme : pièce sombre, silence, un seul adulte."
+          "Après, fermer la porte : pièce sombre, silence, un seul adulte."
         ]
       },
       "geste_doux": {
@@ -158,24 +149,22 @@
         "etapes": [
           "Lui dire que c'est fini : tout bas, qu'il est avec toi et que les visiteurs sont partis.",
           "Peau à peau, assis : son torse contre le tien, sans bercer, sans parler.",
-          "Laisser sortir la vague : elle n'a pas besoin d'être arrêtée, tu restes là.",
-          "Attendre le relâchement : les épaules qui tombent disent que c'est passé.",
-          "Un objet qui sent la maison : sa couverture ou son doudou, qu'il retrouve à la fin."
+          "Laisser sortir la vague : tu n'as pas à l'arrêter, tu restes là jusqu'à ce que les épaules tombent."
         ]
       },
       "pour_aller_plus_loin": [
         "Préparer une phrase toute prête : « on garde court pour préserver son rythme », dite avec le sourire, elle passe très bien.",
         "Espacer les visites : deux visites dans la même journée coûtent bien plus que le double d'une seule.",
-        "Expliquer le tri des visages à l'entourage : savoir que c'est un progrès évite qu'un grand-parent le prenne pour lui.",
-        "Choisir le créneau : une visite en début de journée se traverse infiniment mieux qu'une visite en fin d'après-midi."
+        "Choisir le créneau : une visite en début de journée se traverse mieux qu'en fin d'après-midi.",
+        "Expliquer le tri des visages à l'entourage : savoir que c'est un progrès évite qu'un grand-parent le prenne pour lui."
       ],
       "principe": "Tant qu'il ne sait pas dire non à un bras tendu, quelqu'un pose sa limite pour lui, et c'est le rôle du parent.",
       "erreurs_a_eviter": [
-        "Le réveiller pour qu'il profite des visiteurs : la visite se fait alors sur un capital de sommeil qu'il n'a pas.",
+        "Le réveiller pour qu'il profite des visiteurs : la visite se fait sur un capital de sommeil qu'il n'a pas.",
         "Le pousser vers quelqu'un qu'il évite : forcer le contact apprend surtout que son signal ne sert à rien.",
         "S'excuser de protéger son calme : l'excuse laisse penser que la demande est négociable."
       ],
-      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, s'il refuse de boire, présente de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence."
+      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, refuse de boire, a de la fièvre, ou paraît anormalement mou ou difficile à réveiller → pédiatre ; le 15 selon l'urgence."
     }
   ]
 }

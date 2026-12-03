@@ -12,120 +12,103 @@
       "categorie": "digestion",
       "situation": "Le pic des coliques / Il se tord tous les soirs",
       "titre": "Le mois le plus dur, et il a une fin",
-      "explication": "Il est 20h. Tu as dîné debout, il hurle depuis la sortie du bain, et tu te demandes si ce sera comme ça tous les soirs. Non : tu es au sommet. Ces pleurs ont commencé vers trois semaines, c'est vers six qu'ils culminent, et ils s'éteindront entre trois et quatre mois. C'est la période de sa vie où un bébé pleure le plus, même quand tout va bien. Ce mois-ci est donc le plus dur, et c'est aussi celui où l'on doute le plus de soi.",
-      "ancrage": "Tu n'échoues pas : ces soirées se traversent, elles ne se résolvent pas. C'est le mois où le plus de parents se disent qu'ils n'y arriveront pas, et celui où ils y arrivent quand même, à plusieurs.",
+      "explication": "Il est 20h. Tu as dîné debout, il hurle depuis la sortie du bain, et tu te demandes si ce sera comme ça tous les soirs. Chez beaucoup de bébés, ces pleurs du soir commencent vers la fin de la 2e semaine, culminent autour de 6 semaines, puis s'atténuent entre 3 et 4 mois¹. Tu es donc dans la montée ou au sommet. Souvent la cause reste mystérieuse, et il finit par se calmer².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : au cœur de la crise",
         "etapes": [
-          "Le mouvement continu : marcher, se balancer, monter et descendre lentement, sans changer toutes les 2 minutes.",
-          "Un fond sonore régulier : hotte, sèche-cheveux, pluie, un bruit constant couvre et apaise mieux que le silence.",
-          "Le contact large : ta main à plat sur son dos ou son ventre, chaude, immobile, plutôt que des tapotements.",
-          "L'emmener dehors : l'air frais et le changement d'ambiance coupent souvent la crise, même 10 minutes.",
-          "Le poser quand tu sens monter : bébé sur le dos dans son lit, tu sors de la pièce, tu respires. Il ne risque rien."
+          "Répondre dès les premiers pleurs : il est souvent plus facile à calmer quand on réagit dès qu'il commence³.",
+          "Le mouvement continu : marcher, se balancer, monter et descendre lentement, sans changer de méthode toutes les 2 minutes.",
+          "Le contact : peau à peau, ou ta main à plat, chaude et immobile, sur son dos ou son ventre.",
+          "Sortir marcher avec lui : bouger avec lui, dehors ou dans la maison, change l'ambiance³.",
+          "Se poser une question : est-il affamé, trop couvert, gêné par sa couche, ou simplement dans sa crise du soir ? Si rien ne tient, c'est sans doute elle.",
+          "Passer la main avant de craquer : bébé sur le dos dans son lit, tu sors de la pièce quelques minutes, tu respires, tu appelles un proche⁴."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Observer bébé : lire la soirée qui monte",
-        "etapes": [
-          "Repérer l'heure : la crise revient souvent au même moment, et cela se voit en trois soirs notés.",
-          "Les signes qui précèdent : le regard qui se fixe, les poings qui se ferment, les jambes qui se replient.",
-          "Agir avant le cri : c'est dans ces minutes-là que le portage et le calme font le plus d'effet.",
-          "Écarter la faim : si la dernière prise est toute récente, ce n'est probablement pas ce qu'il réclame.",
-          "Noter ce qui a aidé ce soir-là : la liste change d'un soir à l'autre, et c'est normal d'en avoir plusieurs."
-        ],
+        "titre": "Réflexologie : coliques",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "coliques",
           "titre": "Coliques"
         }
       },
       "pour_aller_plus_loin": [
-        "Se faire regarder pendant une prise : la sage-femme du suivi à domicile, la puéricultrice de la PMI ou une consultante en lactation voit en une tétée ce qu'on cherche depuis trois semaines.",
+        "Se faire regarder pendant une tétée : la sage-femme, la puéricultrice de la PMI ou une consultante en lactation repèrent vite une prise qui laisse entrer de l'air.",
         "Organiser le créneau à deux : savoir qui prend le relais entre 18h et 21h, décidé le matin.",
-        "Alterner portage et pause : bercer sans arrêt épuise le parent et sur-stimule parfois le bébé.",
-        "Retenir la date : le pic est maintenant, et il redescend à partir de ce mois-ci.",
-        "Appeler Allo Parents Bébé : 0 800 00 34 56, gratuit, du lundi au vendredi de 10h à 13h et de 14h à 18h, avec des psychologues et une puéricultrice au bout du fil."
+        "Appeler Allo Parents Bébé : 0 800 00 34 56, gratuit, avec des psychologues et une puéricultrice au bout du fil."
       ],
-      "principe": "Au pic, aucun geste ne raccourcit la période : ils la rendent seulement traversable. Ce qui fait la différence sur ce mois-là, c'est le nombre d'adultes disponibles, pas le nombre de remèdes essayés.",
+      "principe": "Au pic, aucun geste ne raccourcit la période : ils la rendent seulement traversable. Ce qui compte, c'est le nombre d'adultes disponibles, pas le nombre de remèdes essayés.",
       "erreurs_a_eviter": [
-        "Changer de position toutes les 2 minutes : l'enchaînement de tentatives excite au lieu d'apaiser.",
-        "Chercher le bon produit de rayon en rayon : c'est au pharmacien de dire ce qui convient à cet âge, et il le dira en une minute.",
-        "Se relayer seulement quand l'un des deux craque : le relais se décide avant, à heure fixe.",
-        "Attribuer chaque pleur au ventre : à six semaines, la fatigue et le trop-plein de la journée en produisent autant."
+        "Changer de position toutes les 2 minutes : l'enchaînement de tentatives épuise tout le monde.",
+        "Chercher un produit de rayon en rayon : c'est au pharmacien de dire ce qui convient à cet âge.",
+        "Se relayer seulement quand l'un des deux craque : le relais se décide avant, à heure fixe."
       ],
       "consulter_si": "Consulter si : son ventre est dur et tendu en permanence avec des vomissements, ou si ton bébé devient anormalement mou → appeler immédiatement le 15. Consulter si, par ailleurs : les pleurs s'accompagnent de fièvre, de vomissements en jet, de sang dans les selles, d'un refus de boire, ou d'une cassure de la courbe de poids → pédiatre ou médecin traitant sans délai. Si tu sens que tu pourrais le secouer : pose bébé sur le dos dans son lit, sors de la pièce, et appelle Allo Parents Bébé au 0 800 00 34 56. Et si tu as besoin de parler de ce que tu ressens envers ton enfant, le 119 répond aussi aux parents, jour et nuit, et il n'apparaît sur aucun relevé de téléphone.",
-      "source": "Source : repères des pleurs du nourrisson, pic et évolution, mpedia.fr (Association Française de Pédiatrie Ambulatoire) et 1000-premiers-jours.fr ; prévention du syndrome du bébé secoué, Assurance Maladie (ameli.fr) et Haute Autorité de Santé."
+      "source": "Source : ¹ pic des pleurs du soir et atténuation à 3-4 mois, sante.fr / mpedia (AFPA), « Pleurs de mon enfant » et « Coliques et pleurs du nourrisson, comment les décoder ? » ; ² cause parfois non identifiée, sante.fr, « Pleurs du bébé » (2026) ; ³ répondre dès les premiers pleurs, bouger avec lui, rester calme d'abord, sante.fr, « Calmer les pleurs de bébé » (Santé publique France, 1000 premiers jours) ; ⁴ mise en sécurité, info.gouv.fr, prévention du bébé secoué."
     },
     {
       "categorie": "digestion",
       "situation": "Les régurgitations / Il rend encore après le lait",
       "titre": "Les gestes qui changent quelque chose",
-      "explication": "Tu le poses dans son lit après la tétée du soir, et il en rend la moitié sur son drap. À un mois il boit davantage, alors les remontées deviennent plus visibles qu'à la naissance. Rien ne s'est aggravé : c'est le volume qui a augmenté pendant que la maturation, elle, prend son temps. Il n'y a pas de traitement à chercher, mais il y a des réglages qui font une vraie différence, et ils tiennent tous à la même idée : moins d'air avalé, et le temps de laisser descendre ce qui vient d'arriver.",
-      "ancrage": "Tu ne peux pas empêcher les remontées, et ce n'est pas le but. Tu peux réduire ce qui les majore, et ça se joue sur trois moments : pendant, juste après, et dans la journée.",
+      "explication": "Tu le poses dans son lit après la tétée du soir, et il en rend la moitié sur son drap. Dès le premier mois et jusqu'à un an environ, il est très courant qu'un bébé renvoie du lait après la tétée ou le biberon : son estomac est encore petit par rapport au lait qu'il boit¹. Ces régurgitations sont sans gravité et ne perturbent pas la croissance. Il n'y a pas de traitement à chercher, mais quelques réglages aident : moins d'air avalé, et le temps de laisser descendre ce qui vient d'arriver.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : pendant et après la prise",
         "etapes": [
-          "Faire des pauses pendant : deux ou trois arrêts pour un rot, plutôt qu'un seul à la fin.",
-          "Le garder vertical 20 à 30 minutes : contre toi ou en écharpe, avant de le coucher.",
-          "Ne pas le manipuler juste après : ni change, ni jeu, ni trajet en voiture dans la demi-heure.",
-          "Fractionner au biberon : un peu moins à chaque fois, un peu plus souvent, si les grosses prises ressortent.",
-          "Puis à plat sur le dos : une fois le délai passé, on le couche normalement, sans rien surélever."
+          "Faire des pauses pendant : deux ou trois arrêts pour un rot, plutôt qu'un seul à la fin¹.",
+          "Le garder vertical : contre toi ou en écharpe, 20 à 30 minutes après la prise¹.",
+          "Desserrer ce qui comprime : une couche trop serrée ou une pression sur le ventre favorisent les régurgitations².",
+          "Puis à plat sur le dos : une fois le délai passé, on le couche normalement, sans rien surélever¹.",
+          "Se poser la question : est-il détendu et prêt à repartir après la remontée, ou grimaçant, cambré, qui refuse de reprendre ? Dans le second cas, mieux vaut en parler à ton médecin."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Observer bébé : est-ce que ça le gêne ?",
-        "etapes": [
-          "Juste après la remontée : détendu et prêt à repartir, ou grimaçant, cambré, qui refuse de reprendre.",
-          "Pendant la prise : un filet silencieux, ou une gêne qui le fait tousser et se raidir.",
-          "Les couches mouillées : plusieurs par jour disent qu'il garde ce qu'il lui faut.",
-          "La courbe du carnet de santé : c'est elle qui répond, pas la quantité sur ton pull.",
-          "Le moment où c'est sorti : tout de suite, ou longtemps après. C'est une information utile au médecin."
-        ],
+        "titre": "Réflexologie : reflux",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "reflux",
           "titre": "Reflux"
         }
       },
       "pour_aller_plus_loin": [
-        "Limiter le transat et le siège-auto en journée : la position tassée comprime le ventre et majore les remontées, hors des trajets nécessaires.",
-        "Vérifier le débit de la tétine : trop rapide, il avale et il ressort ; trop lent, il s'énerve et avale de l'air.",
-        "Se faire regarder pendant une tétée : une sage-femme ou une consultante en lactation repère en une séance une prise qui laisse entrer de l'air.",
+        "Vérifier le débit au biberon : trop rapide, il avale et il ressort ; trop lent, il s'énerve et avale de l'air.",
+        "Se faire regarder pendant une tétée : une sage-femme ou une consultante en lactation repère une prise qui laisse entrer de l'air.",
         "Essayer une chose à la fois : sur quelques jours, sinon on ne sait pas ce qui a marché.",
-        "En parler au prochain rendez-vous : la consultation de suivi regarde justement les remontées et le poids, et deux lignes notées d'ici là suffisent à en parler."
+        "En parler au prochain rendez-vous : deux lignes notées d'ici là suffisent (quand c'est sorti, en quelle quantité).",
+        "Faire chercher une cause s'il en souffre : si les remontées restent abondantes ou qu'il pleure en tétant, un médecin peut regarder plusieurs pistes¹. Rien ne se retire de son alimentation, ni de la tienne si tu allaites, sans son avis."
       ],
-      "principe": "On ne supprime pas des remontées qui sont mécaniques, on réduit ce qui les amplifie. L'air avalé et la position couchée juste après la prise sont les deux seuls leviers vraiment à ta portée.",
+      "principe": "On ne supprime pas des remontées qui sont normales, on réduit ce qui les amplifie : l'air avalé et la position couchée juste après la prise.",
       "erreurs_a_eviter": [
         "Le coucher tout de suite après la prise : c'est le moment où le trop-plein ressort le plus facilement.",
-        "Réduire ses prises parce qu'il rend beaucoup : c'est le trop-plein qui ressort, pas le signe qu'il mange trop, et il repartira chercher ce qui lui manque.",
-        "Épaissir le lait de sa propre initiative : et le lait maternel tiré ne s'épaissit pas.",
+        "Épaissir le lait de sa propre initiative : cela se décide avec le médecin, et le lait maternel ne s'épaissit pas.",
+        "Attribuer ses pleurs aux régurgitations : les pleurs que l'on appelle « coliques » ne s'expliquent pas par elles¹.",
         "Tout changer la même semaine : plus rien ne permet de savoir ce qui a aidé."
       ],
-      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les tétées, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
-      "source": "Source : pauses et rot pendant la prise, position verticale 20 à 30 minutes après, couchage à plat sur le dos sans surélévation, Assurance Maladie, ameli.fr ; mesures non médicamenteuses du reflux du nourrisson, Haute Autorité de Santé."
+      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang, ou s'il vomit en jet avant 6 mois → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les tétées, s'il refuse de boire, si sa courbe de poids casse, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
+      "source": "Source : ¹ régurgitations normales dès le premier mois, pauses et rot, position verticale après le repas, à plat sur le dos sans surélever, reflux non lié à l'allaitement, vomissements en jet ou vert fluo, HAS, « Reflux du nourrisson : un médicament est-il nécessaire ? » (2024) et « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024) ; ² couche trop serrée et pression sur le ventre, ANSM, « Traitement du reflux gastro-œsophagien chez l'enfant et inhibiteurs de la pompe à protons »."
     },
     {
       "categorie": "digestion",
       "situation": "Les gaz / Il se tortille après chaque tétée",
       "titre": "L'air se joue pendant la tétée, pas après",
-      "explication": "À un mois, ton bébé se tortille bien après la fin de la tétée, et plus seulement juste après. Il tire sur ses jambes, son ventre gargouille, il émet des gaz bruyants, puis il se détend d'un coup et tout semble oublié. Ce n'est plus le moment du rot : l'air est déjà descendu, et il traverse un intestin encore lent, dont les muscles se coordonnent tout juste. Ce qui te frappe, ce sont ses mimiques, et elles trompent souvent : à cet âge, un bébé grimace autant pour travailler que pour souffrir.",
-      "ancrage": "Un ventre bruyant n'est pas un ventre malade. Ce qui te renseigne, c'est ce qui vient ensuite : s'il se détend et repart, son corps a fait son travail.",
+      "explication": "À un mois, ton bébé se tortille parfois bien après la fin de la tétée. Il tire sur ses jambes, son ventre gargouille, il émet des gaz bruyants, puis il se détend d'un coup et tout semble oublié. Ce qui te frappe, ce sont ses mimiques. Ce qui compte pour savoir si tout va bien, c'est ce qui suit : se détend-il ensuite, boit-il bien, ses couches sont-elles mouillées ? Et ce qui se prépare, ça se joue surtout pendant la tétée : moins d'air avalé, moins de gaz.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : sur le moment",
         "etapes": [
-          "Le prendre contre toi, peau contre peau : ta chaleur et ta respiration font retomber la tension.",
-          "L'installer sur le dos, jambes libres : sur un plan ferme, sans couche serrée ni body qui comprime.",
-          "Fléchir et relâcher ses jambes : ramener ses genoux vers son ventre quelques secondes, puis laisser filer.",
-          "Alterner lentement, comme un pédalage : sans jamais forcer contre sa résistance.",
-          "Arrêter dès qu'il se crispe : sa réaction est la seule mesure, aucun geste ne se poursuit contre elle."
+          "Le prendre contre toi, peau contre peau : ta chaleur et ta respiration l'aident à se détendre.",
+          "Le porter en position verticale : contre ton épaule, ou en écharpe.",
+          "Desserrer ce qui comprime : une couche moins ajustée, un body à sa taille, une sangle de siège qui ne barre pas le ventre¹.",
+          "Poser une paume tiède sur son ventre : immobile, sans appuyer, le temps de quelques respirations. S'il se crispe, on arrête.",
+          "Observer ce qui suit : retrouve-t-il son calme, ou pleure-t-il sans se calmer ? Ce n'est pas la même chose."
         ]
       },
       "geste_doux": {
@@ -133,77 +116,68 @@
         "couleur_texte": "#085041",
         "titre": "Au moment du lait : moins d'air avalé",
         "etapes": [
-          "Vérifier sa prise au sein : bouche grande ouverte, menton contre le sein, lèvres retroussées, sans bruit de claquement.",
-          "Mélanger en roulant le biberon entre les mains : secouer fort emprisonne des bulles d'air dans le lait, et ces bulles-là finissent dans son ventre.",
-          "Incliner à peine le biberon : presque à l'horizontale, bébé redressé, avec un débit de tétine qui lui convient.",
-          "Couper la tétée d'une pause : le redresser une fois au milieu plutôt que d'attendre un rot à la fin.",
-          "Ne pas attendre les pleurs : un bébé affamé qui sanglote avale plus d'air qu'il ne prend de lait."
+          "Vérifier sa prise au sein : bouche grande ouverte, il prend l'aréole, il déglutit à chaque succion, sans bruit de claquement².",
+          "Mélanger le biberon en le roulant entre les mains : secouer fort emprisonne des bulles d'air dans le lait.",
+          "Incliner à peine le biberon : bébé presque assis, tétine remplie de lait et non d'air, avec un débit qui lui convient³.",
+          "Couper la tétée d'une pause : le redresser une fois au milieu plutôt que d'attendre un rot à la fin⁴.",
+          "Ne pas attendre les pleurs : un bébé affamé qui sanglote avale plus d'air."
         ]
       },
       "pour_aller_plus_loin": [
-        "Le porter souvent en journée : la verticalité et le mouvement aident le transit bien plus qu'un geste ponctuel.",
-        "Sortir marcher : l'air frais, le rythme du pas et le portage suffisent parfois à débloquer une fin de journée difficile.",
-        "Desserrer ce qui comprime : une couche moins ajustée, un body à sa taille, une sangle de siège qui ne barre pas le ventre.",
+        "Le porter souvent en journée : la verticalité et le mouvement aident bien plus qu'un geste ponctuel.",
+        "Sortir marcher : l'air frais et le rythme du pas suffisent parfois à débloquer une fin de journée difficile.",
         "Ne rien donner sans avis : produits contre les gaz, tisanes et eaux dites digestives ne se donnent pas à un nourrisson sans médecin ou pharmacien."
       ],
-      "principe": "Les gaz ne se règlent pas après coup, ils se préparent pendant la tétée. Et ce qui te dit que tout va bien, c'est qu'il se détende ensuite, pas que son ventre soit silencieux.",
+      "principe": "Les gaz se préparent pendant la tétée. Un bébé qui se détend ensuite va bien, même si son ventre n'est pas silencieux.",
       "erreurs_a_eviter": [
-        "Secouer ou tapoter fort pour faire passer l'air : aucune secousse n'est anodine, à aucun moment de la première année.",
+        "Secouer ou tapoter fort pour faire passer l'air : un bébé ne se secoue jamais, même une seconde, même doucement.",
         "Coucher bébé sur le ventre ou sur le côté pour soulager ses gaz : le dos, à plat, reste la seule position de sommeil sûre.",
-        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin, jamais devant un rayon.",
-        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de six mois : le lait couvre tous ses besoins, y compris en eau."
+        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de 6 mois : le lait couvre tous ses besoins, y compris en eau."
       ],
       "consulter_si": "Consulter si : son ventre est dur et gonflé, il vomit, et plus rien ne passe, ni selle ni gaz → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure intensément après chaque tétée sans se calmer, s'il refuse de boire, si son ventre reste dur, s'il vomit en jet, ou si son poids stagne → pédiatre ou médecin traitant. Consulter aussi si : tu vois du sang ou des glaires dans sa couche, ou si sa peau se couvre de plaques → en parler au médecin.",
-      "source": "Source : pauses pour le rot pendant la tétée, tétine remplie de lait et couchage à plat sur le dos, Assurance Maladie, ameli.fr ; alimentation exclusivement lactée avant la diversification, Assurance Maladie, ameli.fr, alimentation de l'enfant de 0 à 3 ans."
+      "source": "Source : ¹ couche trop serrée, ANSM, « Traitement du reflux gastro-œsophagien chez l'enfant » ; ² signes d'une bonne prise du sein, sante.fr, « Les conseils pour bien démarrer l'allaitement » (Santé publique France, 2025) ; ³ biberon incliné juste un peu vers le bas, bébé presque assis, INSPQ, « Difficultés de l'alimentation au biberon » ; ⁴ pauses et rot pendant la tétée, HAS, « Reflux du nourrisson » (2024) ; couchage à plat sur le dos, alimentation exclusivement lactée avant la diversification, ameli.fr."
     },
     {
       "categorie": "digestion",
       "situation": "Les selles espacées / Il ne fait plus tous les jours",
       "titre": "Rare ne veut pas dire constipé",
-      "explication": "Il allait tous les jours, parfois à chaque tétée, et voilà qu'il saute un jour, puis deux. Ce ralentissement est banal après le premier mois : son intestin devient plus efficace, il absorbe davantage, et il lui reste moins à évacuer. Ce n'est pas le nombre de jours qui décrit une constipation, c'est la consistance de la selle et l'aisance avec laquelle elle sort. Une autre scène brouille la lecture : il pousse, devient rouge, gémit de longues minutes, et finit par sortir une selle parfaitement molle. Ce n'est pas de la constipation. C'est un bébé qui n'a pas encore appris à pousser et à relâcher en même temps.",
-      "ancrage": "Tu n'as pas à tenir un calendrier. Deux choses te renseignent : ce que tu trouves dans la couche, et la tête que fait ton bébé le reste de la journée.",
+      "explication": "Il allait tous les jours, parfois à chaque tétée, et voilà qu'il saute un jour, puis deux. Chez un bébé allaité, il est courant que la fréquence des selles diminue, jusqu'à une selle par semaine, sans que cela soit pathologique tant qu'il va bien, prend du poids et ne montre pas de signe de douleur¹. Ce n'est pas le nombre de jours qui décrit une constipation, c'est la consistance : des selles dures, en petites billes, avec un ventre tendu et des pleurs, évoquent une constipation¹. Une autre scène brouille la lecture : il pousse, devient rouge, gémit longtemps, et sort une selle parfaitement molle. Ce n'est pas de la constipation : c'est un bébé qui apprend à pousser et à relâcher en même temps.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : ce que dit la couche",
         "etapes": [
-          "Ouvrir la couche et regarder : molle ou pâteuse, même au bout de trois jours, ce n'est pas une constipation.",
+          "Ouvrir la couche et regarder : molle ou pâteuse, même au bout de plusieurs jours, ce n'est pas une constipation¹.",
           "Poser la main sur son ventre : souple entre deux selles, il n'y a rien à débloquer.",
-          "Le regarder pousser jusqu'au bout : s'il se détend et que la selle est molle, son corps apprend, c'est tout.",
+          "Le regarder pousser jusqu'au bout : se détend-il, la selle est-elle molle ? Alors son corps apprend, c'est tout.",
           "Vérifier ses couches mouillées : plusieurs par jour disent qu'il boit assez.",
-          "Vérifier ce qui comprime : une couche trop serrée, un body devenu juste, une sangle de siège qui barre le ventre."
+          "Vérifier ce qui comprime : une couche trop serrée, un body devenu juste, une sangle de siège qui barre le ventre²."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Confort du ventre et du siège",
-        "etapes": [
-          "L'installer sur le dos : plan ferme, couche ouverte, jambes entièrement libres.",
-          "Plier et déplier ses jambes : ses genoux vers son ventre quelques secondes, puis on relâche.",
-          "Poser une paume tiède sur son ventre : immobile, sans appuyer, le temps de quelques respirations.",
-          "Veiller au siège : eau tiède, séchage en tamponnant, quelques minutes à l'air libre."
-        ],
+        "titre": "Réflexologie : constipation",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "constipation",
           "titre": "Constipation"
         }
       },
       "pour_aller_plus_loin": [
-        "Laisser passer quelques jours avant de s'inquiéter : c'est ce que le médecin proposera aussi, tant que le ventre reste souple et que ce qui sort est mou.",
-        "Le porter et le laisser bouger : le portage, le temps au sol et les jambes libres soutiennent le transit mieux qu'un remède.",
+        "Laisser passer quelques jours avant de s'inquiéter, tant que le ventre reste souple et que ce qui sort est mou³.",
+        "Le porter et le laisser bouger : le portage, le temps au sol et les jambes libres.",
         "Écrire deux lignes : la consistance et son confort sur quelques jours, c'est ce que le médecin te demandera.",
-        "Passer à la PMI ou en parler à la sage-femme : la consultation de puériculture est gratuite, et une couche montrée vaut mieux qu'une couche décrite."
+        "En parler à la sage-femme ou à la PMI : une couche montrée vaut mieux qu'une couche décrite."
       ],
-      "principe": "Un transit qui ralentit suit sa maturation, il ne la contrarie pas. Et l'effort qu'il met à pousser ne dit rien tant que ce qui sort reste mou.",
+      "principe": "Tant que ce qui sort reste mou et qu'il va bien, l'effort qu'il met à pousser ne dit rien.",
       "erreurs_a_eviter": [
-        "Chercher à déclencher la selle en introduisant quelque chose dans son siège : le risque est d'ulcérer l'anus, même après plusieurs jours d'attente.",
-        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de six mois : le lait couvre tous ses besoins, y compris en eau.",
-        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin, jamais devant un rayon.",
-        "Prendre ses efforts pour de la douleur : rougir et gémir en poussant fait partie de l'apprentissage."
+        "Introduire quoi que ce soit dans son siège pour déclencher la selle : pas de lavement, de laxatif ni de suppositoire sans avis médical⁴.",
+        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de 6 mois : le lait couvre tous ses besoins.",
+        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin."
       ],
       "consulter_si": "Consulter si : son ventre est dur, il vomit, et plus rien ne passe, ni selle ni gaz → appeler immédiatement le 15. Consulter si, par ailleurs : ce qui sort est dur et sec, s'il pleure en poussant, si tu vois du sang, si son ventre reste tendu même au calme, s'il vomit, s'il refuse de boire, s'il ne prend pas de poids, ou s'il mouille très peu ses couches → pédiatre, sage-femme ou PMI.",
-      "source": "Source : selles du nourrisson de 0 à 6 mois, aspect, fréquence et efforts de poussée sans constipation, mpedia.fr (Association Française de Pédiatrie Ambulatoire) ; reconnaître la constipation chez l'enfant, Assurance Maladie, ameli.fr."
+      "source": "Source : ¹ fréquence et consistance des selles du bébé allaité, constipation, sante.fr, « Selles de bébé : tout comprendre pour mieux les surveiller » (mpedia, AFPA, 2025) ; ² couche trop serrée, ANSM, « Traitement du reflux gastro-œsophagien chez l'enfant » ; ³ après 6 semaines, quelques jours sans selle possibles, INSPQ, « Constipation chez l'enfant » ; ⁴ jamais de lavement, de laxatif ni de suppositoire sans avis médical chez un nourrisson, sante.fr, « Constipation de bébé et de l'enfant »."
     }
   ]
 }

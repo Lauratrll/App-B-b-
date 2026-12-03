@@ -12,18 +12,16 @@
       "categorie": "pleurs",
       "situation": "La frustration motrice / Son corps ne suit pas",
       "titre": "Soutenir l'effort d'un cran",
-      "explication": "Il voit l'objet, il tend le bras, il pivote, il pousse, et il n'y arrive pas. Alors il hurle. À 5 mois, l'intention est là bien avant les moyens : c'est le décalage le plus fécond du développement, et le plus bruyant. Cette frustration n'est pas de la souffrance à supprimer : c'est le moteur même de l'apprentissage. Un bébé à qui l'on donne tout ce qu'il désire n'a plus de raison de progresser.",
-      "ancrage": "Il ne pleure pas d'échec, il pleure d'envie. C'est un progrès qui fait beaucoup de bruit.",
+      "explication": "Il voit l'objet, tend le bras, pivote, pousse, et n'y arrive pas. Alors il hurle. À 5 mois, **l'intention** arrive bien avant **les moyens** : c'est un décalage très bruyant, mais c'est aussi **le moteur de l'apprentissage**. Sa colère dit surtout son envie d'y arriver.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : ajuster la difficulté",
         "etapes": [
-          "Rapprocher l'objet de quelques centimètres : juste assez pour que l'effort redevienne possible.",
-          "Nommer ce qu'il vit : « tu veux l'attraper, c'est difficile, tu y arrives presque », la validation apaise avant l'action.",
-          "Le laisser recommencer : c'est la répétition qui installe le geste, pas la réussite.",
-          "Rester à côté, calme : ta présence tranquille l'aide à tenir l'effort.",
-          "Retirer l'objet avant l'effondrement : quand la rage devient détresse, on arrête et on passe à autre chose."
+          "Rapprocher l'objet : de quelques centimètres seulement, juste assez pour que l'effort redevienne possible sans que tu fasses à sa place.",
+          "Nommer ce qu'il vit : « tu veux l'attraper, c'est difficile, tu y es presque ». Être compris l'apaise avant même que le geste réussisse.",
+          "Le laisser recommencer : c'est la répétition qui installe le geste, la réussite viendra ensuite.",
+          "Arrêter avant l'effondrement : quand la protestation devient détresse, retire l'objet et change d'activité sans en faire une défaite."
         ]
       },
       "geste_doux": {
@@ -31,41 +29,35 @@
         "couleur_texte": "#085041",
         "titre": "Changer de défi",
         "etapes": [
-          "Un jeu qu'il maîtrise : un objet qu'il sait déjà attraper, une réussite sûre.",
-          "Le porter un instant : une autre vue, et la tension retombe.",
-          "Revenir plus tard à l'objet difficile : il l'attend, et il le reprendra."
+          "Proposer un jeu qu'il maîtrise : un objet qu'il sait déjà attraper, pour finir sur une réussite.",
+          "Le porter un instant : une autre vue, et la tension retombe. L'objet difficile l'attendra."
         ]
       },
       "pour_aller_plus_loin": [
-        "Aménager plutôt qu'aider : un tapis ferme au sol, deux ou trois objets à bonne distance, du temps, aucune entrave.",
-        "Limiter l'immobilisation : ne pas laisser bébé plus d'une heure d'affilée en transat, poussette, coque ou siège. Le corps a besoin de bouger.",
-        "Doser les sessions : quelques minutes suffisent ; au-delà, la fatigue transforme l'effort en détresse.",
-        "Se rappeler la fourchette : chaque enfant progresse à son rythme, et cela ne se force pas."
+        "Aménager au sol : un tapis ferme, deux ou trois objets à bonne distance, du temps et aucune entrave.",
+        "Faire des sessions courtes : quelques minutes suffisent, au-delà la fatigue transforme l'effort en détresse."
       ],
-      "principe": "Ce qui construit une compétence, c'est l'écart entre ce qu'un enfant veut et ce qu'il sait faire. Trop grand, il abandonne ; nul, il n'apprend plus rien. Le bon réglage se trouve entre les deux, et il bouge chaque semaine.",
+      "principe": "Un enfant progresse dans l'écart entre ce qu'il veut et ce qu'il sait faire : trop grand, il abandonne, nul, il n'apprend plus. Le bon réglage bouge chaque semaine.",
       "erreurs_a_eviter": [
-        "Mettre l'objet dans sa main dès qu'il s'énerve : il n'apprend plus à l'attraper lui-même.",
-        "Retirer tous les objets pour lui « éviter » la frustration : sans effort possible, rien ne progresse.",
-        "L'installer dans une position qu'il n'atteint pas seul pour « faciliter » l'attrapage."
+        "Mettre l'objet dans sa main dès qu'il s'énerve : il perd l'occasion de l'attraper lui-même.",
+        "L'installer dans une position qu'il n'atteint pas seul pour faciliter l'attrapage : il y gagne un geste qu'il ne maîtrise pas."
       ],
-      "consulter_si": "Consulter si : bébé ne tend jamais la main vers un objet, ne suit pas un objet du regard, paraît anormalement mou ou raide, si tu observes une asymétrie entre les deux côtés du corps, ou s'il ne réagit pas aux bruits → pédiatre ou PMI, qui orientera si nécessaire vers un kinésithérapeute pédiatrique ou un psychomotricien."
+      "consulter_si": "Consulter si : bébé ne tend jamais la main vers un objet, ne suit pas un objet du regard, paraît très mou ou très raide, montre une asymétrie entre les deux côtés du corps ou ne réagit pas aux bruits → pédiatre ou PMI, qui orienteront si besoin vers un kinésithérapeute pédiatrique ou un psychomotricien."
     },
     {
       "categorie": "pleurs",
       "situation": "Le change / Il ne supporte plus d'être allongé",
       "titre": "Raccourcir, et lui donner à faire",
-      "explication": "Sept ou huit fois par jour, la même scène : à peine posé sur le dos, il pivote, se cambre, proteste. Ce qui a changé depuis un mois, ce n'est pas son caractère, c'est qu'il sait maintenant se retourner. Une compétence toute neuve ne se met pas en pause parce qu'un adulte a besoin de 2 minutes. Et pendant ces 2 minutes, il n'a rien à faire, ce qui est devenu la chose la plus insupportable de sa journée.",
-      "ancrage": "Ce n'est pas le change qu'il refuse, c'est l'immobilité. La différence est énorme, parce qu'elle change complètement la solution.",
+      "explication": "Sept ou huit fois par jour, la même scène : à peine posé sur le dos, il pivote, se cambre, proteste. Ce qui a changé, ce n'est pas son caractère, c'est qu'il **sait se retourner**. Une compétence toute neuve ne se met pas en pause pour 2 minutes de change. Et ce qu'il supporte le moins, c'est **l'immobilité** : il n'a rien à faire pendant le soin.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le rendre acteur",
         "etapes": [
-          "Un objet réservé au change : un seul, qu'il ne voit pas le reste du temps, l'effet de nouveauté est essentiel.",
-          "Annoncer chaque geste : « je soulève tes jambes, je mets la couche », la prévisibilité réduit l'opposition.",
+          "Réserver un objet au change : un seul, qu'il ne voit pas le reste du temps. La nouveauté capte son attention.",
+          "Annoncer chaque geste : « je soulève tes jambes, je mets la couche ». Savoir ce qui vient réduit l'opposition.",
           "Changer au sol : sur un tapis, la lutte perd son enjeu et le risque de chute disparaît.",
-          "Aller vite : un change efficace vaut mieux qu'un change parfait.",
-          "Ne jamais le laisser seul sur la table à langer : même une seconde, c'est l'âge des retournements."
+          "Aller vite : un change efficace vaut mieux qu'un change parfait, et il n'est jamais laissé seul sur la table, même une seconde."
         ]
       },
       "geste_doux": {
@@ -73,42 +65,36 @@
         "couleur_texte": "#085041",
         "titre": "Sortir du rapport de force",
         "etapes": [
-          "Soutenir sans contraindre : glisser une main sous son siège, jamais le soulever par les chevilles.",
-          "Le laisser bouger : il peut se tortiller, cela n'empêche pas le change.",
-          "Ta voix pendant tout le soin : chanter, raconter, occuper son attention autrement que par la contrainte.",
-          "Finir par un moment agréable : quelques secondes de jeu ou de contact.",
-          "S'arrêter si cela dégénère : reposer, souffler, reprendre dans 2 minutes."
+          "Soutenir sans contraindre : glisse une main sous son siège plutôt que de le soulever par les chevilles.",
+          "Le laisser se tortiller : cela n'empêche pas le change.",
+          "Occuper son attention avec ta voix : chanter, raconter ce que tu fais, finir par quelques secondes de jeu."
         ]
       },
       "pour_aller_plus_loin": [
-        "Choisir les bons moments : changer quand il est calme, pas juste après un jeu excitant.",
-        "Faire tourner l'objet du change : un objet toujours nouveau garde son pouvoir d'attention.",
-        "Passer le relais : le co-parent a souvent une autre dynamique, cela suffit parfois à débloquer.",
-        "Se rappeler que c'est une étape : elle passera, et reviendra à d'autres âges."
+        "Choisir le bon moment : quand il est calme, pas juste après un jeu excitant.",
+        "Faire tourner l'objet du change : un objet toujours nouveau garde son pouvoir.",
+        "Passer le relais : l'autre parent a souvent une autre dynamique, et cela suffit parfois à débloquer."
       ],
-      "principe": "Un soin subi devient un combat, un soin partagé devient une routine. Chaque fois qu'un bébé peut participer à ce qu'on lui fait, l'opposition tombe d'un cran.",
+      "principe": "Un soin subi devient un combat, un soin partagé devient une routine. Dès qu'un bébé peut participer à ce qu'on lui fait, l'opposition tombe d'un cran.",
       "erreurs_a_eviter": [
-        "Le maintenir de force pour finir le change : l'épreuve de force se rejoue à chaque soin.",
-        "Compter sur la contrainte pour aller plus vite : le change dure plus longtemps et laisse plus de tension."
+        "Le maintenir de force pour finir le change : l'épreuve de force se rejoue à chaque soin."
       ],
-      "consulter_si": "Consulter si : bébé pleure de douleur au change de façon répétée, si tu observes une gêne quand tu mobilises ses hanches ou ses jambes, une asymétrie des plis, ou une raideur permanente → pédiatre ou médecin traitant. En cas de chute de la table à langer : appeler le 15 ou consulter en urgence, même si bébé semble aller bien."
+      "consulter_si": "Consulter si : bébé pleure de douleur au change de façon répétée, montre une gêne quand tu mobilises ses hanches ou ses jambes, une asymétrie des plis ou une raideur permanente → pédiatre ou médecin traitant. En cas de chute de la table à langer : appeler le 15 ou consulter en urgence, même si bébé semble aller bien."
     },
     {
       "categorie": "pleurs",
       "situation": "L'heure du loup / Il pleure chaque fin d'après-midi",
       "titre": "Anticiper plutôt que distraire",
-      "explication": "Chaque jour, entre 17h et 19h, la même chose : il pleure, rien ne le console, et toute la maison se tend. Ce creux du soir n'est pas un mystère. Il combine une fatigue accumulée sur la journée, une charge sensorielle qui n'a pas été évacuée, une baisse de la disponibilité des adultes, et souvent, une dernière fenêtre d'éveil trop longue.",
-      "ancrage": "Ce creux ne se comble pas par de l'animation : il se prépare par du calme. Ce que tu fais à 16h compte plus que ce que tu fais à 18h.",
+      "explication": "Chaque jour, entre 17h et 19h, la même chose : il pleure, rien ne le console, et toute la maison se tend. Ce creux du soir a des causes connues : **la fatigue de la journée**, **une charge sensorielle** qui n'a pas été évacuée, des adultes moins disponibles, et souvent **une dernière période d'éveil trop longue**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : préparer le creux",
         "etapes": [
-          "Anticiper dès le milieu d'après-midi : réduire la lumière, le bruit, les sollicitations.",
-          "Protéger la dernière sieste : une fin de journée sans sommeil rend l'heure du loup ingérable.",
-          "Coucher plus tôt : souvent, la solution du soir est un coucher un peu avancé.",
-          "Un seul adulte auprès de lui : pas de passage de bras, pas de visite dans cette fenêtre.",
-          "Se relayer par tranches : 20 minutes chacun, montre en main."
+          "Anticiper dès le milieu d'après-midi : baisse la lumière, le bruit et les sollicitations avant qu'il craque.",
+          "Protéger la dernière sieste : une fin de journée sans sommeil rend l'heure du loup très difficile.",
+          "Avancer un peu le coucher : c'est souvent la solution la plus simple du soir.",
+          "Le confier à un seul adulte à la fois : pas de passage de bras, et un relais toutes les 20 minutes si tu es épuisée."
         ]
       },
       "geste_doux": {
@@ -116,41 +102,36 @@
         "couleur_texte": "#085041",
         "titre": "Baisser doucement dès 16h",
         "etapes": [
-          "Fermer les volets à moitié : la lumière descend avant que lui ne craque.",
-          "Éteindre ce qui sonne : télévision, radio, téléphone en silencieux.",
-          "Une activité tranquille au sol : un seul objet, toi à côté.",
-          "Te servir un verre d'eau : tu tiens mieux la fenêtre quand tu as aussi soufflé."
+          "Lumière et bruit : ferme à moitié les volets et éteins ce qui sonne, télévision, radio, téléphone en silencieux.",
+          "Un seul objet : pose-le au sol et reste à côté de lui, sans animer."
         ]
       },
       "pour_aller_plus_loin": [
         "Préparer le dîner le matin : à 18h, tes deux mains doivent être libres.",
-        "Sortir dehors : quelques minutes d'air frais coupent souvent la spirale mieux que tout le reste.",
-        "Se rappeler la trajectoire : ce creux s'atténue avec la maturation, chaque enfant à son rythme."
+        "Sortir quelques minutes dehors : l'air frais coupe souvent la spirale.",
+        "Te souvenir que ce creux s'atténue avec la maturation, chaque enfant à son rythme."
       ],
-      "principe": "Une saturation ne se distrait pas, elle se décharge. Et elle se prépare dans les heures qui précèdent, pas au moment où elle éclate.",
+      "principe": "Une saturation ne se distrait pas, elle se décharge, et elle se prépare dans les heures qui précèdent plutôt qu'au moment où elle éclate.",
       "erreurs_a_eviter": [
-        "Distraire avec des jouets, une promenade ou un écran : la distraction ajoute une entrée à un système qui n'en trie plus aucune.",
-        "Repousser le coucher en espérant qu'il s'épuise : la sur-fatigue rend l'endormissement plus long et la nuit plus hachée."
+        "Distraire avec un jouet, une promenade ou un écran : tu ajoutes une entrée à un système qui n'en trie plus aucune.",
+        "Repousser le coucher en espérant qu'il s'épuise : la sur-fatigue allonge l'endormissement et hache la nuit."
       ],
-      "consulter_si": "Consulter si : les pleurs deviennent inconsolables plusieurs heures par jour, s'ils s'accompagnent de fièvre, de vomissements, d'un refus de boire, d'une cassure de la courbe de poids, ou d'un bébé anormalement mou → pédiatre. Si tu sens la perte de contrôle monter : poser bébé sur le dos dans son lit, sortir de la pièce, appeler un proche ou Allo Parents Bébé (0 800 00 34 56).",
-      "source": "Source : Haute Autorité de Santé, recommandation « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
+      "consulter_si": "Consulter si : les pleurs deviennent inconsolables plusieurs heures par jour, s'ils s'accompagnent de fièvre, de vomissements, d'un refus de boire, d'une cassure de la courbe de poids ou d'un bébé très mou → pédiatre. Si tu sens la perte de contrôle monter : pose bébé sur le dos dans son lit, sors de la pièce, appelle un proche ou Allo Parents Bébé (0 800 00 34 56).",
+      "source": "Source : ¹ conduite à tenir face aux pleurs et risque de secouement, Haute Autorité de Santé, recommandation « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
     },
     {
       "categorie": "pleurs",
       "situation": "Le reproche de caprice / Il s'arrête dans mes bras",
       "titre": "Son cerveau n'en est pas là",
-      "explication": "« Il te manipule. » « Tu vas en faire un enfant-roi. » Ces phrases arrivent dès que ton bébé se calme dans tes bras. Elles supposent une compétence qu'il n'a pas : reprocher un caprice, c'est supposer une intention calculée, une stratégie, une anticipation de ta réaction. Le cerveau d'un bébé de 5 mois ne dispose pas encore de ces outils, ils se mettront en place bien plus tard. Ce qu'il exprime là est un besoin, aussi réel que la faim ou le sommeil : le contact.",
-      "ancrage": "Tu n'as pas à arbitrer entre ton instinct et l'avis de l'entourage. Le prendre quand il pleure n'est pas une faiblesse à corriger : c'est une réponse, et c'est la bonne.",
+      "explication": "« Il te manipule. » « Tu vas en faire un enfant-roi. » Ces phrases arrivent dès que ton bébé se calme dans tes bras. Elles lui prêtent **une intention calculée**, une stratégie, une anticipation de ta réaction. À 5 mois, son cerveau n'a pas encore ces outils. Ce qu'il exprime est **un besoin**, aussi réel que la faim ou le sommeil : le contact.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : répondre sans se justifier",
         "etapes": [
-          "Répondre au besoin : le prendre, sans culpabilité, sans compter.",
-          "Une phrase prête pour l'entourage : « à cet âge, le contact est un besoin », puis passer à autre chose.",
-          "Couper court avec douceur : une phrase, un sourire, et on n'ouvre pas le débat.",
-          "Aménager pour la suite : le poser au sol, à côté de toi, plutôt que dans une autre pièce.",
-          "Utiliser ta voix : elle maintient le lien même quand tes bras sont pris."
+          "Répondre au besoin : le prendre, sans culpabilité et sans compter.",
+          "Préparer une phrase pour l'entourage : « à cet âge, le contact est un besoin », puis passer à autre chose sans ouvrir le débat.",
+          "Garder ta voix quand tes bras sont pris : il sait que tu es là."
         ]
       },
       "geste_doux": {
@@ -158,40 +139,35 @@
         "couleur_texte": "#085041",
         "titre": "Le garder près sans te priver",
         "etapes": [
-          "Écharpe ou porte-bébé : il est contre toi, tes mains restent libres.",
-          "Un coin de jeu près de ta chaise : il te voit, tu le vois.",
-          "Ta voix quand tes bras sont pris : il sait que tu es là."
+          "Utiliser une écharpe ou un porte-bébé : il est contre toi et tes mains restent libres.",
+          "Installer un coin de jeu près de ta chaise : il te voit, tu le vois."
         ]
       },
       "pour_aller_plus_loin": [
-        "Confier la phrase au co-parent : quand la réponse vient de l'autre parent, la remarque s'arrête beaucoup plus vite.",
-        "Alterner les porteurs : le contact n'a pas besoin d'être toujours le tien.",
-        "Protéger ton dos : portage physiologique, alternance des épaules."
+        "Confier la phrase à l'autre parent : quand la réponse vient de lui, la remarque s'arrête souvent plus vite.",
+        "Alterner les porteurs et les épaules, pour protéger ton dos."
       ],
-      "principe": "Un besoin satisfait s'éteint, un besoin ignoré se répète. C'est pour cela qu'un bébé à qui l'on répond vite finit par appeler moins souvent, et non l'inverse.",
+      "principe": "Un besoin satisfait s'éteint, un besoin ignoré se répète. Un bébé à qui l'on répond vite finit par appeler moins souvent.",
       "erreurs_a_eviter": [
-        "Espacer volontairement les prises dans les bras pour ne pas l'habituer : le besoin non satisfait revient plus fort, et les pleurs s'allongent.",
-        "Laisser pleurer pour lui apprendre qu'il n'obtiendra rien : à cet âge il n'en tire aucune leçon, seulement l'expérience que son appel ne sert à rien.",
-        "Se justifier en détail auprès de chaque personne qui commente : le débat s'installe, et il se rouvre à chaque visite.",
+        "Espacer volontairement les prises dans les bras pour ne pas l'habituer : le besoin revient plus fort et les pleurs s'allongent.",
+        "Le laisser pleurer pour lui apprendre : à cet âge, il retient seulement que son appel ne sert à rien.",
         "Ne le prendre que lorsque personne ne regarde : le geste devient un aveu, alors qu'il n'y a rien à cacher."
       ],
-      "consulter_si": "Consulter si : bébé ne se calme jamais, même porté ; s'il refuse le contact de façon systématique ; s'il pleure de façon inconsolable plusieurs heures par jour ; ou si les remarques de l'entourage te mettent en difficulté durable → pédiatre, PMI, sage-femme, ou psychologue périnatal."
+      "consulter_si": "Consulter si : bébé ne se calme jamais, même porté, refuse le contact de façon systématique, pleure de façon inconsolable plusieurs heures par jour, ou si les remarques de l'entourage te mettent en difficulté durable → pédiatre, PMI, sage-femme ou psychologue périnatal."
     },
     {
       "categorie": "pleurs",
       "situation": "Le fou rire qui tourne mal / Il rit, puis il hurle",
       "titre": "Une seule personne à la fois",
-      "explication": "Le vrai fou rire apparaît, et il devient irrésistible pour tout le monde. Le co-parent rentre et le fait rire, une grand-mère prend le relais, un frère ou une sœur enchaîne. Chacun voit un moment court et joyeux ; personne ne voit le cumul. C'est là que se joue la différence avec les mois précédents : ce n'est plus la durée d'un jeu qui déborde, c'est l'addition de plusieurs. Un bébé de 5 mois ne remet pas son compteur à zéro entre deux adultes, et celui qui déclenche l'effondrement n'y est pour rien : il est simplement le dernier.",
-      "ancrage": "Ce n'est pas un adulte qui est allé trop loin, c'est le total que personne n'a compté. Ce qui se règle ici, c'est le tour de rôle.",
+      "explication": "Le vrai fou rire apparaît, et il devient irrésistible pour tout le monde. Le co-parent rentre et le fait rire, une grand-mère prend le relais, un frère ou une sœur enchaîne. Chacun voit un moment court et joyeux, personne ne voit **le cumul**. À 5 mois, **son compteur** ne se remet pas à zéro entre deux adultes, et le dernier qui joue n'y est pour rien.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : reprendre le compte",
         "etapes": [
-          "Une seule personne à la fois : celui qui joue garde la main jusqu'au bout.",
-          "Annoncer la durée à voix haute : « 5 minutes, puis on le pose ».",
-          "Marquer la fin devant les autres : c'est ce signal qui évite le relais automatique.",
-          "Passer le calme, pas le jeu : celui qui prend la suite commence par du contact immobile.",
+          "Un seul meneur de jeu : celui qui joue garde la main jusqu'au bout.",
+          "Annoncer la durée à voix haute : « 5 minutes, puis on le pose ». La fin marquée devant les autres évite le relais automatique.",
+          "Passer le calme avant le jeu : celui qui prend la suite commence par un contact immobile.",
           "Sortir de la pièce avec lui si le groupe repart : c'est plus simple que de cadrer six personnes."
         ]
       },
@@ -201,40 +177,36 @@
         "titre": "Une pause à l'écart",
         "etapes": [
           "Une pièce calme : ses jouets habituels, pas de public.",
-          "Un seul objet doux à tenir : il le connaît, il se concentre dessus.",
-          "Retourner parmi les autres quand il le cherche : il tourne la tête vers eux de lui-même."
+          "Un objet doux : il le connaît, il se concentre dessus.",
+          "Le retour : quand il tourne la tête vers les autres de lui-même, tu peux les rejoindre."
         ]
       },
       "pour_aller_plus_loin": [
-        "Prévenir avant l'arrivée : une phrase dite en amont passe bien mieux qu'un refus sur le moment.",
+        "Prévenir avant l'arrivée : une phrase dite en amont passe mieux qu'un refus sur le moment.",
         "Regarder l'heure de la visite : en fin de journée, son seuil est déjà bas.",
-        "Donner un rôle calme à ceux qui veulent participer : le change, le bain, le portage.",
-        "Se rappeler que le rire n'est pas un feu vert : à 5 mois, il ne dit plus qu'il en veut encore."
+        "Donner un rôle calme à ceux qui veulent participer : le change, le bain, le portage."
       ],
-      "principe": "L'excitation d'un bébé s'additionne d'un adulte à l'autre, elle ne se remet pas à zéro entre deux. Le dernier à jouer n'est pas celui qui a fait déborder.",
+      "principe": "L'excitation d'un bébé s'additionne d'un adulte à l'autre. Le dernier à jouer n'est pas celui qui a fait déborder.",
       "erreurs_a_eviter": [
-        "Le laisser passer de bras en bras parce qu'il rit à chaque fois : chaque rire ajoute une couche.",
-        "Attendre que l'entourage remarque la montée : chacun ne voit que sa propre part.",
-        "Enchaîner la visite et le bain : deux montées collées ne laissent aucune descente."
+        "Enchaîner la visite et le bain : deux montées collées ne laissent aucune descente.",
+        "Lire le rire comme un feu vert : à 5 mois, il ne dit plus qu'il en veut encore."
       ],
-      "consulter_si": "Consulter si : il s'effondre même après un échange court et calme, s'il ne rit jamais, s'il ne cherche pas le regard des adultes qu'il connaît, ou s'il paraît anormalement mou ou tendu → pédiatre ou PMI."
+      "consulter_si": "Consulter si : il s'effondre même après un échange court et calme, ne rit jamais, ne cherche pas le regard des adultes qu'il connaît ou paraît très mou ou très tendu → pédiatre ou PMI."
     },
     {
       "categorie": "pleurs",
       "situation": "L'écran en bruit de fond / Il s'agite devant la télé",
       "titre": "Ce qu'il y perd, même sans regarder",
-      "explication": "Voici ce qui se passe quand un écran reste allumé dans la pièce, même sans que personne ne le regarde : ton bébé joue moins longtemps, il change d'objet plus souvent, et surtout, les adultes autour de lui lui parlent nettement moins. C'est cette dernière conséquence qui compte le plus à 5 mois, parce que c'est de tes mots qu'il apprend, pas des siens. La consigne officielle est zéro écran avant 3 ans.",
-      "ancrage": "Tu n'as rien à te reprocher, et tu n'as pas à viser le zéro absolu du jour au lendemain. Éteindre le fond sonore est le geste le plus simple, et celui qui change le plus de choses.",
+      "explication": "Un écran reste allumé dans la pièce, même sans que personne le regarde : ton bébé joue moins longtemps, change d'objet plus souvent, et les adultes lui parlent moins. C'est ce dernier point qui compte le plus à 5 mois, parce qu'il apprend **par tes mots**. La recommandation officielle est **zéro écran avant 3 ans**¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : couper le fond",
         "etapes": [
-          "Éteindre, pas baisser : un écran en sourdine reste une source de lumière changeante.",
-          "Retirer bébé du champ : le sortir de la pièce si l'écran ne peut pas être éteint.",
+          "Éteindre plutôt que baisser : un écran en sourdine reste une lumière changeante.",
+          "Changer de pièce : sors bébé de la pièce si l'écran ne peut pas être éteint.",
           "Remplacer par du son humain : ta voix, une chanson, un commentaire de ce que tu fais.",
-          "Revenir au contact : c'est le seul apaisant qui fonctionne vraiment à cet âge.",
-          "Poser ton propre téléphone : pendant les temps d'échange avec lui."
+          "Téléphone : pose-le pendant les temps d'échange avec lui."
         ]
       },
       "geste_doux": {
@@ -243,23 +215,20 @@
         "titre": "Remplir le silence",
         "etapes": [
           "Chanter ce que tu fais : une comptine lente, ou juste les gestes du quotidien.",
-          "Un tour dehors : balcon, jardin ou trottoir, quelques minutes de lumière naturelle.",
-          "Ton téléphone loin : pendant ce moment, il n'y a que vous."
+          "Sortir quelques minutes dehors : balcon, jardin ou trottoir, à la lumière naturelle."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir la recommandation : pas d'écran avant trois ans. C'est la position du Haut Conseil de la santé publique, rappelée dans le carnet de santé.",
         "Repérer les moments où l'écran s'allume tout seul : le repas, la fin de journée, le trajet.",
         "Remplacer par du sol : un tapis, deux objets, ton visage."
       ],
       "principe": "Un écran allumé prend toujours quelque chose à quelqu'un : du jeu à l'enfant, des mots à l'adulte, de l'attention aux deux.",
       "erreurs_a_eviter": [
-        "Utiliser une vidéo pour calmer les pleurs ou occuper bébé : l'apaisement est immédiat, et le contrecoup arrive après.",
-        "Croire qu'un contenu « pour bébé » est adapté avant 3 ans, aucun ne l'est.",
-        "Se dire qu'il est « trop petit pour comprendre » ce qui passe à l'écran : il en reçoit la lumière et le bruit."
+        "Utiliser une vidéo pour calmer les pleurs : l'apaisement est immédiat, le contrecoup arrive après.",
+        "Croire qu'un contenu « pour bébé » est adapté avant 3 ans : aucun ne l'est."
       ],
-      "consulter_si": "Consulter si : bébé fixe les écrans de façon soutenue et ne réagit plus à ton visage ni à ta voix, s'il paraît absent ou éteint, s'il ne réagit pas aux bruits forts, ou s'il n'entre jamais en contact → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition et de la vision.",
-      "source": "Source : Haut Conseil de la santé publique, avis sur les effets de l'exposition des enfants et des jeunes aux écrans."
+      "consulter_si": "Consulter si : bébé fixe les écrans de façon soutenue et ne réagit plus à ton visage ni à ta voix, paraît absent ou éteint, ne réagit pas aux bruits forts ou n'entre jamais en contact → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition et de la vision.",
+      "source": "Source : ¹ pas d'écran avant 3 ans, commission « Enfants et écrans », Rapport « Enfants et écrans : à la recherche du temps perdu », avril 2024, repris par sante.fr."
     }
   ]
 }

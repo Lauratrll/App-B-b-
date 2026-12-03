@@ -12,8 +12,7 @@
       "categorie": "alim",
       "situation": "Les tétées qui s'espacent / J'ai peur de manquer",
       "titre": "Ta lactation a changé, pas baissé",
-      "explication": "Tes seins sont souples depuis quelques jours, tu ne fuis plus dans tes vêtements, et la conclusion arrive toute seule : ton lait s'en va. Vers 3 mois, ton corps arrête simplement de fabriquer d'avance. Les premières semaines, les seins se remplissaient entre les tétées, débordaient, coulaient à la moindre pensée. Maintenant la production s'est calée sur ce que ton bébé prend réellement : elle se fait au fil de la tétée, sans réserve et sans tension. Tout cela ressemble à une baisse, et c'est exactement l'inverse : le système est arrivé à son régime de croisière.",
-      "ancrage": "Ce n'est pas ta production qui a changé, c'est la façon dont ton corps la fabrique. Un sein souple n'est pas un sein vide, et cette différence-là vaut la peine d'être connue.",
+      "explication": "Tes seins sont souples depuis quelques jours, tu ne fuis plus dans tes vêtements, et la conclusion arrive toute seule : ton lait s'en va. Pourtant, vers 6 à 8 semaines, les seins produisent autant de lait qu'avant, mais ils sont plus souples au toucher et leur volume diminue : la glande s'est adaptée au besoin de bébé¹. Les tétées aussi évoluent : entre 1 et 3 mois, on peut s'attendre à une légère diminution de leur nombre et à des intervalles plus longs². Cela ressemble à une baisse, et ce n'est pas ce qui se passe.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -22,8 +21,8 @@
           "Continuer à proposer comme avant : rien ne se répare en espaçant ou en allongeant les tétées.",
           "Écouter les déglutitions : le lait passe, même si tu ne sens plus l'éjection comme au début.",
           "Regarder ses couches d'aujourd'hui : c'est le repère qui répond, et il est disponible tout de suite.",
-          "Noter la date de ton inquiétude : elle coïncide presque toujours avec le mois où les seins s'assouplissent.",
-          "Prendre rendez-vous pour une pesée : une visite tranche ce qu'aucune sensation ne tranchera."
+          "Noter la date de ton inquiétude : elle coïncide souvent avec le moment où les seins s'assouplissent¹.",
+          "Prendre rendez-vous pour une pesée : le critère le plus fiable d'un allaitement efficace est la bonne prise de poids de ton bébé²."
         ]
       },
       "geste_doux": {
@@ -33,32 +32,30 @@
         "etapes": [
           "Peau à peau quelques minutes avant : c'est ce qui déclenche le réflexe le plus sûrement.",
           "Un linge tiède sur le sein : posé le temps de t'installer, il facilite la descente du lait.",
-          "Souffler longuement avant de commencer : l'éjection se bloque plus par la tension que par la fatigue.",
-          "Rouler doucement les épaules : la nuque et les épaules crispées se sentent jusque dans la tétée.",
+          "Souffler longuement avant de commencer : t'installer détendue aide la tétée.",
+          "Rouler doucement les épaules : relâcher la nuque avant de t'installer.",
           "Laisser la montre de côté : la durée n'a jamais mesuré la quantité."
         ]
       },
       "pour_aller_plus_loin": [
-        "Ne pas mesurer avec un tire-lait : ce qu'il recueille n'a aucun rapport avec ce que ton bébé obtient au sein.",
-        "Se méfier du complément réflexe : donné sans avis, c'est lui qui fait réellement baisser la production.",
-        "Demander une observation de tétée : sage-femme, consultante en lactation IBCLC ou PMI, en 10 minutes."
+        "Demander une observation de tétée : sage-femme, consultante en lactation IBCLC ou PMI, pour vérifier la prise du sein.",
+        "En parler à la visite des 3 mois : le suivi médical est aussi là pour ça."
       ],
-      "principe": "Une lactation installée ne stocke plus, elle fabrique à la demande. Ce que tu ressens dans ta poitrine ne renseigne plus sur ce que ton bébé reçoit, et c'est normal à partir de ce moment-là.",
+      "principe": "Une lactation installée s'ajuste à ce que bébé prend : un sein souple n'est pas un sein vide.",
       "erreurs_a_eviter": [
-        "Espacer les tétées pour laisser le sein se remplir : la production fonctionne exactement à l'inverse.",
-        "Juger ta production sur ce qu'un tire-lait recueille : il ne déclenche pas l'éjection comme ton bébé.",
-        "Introduire un biberon par sécurité : la stimulation baisse, et la crainte finit par se réaliser.",
-        "Acheter des tisanes de lactation : c'est la mise au sein régulière qui agit, et rien d'autre."
+        "Espacer les tétées pour laisser le sein se remplir : la production s'ajuste à la demande, elle baisserait.",
+        "Juger ta production sur ce qu'un tire-lait recueille : ce n'est pas ce que ton bébé obtient.",
+        "Ajouter un biberon par réflexe, sans avis : les tétées remplacées stimulent moins le sein.",
+        "Acheter des tisanes de lactation : aucune ne remplace la mise au sein régulière."
       ],
       "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, si sa courbe casse, s'il mouille très peu ses couches, si tu dois le réveiller pour les prises, ou s'il paraît anormalement mou → pédiatre, sage-femme, PMI ou consultante en lactation IBCLC, sans attendre.",
-      "source": "Source : régulation de la lactation après les premières semaines et signes d'efficacité des tétées, Haute Autorité de Santé, allaitement maternel, mise en œuvre et poursuite ; repères pour bien débuter l'allaitement, 1000-premiers-jours.fr."
+      "source": "Source : ¹ INSPQ (Québec), « Évolution de l'allaitement » : vers 6-8 semaines, seins plus souples, la glande s'est adaptée au besoin de bébé (source canadienne, la France ne détaille pas cette étape) ; ² sante.fr, « Rythme des tétées » (allaitement, Santé publique France – 1000 Premiers Jours) ; Haute Autorité de Santé, allaitement maternel, mise en œuvre et poursuite."
     },
     {
       "categorie": "alim",
       "situation": "La distraction au repas / Il se détache pour regarder",
       "titre": "Un repas sans rival autour",
-      "explication": "À 3 mois, ton bébé découvre le monde, et il devient incapable de l'ignorer. Un bruit, un mouvement, une conversation : il lâche le sein ou la tétine, tourne la tête, tète trois gorgées, repart. Ce n'est ni un désintérêt, ni un problème d'appétit : c'est une curiosité toute neuve, et elle est excellente. Elle rend simplement les repas plus hachés. La réponse n'est pas de le forcer à se concentrer. C'est d'abaisser le niveau de sollicitation autour du repas, pour que rien ne rivalise avec ce qu'il est en train de faire.",
-      "ancrage": "Il n'est pas distrait par manque d'appétit : il est captivé par le monde. Ce qui se règle, ce n'est pas sa concentration, c'est l'environnement du repas.",
+      "explication": "À 3 mois, ton bébé découvre le monde, et il devient incapable de l'ignorer : à mesure qu'il grandit, il montre de la curiosité et de l'initiative¹. Un bruit, un mouvement, une conversation : il lâche le sein ou la tétine, tourne la tête, tète trois gorgées, repart. Ce n'est ni un désintérêt, ni un problème d'appétit. Les repas deviennent plus hachés, et la réponse n'est pas de le forcer à se concentrer : c'est d'abaisser la sollicitation autour du repas.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -83,36 +80,34 @@
         ]
       },
       "pour_aller_plus_loin": [
-        "Vérifier les indicateurs plutôt que la durée : des prises hachées mais des couches mouillées et une bonne courbe signifient que tout va bien.",
-        "Accepter les prises courtes : il compensera sur les prises calmes, notamment la nuit.",
-        "Attendre avant de conclure au sevrage : à cet âge, la distraction est très fréquente et passagère."
+        "Vérifier les indicateurs plutôt que la durée : des prises hachées, mais des couches mouillées et une bonne courbe, signifient que tout va bien.",
+        "Accepter les prises courtes : il peut compenser sur les prises calmes, notamment la nuit.",
+        "Attendre avant de conclure au sevrage : à cet âge, la distraction est fréquente et passagère."
       ],
       "principe": "La curiosité ne se met pas en pause pour un repas. À cet âge, on n'obtient pas l'attention d'un bébé, on retire simplement ce qui la capte.",
       "erreurs_a_eviter": [
         "Forcer bébé à reprendre le sein ou le biberon en maintenant sa tête : il associe le repas à la contrainte.",
-        "Utiliser un écran ou un jouet pour « capter » son attention pendant la prise : il apprend à ne manger qu'en étant diverti.",
-        "Conclure à un sevrage spontané et arrêter d'office les prises : la production baisse alors que le besoin est intact.",
-        "Nourrir dans une pièce animée, avec la télévision allumée en fond : chaque bruit lui prend l'attention."
+        "Utiliser un jouet pour capter son attention pendant la prise : il s'habitue à ne manger que diverti.",
+        "Conclure à un sevrage spontané et arrêter d'office les prises : la production baisse alors que le besoin est intact."
       ],
       "consulter_si": "Consulter si : bébé refuse plusieurs prises consécutives, ne prend pas de poids, mouille très peu ses couches, paraît anormalement mou, ou si les prises hachées s'accompagnent d'une cassure de la courbe → pédiatre, sage-femme, PMI ou consultante en lactation (IBCLC).",
-      "source": "Source : mpedia.fr (Association Française de Pédiatrie Ambulatoire), allaitement : positions, prise du sein et difficultés."
+      "source": "Source : ¹ INSPQ (Québec), « Évolution de l'allaitement » (source canadienne, la France ne détaille pas ce comportement) ; mpedia.fr (AFPA), allaitement : positions, prise du sein et difficultés."
     },
     {
       "categorie": "alim",
       "situation": "Le refus du biberon / Il refuse celui de l'autre parent",
       "titre": "Sortir de la pièce pour que ça marche",
-      "explication": "Ton bébé prend le biberon avec sa nounou, avec sa grand-mère, et le refuse avec l'autre parent dès que tu es là. Ce n'est pas une préférence de personne, c'est une question d'odeur et de disponibilité : à 3 mois, il te repère à quelques mètres, il sait ce qui existe, et il attend. Tant que la source qu'il connaît est dans la pièce, aucune autre proposition n'a de chance. Ce n'est pas non plus un rejet de l'autre parent, et c'est important à dire, parce que c'est souvent ainsi que ce refus est vécu.",
-      "ancrage": "Ce n'est pas l'autre parent qu'il refuse, c'est toi qu'il détecte. Sortir n'est pas abandonner : c'est la seule chose qui rende l'essai possible.",
+      "explication": "Ton bébé prend le biberon avec sa nounou, avec sa grand-mère, et le refuse avec l'autre parent dès que tu es là. C'est fréquent : un bébé allaité peut refuser le biberon quand sa maman est présente, et l'accepter plus volontiers d'une autre personne. Ce n'est pas un rejet de l'autre parent, ce qui compte, c'est que l'essai se fasse sans toi : on met le partenaire à contribution et on s'éloigne discrètement aux heures du boire¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : organiser le passage de relais",
         "etapes": [
-          "Quitter les lieux vraiment : pas la pièce d'à côté, dehors, une marche, une course, le temps de l'essai.",
-          "Laisser l'autre parent décider de tout : le moment, la position, le rythme, sans consigne envoyée par message.",
-          "Faire porter un vêtement à ton odeur : posé sur son épaule, il rassure sans que tu sois là.",
-          "Une seule tentative par sortie : s'il refuse, on range et on retente une autre fois, sans rappeler la mère.",
-          "Rentrer après, pas pendant : revenir au milieu de l'essai annule tout ce qui vient d'être installé."
+          "T'éloigner vraiment : pas la pièce d'à côté, dehors, une marche, une course, le temps de l'essai¹.",
+          "Laisser l'autre parent décider de tout : le moment, la position, le rythme, sans consigne par message.",
+          "Proposer d'abord du lait maternel : puis, plus tard, l'autre lait si tu le souhaites¹.",
+          "Présenter le biberon autrement que le sein : autre position, autre endroit, nouvelle routine¹.",
+          "Une seule tentative par sortie : s'il refuse, on range et on retente une autre fois. Rentrer après, pas pendant."
         ]
       },
       "geste_doux": {
@@ -122,7 +117,6 @@
         "etapes": [
           "Un lieu à lui : le même fauteuil, la même lumière, à chaque fois, pour qu'un repère se construise.",
           "Sa voix en continu : parler, chanter, commenter, c'est ce qui remplace ce que le bébé cherche.",
-          "Peau contre peau d'abord : quelques minutes contre son torse avant même de présenter le biberon.",
           "Une position différente de la tienne : sur l'avant-bras, tourné vers l'extérieur, il n'attend pas le sein.",
           "Ranger sans bilan : ni soupir ni commentaire devant lui, on recommencera demain."
         ]
@@ -131,24 +125,22 @@
         "Passer par un tiers d'abord : nounou, grand-mère, ami, l'essai réussit parfois avec eux avant de réussir avec l'autre parent.",
         "Répéter souvent et court : quelques minutes chaque jour installent plus qu'une longue tentative du week-end.",
         "Préparer aussi le parent qui sort : c'est un moment difficile, et savoir qu'il l'est aide à ne pas rentrer trop tôt.",
-        "Demander de l'aide si le blocage dure : consultante en lactation IBCLC, sage-femme ou PMI. D'autres modes de prise existent."
+        "Essayer le gobelet : si le biberon est toujours refusé, un petit verre ou un gobelet peut être accepté plus facilement¹. Sinon, consultante en lactation IBCLC, sage-femme ou PMI."
       ],
       "principe": "Un bébé choisit toujours la source la plus familière quand elle est à portée. Ce qui rend le relais possible tient à ce qu'on retire de la pièce, pas à ce qu'on ajoute au biberon.",
       "erreurs_a_eviter": [
-        "Rester à côté pour rassurer : c'est précisément ce qui fait échouer chaque tentative.",
+        "Rester à côté pour rassurer : c'est ce qui fait échouer la plupart des tentatives.",
         "Reprendre le bébé dès qu'il pleure : l'autre parent n'a jamais le temps d'installer quoi que ce soit.",
-        "Guider l'autre parent par la voix ou par messages : l'essai reste le tien, et le bébé ne s'y trompe pas.",
-        "Conclure qu'il n'aime pas le biberon : c'est la présence de la mère qui est en cause, pas l'objet."
+        "Conclure qu'il n'aime pas le biberon : c'est ta présence qui est en cause, pas l'objet."
       ],
       "consulter_si": "Consulter si : bébé refuse toute prise pendant plusieurs heures et mouille peu ses couches, s'il perd du poids, s'il tousse ou s'étrangle pendant les prises, ou si le refus persiste après plusieurs semaines d'essais menés en ton absence → sage-femme, consultante en lactation IBCLC, PMI ou pédiatre.",
-      "source": "Source : difficultés d'introduction du biberon chez l'enfant allaité et rôle de l'autre parent, mpedia.fr (AFPA)."
+      "source": "Source : ¹ INSPQ (Québec), « Combiner sein et biberon » (mis à jour 02/2026) : mettre le partenaire à contribution, s'éloigner, présenter le biberon autrement que le sein, essayer le gobelet (source canadienne, la France ne détaille pas ces conseils) ; mpedia.fr (AFPA), introduction du biberon chez l'enfant allaité."
     },
     {
       "categorie": "alim",
       "situation": "Le doute avant la garde / Je ne sais quoi transmettre",
       "titre": "Des repères, pas des horaires",
-      "explication": "Tu as commencé trois fois la feuille que tu dois laisser, et trois fois tu l'as recommencée. Confier son bébé oblige à mettre par écrit ce qu'on faisait jusque-là d'instinct, et le réflexe est presque toujours le même : un tableau, tant de millilitres, à telle heure. Cela rassure, mais cela transmet la mauvaise chose. Une consigne chiffrée oblige la personne qui garde à regarder l'horloge au lieu de regarder l'enfant, et à finir un biberon même quand il détourne la tête. Ce qui se transmet utilement, c'est une façon de le lire.",
-      "ancrage": "Ce que tu transmets, ce n'est pas un tableau : c'est la façon de lire ton bébé. C'est cela qui le protégera mieux qu'un chiffre.",
+      "explication": "Tu as commencé trois fois la feuille que tu dois laisser, et trois fois tu l'as recommencée. Confier son bébé oblige à écrire ce qu'on faisait d'instinct, et le réflexe est souvent un tableau : tant de millilitres, à telle heure. Or un bébé nourri au sein mange plus fréquemment mais de façon moins abondante qu'un bébé nourri au biberon : c'est à la personne qui le garde de le savoir¹. Ce qui se transmet utilement, c'est une façon de le lire : ses signes de faim, de satiété, de fatigue.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -158,7 +150,7 @@
           "Décrire ses signes de satiété : il lâche la tétine, détourne la tête, détend son corps. La prise s'arrête là.",
           "Donner une fourchette, pas un chiffre : une quantité indicative, à ajuster selon la prise.",
           "Décrire ses signaux de fatigue : bâillements, regard qui se perd, geignements, et ce qui l'apaise.",
-          "Écrire le tout : une feuille simple, remise à la personne qui garde."
+          "Écrire le tout : une feuille simple, à remettre à ceux qui s'occuperont de lui."
         ]
       },
       "geste_doux": {
@@ -167,25 +159,25 @@
         "titre": "Un cadre souple",
         "etapes": [
           "Prévoir une adaptation progressive : quelques heures, puis une demi-journée, puis une journée.",
-          "Fournir une odeur familière : un lange porté par toi, remis à la personne qui garde, jamais dans le lit ni près du visage.",
+          "Fournir une odeur familière : un lange porté par toi, jamais dans le lit ni près du visage.",
           "Transmettre son rituel : la même berceuse, la même position, les mêmes mots.",
           "Faire un point chaque soir : quelques mots sur sa journée, pour ajuster ensemble.",
           "Accepter que ce soit fait autrement : différent n'est pas moins bien."
         ]
       },
       "pour_aller_plus_loin": [
+        "Expliquer qu'il mange souvent et peu : un bébé allaité prend des repas plus fréquents et moins abondants¹.",
         "Demander des repères de quantité au professionnel : le pédiatre ou la PMI les adaptent à son poids et à son âge. C'est plus fiable qu'un tableau trouvé en ligne.",
-        "Prévoir un peu plus de lait que prévu : cela évite la panique d'un jour de plus grand appétit.",
-        "Se rappeler que les quantités varient : d'un jour à l'autre, d'une prise à l'autre, c'est normal."
+        "Prévoir un peu plus de lait que prévu : cela évite la panique d'un jour de plus grand appétit."
       ],
-      "principe": "Un bébé se lit, il ne se programme pas. Une consigne rigide rassure surtout l'adulte : ce qui protège l'enfant, c'est une façon de le regarder, et cela tient en quelques phrases écrites.",
+      "principe": "Quelques phrases écrites valent mieux qu'un tableau : elles suivent l'enfant, pas l'horloge.",
       "erreurs_a_eviter": [
-        "Imposer un tableau d'horaires strict à la personne qui garde : elle regarde l'horloge au lieu de regarder l'enfant.",
-        "Demander qu'on lui fasse finir ses biberons : il perd son signal de satiété.",
-        "Conserver un biberon entamé pour la prise suivante : ce qui reste se jette une fois la prise terminée.",
-        "Ne rien transmettre par peur de « trop en dire » : ces repères font gagner du temps à tout le monde."
+        "Imposer un tableau d'horaires strict : l'horloge prend le pas sur l'enfant.",
+        "Demander qu'on lui fasse finir ses biberons : on ne force pas un bébé à finir, il perd son signal de satiété².",
+        "Garder un biberon entamé pour la prise suivante : le lait non fini se jette après 1 heure³."
       ],
-      "consulter_si": "Consulter si : bébé refuse de boire chez la personne qui garde pendant plusieurs jours, s'il perd du poids, si sa courbe casse, s'il mouille très peu ses couches, ou s'il paraît anormalement mou → pédiatre, sage-femme ou PMI."
+      "consulter_si": "Consulter si : bébé refuse de boire chez la personne qui garde pendant plusieurs jours, s'il perd du poids, si sa courbe casse, s'il mouille très peu ses couches, ou s'il paraît anormalement mou → pédiatre, sage-femme ou PMI.",
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « L'allaitement mixte en pratique » ; ² sante.fr, mpedia (AFPA), « Entre 0 et 4 mois, quels sont les besoins alimentaires de mon bébé ? » ; ³ sante.fr, mpedia (AFPA), « Allaiter et travailler : quelle organisation ? »."
     }
   ]
 }

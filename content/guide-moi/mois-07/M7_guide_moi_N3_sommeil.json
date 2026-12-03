@@ -12,18 +12,16 @@
       "categorie": "sommeil",
       "situation": "L'entraînement nocturne / Réveil à quatre pattes",
       "titre": "Donner du sol dans la journée",
-      "explication": "Tu le retrouves à quatre pattes, ou assis, ou debout contre les barreaux, en pleine nuit, hurlant, incapable de redescendre. Son cerveau consolide pendant le sommeil ce qu'il a travaillé le jour : c'est un mécanisme normal, et c'est même le signe que l'apprentissage fonctionne. Ce n'est pas la nuit qu'on règle cela : c'est le jour. Plus il a d'occasions de s'entraîner librement au sol (monter, descendre, se rasseoir), plus vite son corps saura défaire ce qu'il vient de faire, y compris à moitié endormi.",
-      "ancrage": "Il ne fait pas de crise : il répète. La sortie de cette phase se joue au sol, en journée, et pas dans son lit à 3h du matin.",
+      "explication": "Tu le retrouves à quatre pattes, assis, ou debout contre les barreaux, en pleine nuit, hurlant, incapable de redescendre. **Il répète la nuit ce qu'il travaille le jour**, et ce nouveau mouvement n'est pas encore maîtrisé : monter, il sait, redescendre, pas encore. Ce n'est pas la nuit qu'on règle cela, c'est **le jour**. Plus il s'entraîne librement au sol (monter, descendre, se rasseoir), plus vite son corps saura défaire ce qu'il vient de faire, même à moitié endormi.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : la nuit",
         "etapes": [
-          "Le recoucher calmement : sans allumer, sans parler beaucoup, sans le sortir du lit.",
-          "Un lit sécurisé : matelas ferme, drap tendu, rien qui traîne, barreaux conformes.",
-          "Descendre le matelas : dès qu'il se met debout, le matelas se baisse au niveau le plus bas.",
-          "Ne pas transformer en jeu : la nuit, on ne joue pas, on recouche.",
-          "Attendre avant d'intervenir : beaucoup d'agitations motrices ne sont pas des réveils."
+          "Le recoucher calmement : sans allumer, peu de mots, sur le dos dans son lit¹.",
+          "Attendre quelques instants avant d'intervenir : certaines agitations motrices ne sont pas des réveils.",
+          "Baisser le matelas au plus bas : dès qu'il se tient debout, plus de risque de basculer par-dessus la barrière.",
+          "Ne pas rejouer la scène : la nuit, on recouche, on ne joue pas."
         ]
       },
       "geste_doux": {
@@ -31,44 +29,38 @@
         "couleur_texte": "#085041",
         "titre": "Entraîner le jour",
         "etapes": [
-          "Beaucoup de temps au sol : plusieurs fois par jour, sur un tapis ferme, sans entrave.",
+          "Du temps au sol, plusieurs fois par jour : sur un tapis ferme, sans entrave.",
           "L'entraîner à redescendre : le laisser chercher comment se rasseoir, sans le faire à sa place.",
-          "Le laisser se mettre debout seul : sans le placer ni le maintenir, il y arrive à son rythme.",
-          "Limiter transat et siège-coque : ils restreignent l'entraînement.",
-          "S'arrêter s'il fatigue : quelques minutes suffisent."
+          "Limiter transat et siège-coque : ils restreignent l'entraînement."
         ]
       },
       "pour_aller_plus_loin": [
         "Sécuriser la chambre : dès qu'il se déplace, tout ce qui est à portée devient un risque.",
-        "Vérifier le lit : hauteur du matelas, écartement des barreaux, aucun objet accroché.",
-        "S'attendre à ce que cela recommence : chaque nouvelle acquisition motrice perturbera les nuits.",
-        "Compter en semaines : la phase dure le temps que le mouvement soit maîtrisé."
+        "Vérifier le lit : hauteur du matelas, écartement des barreaux, aucun objet accroché².",
+        "Prévoir que cela recommence : chaque nouvelle acquisition motrice perturbe les nuits, quelques semaines."
       ],
-      "principe": "Le cerveau consolide la nuit ce qu'il apprend le jour. Ce qui raccourcit cette phase, ce n'est pas une méthode de sommeil, c'est du temps libre au sol.",
+      "principe": "Ce qui raccourcit cette phase n'est pas une méthode de sommeil, c'est du temps libre au sol en journée.",
       "erreurs_a_eviter": [
-        "Le rasseoir ou le recoucher vingt fois en jouant avec lui : la nuit devient un temps de jeu.",
-        "Ajouter des coussins ou un cale-bébé pour l'empêcher de bouger : le risque d'étouffement dépasse de loin celui d'une chute.",
-        "Laisser le matelas en position haute alors qu'il se met debout : il peut basculer par-dessus la barrière.",
+        "Ajouter coussins ou objets pour l'empêcher de bouger : rien ne se met dans son lit², le risque d'étouffement dépasse celui d'une chute.",
         "Réduire le temps au sol par peur qu'il se fatigue : c'est l'entraînement qui manque pour sortir de la phase."
       ],
-      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, s'il paraît anormalement mou ou raide, s'il perd une compétence acquise, ou si tu observes une asymétrie entre les deux côtés du corps → pédiatre ; le 15 en cas de trouble respiratoire.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment bien coucher un bébé : les règles du couchage sécurisé."
+      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, respiration bruyante ou ronflement important, paraît anormalement mou ou raide, perd une compétence acquise, ou présente une asymétrie entre les deux côtés du corps → pédiatre ; le 15 en cas de trouble respiratoire.",
+      "source": "Source : ¹ coucher sur le dos, sur un matelas ferme, sante.fr, « Comment coucher votre bébé pour lui assurer confort et sécurité ? » ; ² rien dans le lit (ni doudous, ni jouets), Haute Autorité de Santé, « Prévenir la tête plate : conseils aux parents »."
     },
     {
       "categorie": "sommeil",
       "situation": "L'endormissement compliqué / Il ne dort plus sans moi",
       "titre": "Réduire l'aide par paliers",
-      "explication": "Il s'endormait seul, et maintenant il ne supporte plus que tu quittes la chambre. Ce n'est pas un caprice, et ce n'est pas un recul de son autonomie : à cet âge, il se demande si tu reviens, et cette question se pose surtout au coucher, la plus longue séparation de la journée. La réponse n'est ni de céder complètement, en restant jusqu'à l'endormissement total pendant des mois, ni de partir brutalement. C'est de réduire l'aide par paliers : rester, mais un peu moins présent chaque semaine.",
-      "ancrage": "Ce n'est pas de la régression : c'est sa réaction à la séparation qui se rejoue au coucher. On ne part pas brutalement, on réduit l'aide palier par palier.",
+      "explication": "Il s'endormait seul, et maintenant il ne supporte plus que tu quittes la chambre. Ce n'est pas un recul : à cet âge, **il se demande si tu reviens**, et cette question se pose surtout au coucher, la plus longue séparation de la journée. La réponse n'est ni de rester des mois jusqu'à l'endormissement total, ni de partir brutalement. C'est de **diminuer ta présence marche après marche**, à son rythme.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : les paliers",
         "etapes": [
-          "Rester, mais s'asseoir : à côté du lit plutôt qu'allongé contre lui.",
+          "Rester, mais t'asseoir : à côté du lit plutôt qu'allongé contre lui.",
           "Réduire le contact : main posée, puis simplement présent, puis assis plus loin.",
-          "Changer de palier chaque semaine : jamais plusieurs changements à la fois.",
-          "Répondre s'il pleure : on ne laisse jamais un bébé de 7 mois pleurer seul.",
+          "Changer de palier chaque semaine : un seul changement à la fois.",
+          "Répondre s'il pleure : une voix, une main, tu es là.",
           "Garder le rituel identique : c'est lui qui porte la sécurité, pas ta position."
         ]
       },
@@ -83,27 +75,23 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Nommer le départ : « je sors et je reviens », et revenir vraiment, une première fois, rapidement.",
-        "Impliquer le co-parent : il peut prendre le coucher, ce qui desserre l'exclusivité.",
-        "Ne jamais utiliser de méthode d'extinction : laisser pleurer seul n'a pas sa place ici.",
-        "Compter en semaines : chaque palier demande du temps, et la précipitation fait tout recommencer."
+        "Nommer le départ : « je sors et je reviens », et revenir vraiment, rapidement, la première fois.",
+        "Passer le relais : le co-parent peut prendre le coucher, ce qui desserre l'exclusivité.",
+        "Compter en semaines : chaque palier demande du temps, la précipitation fait tout recommencer."
       ],
-      "principe": "Au coucher, il se demande si tu reviens. On ne casse pas cette question : on réduit l'aide par paliers, en restant présent, et jamais en laissant pleurer seul.",
+      "principe": "On ne casse pas la question « est-ce que tu reviens ? » : on y répond en restant, un peu moins chaque semaine.",
       "erreurs_a_eviter": [
-        "Partir brutalement de la chambre pour qu'il s'y fasse : il pleure plus fort et le coucher devient une peur.",
-        "Laisser pleurer seul : il reste dans sa détresse, sans rien apprendre de plus sur ton retour.",
-        "Changer plusieurs choses à la fois dans le rituel : il n'a plus de repère auquel se rattacher.",
-        "Se reprocher d'avoir « créé » cette dépendance : c'est une étape, pas une faute."
+        "Partir brutalement pour qu'il s'y fasse : il pleure plus fort et le coucher devient une peur.",
+        "Changer plusieurs choses à la fois dans le rituel : il n'a plus de repère.",
+        "Te reprocher d'avoir « créé » cette dépendance : c'est une étape, pas une faute."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, s'il est inconsolable, difficile à réveiller pour les prises, ne prend pas de poids, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin, ou Allo Parents Bébé (0 800 00 34 56).",
-      "source": "Source : Institut national du sommeil et de la vigilance et 1000-premiers-jours.fr, le sommeil de l'enfant."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, est inconsolable, difficile à réveiller pour les prises, ne prend pas de poids, ou si le manque de sommeil devient trop lourd pour toi → pédiatre, PMI, médecin, ou Allo Parents Bébé (0 800 00 34 56)."
     },
     {
       "categorie": "sommeil",
       "situation": "Les réveils de vérification / Il se réveille souvent",
       "titre": "Une réponse brève et constante",
-      "explication": "Il se réveille cinq fois, brièvement, et se rendort dès que tu apparais. Il ne se réveille pas de faim : il se réveille pour vérifier que tu es toujours là. C'est sa réaction à la séparation qui s'exprime la nuit, et la réponse qui fonctionne est contre-intuitive : elle doit être brève, pas longue. Une réponse longue (le prendre, le bercer, le nourrir) le réveille complètement et installe un long moment éveillé au milieu de la nuit. Une réponse brève et toujours identique le rassure sans le réveiller.",
-      "ancrage": "Il ne réclame pas à manger : il se demande si tu es toujours là. Une réponse brève rassure ; une réponse longue le réveille et s'installe.",
+      "explication": "Il se réveille plusieurs fois, brièvement, et se rendort dès que tu apparais. Il ne se réveille pas forcément de faim : **il vérifie que tu es toujours là**. C'est la séparation qui s'exprime la nuit, et la réponse qui marche est contre-intuitive : **courte et toujours pareille**. Le prendre, le bercer longuement ou lui parler le réveille complètement. Une réponse sobre et toujours identique le rassure sans le réveiller.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -111,9 +99,8 @@
         "etapes": [
           "Répondre vite, mais brièvement : quelques secondes, une phrase, une main posée.",
           "Toujours la même phrase : « je suis là, il fait nuit, dors », mot pour mot.",
-          "Ne pas le sortir du lit : sauf besoin réel.",
-          "Pas de lumière, pas d'échange : ni parole prolongée, ni jeu.",
-          "Repartir : sans attendre qu'il se rendorme complètement."
+          "Garder la nuit : pas de lumière, pas de jeu, pas d'échange.",
+          "Repartir sans attendre l'endormissement complet : il apprend que tu reviens."
         ]
       },
       "geste_doux": {
@@ -127,37 +114,31 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Travailler la permanence le jour : le jeu de coucou, les départs annoncés, les retours nommés.",
-        "Ne pas nourrir par réflexe : un réveil de vérification n'est pas une faim.",
+        "Travailler la permanence le jour : coucou, départs annoncés, retours nommés.",
         "Se relayer : chaque parent une moitié de nuit, pour un bloc continu chacun.",
         "Compter en semaines : cette phase s'atténue à mesure que la permanence se construit."
       ],
       "principe": "Un réveil de vérification demande une preuve, pas un repas. Brève et constante, la réponse rassure ; longue et agréable, elle s'installe.",
       "erreurs_a_eviter": [
-        "Prendre bébé dans les bras et le bercer longuement à chaque réveil : il se réveille complètement et la nuit se découpe encore plus.",
-        "Le nourrir systématiquement pour le rendormir : la tétée devient la seule réponse, même quand ce n'est pas la faim.",
-        "Allumer la lumière ou engager un échange : l'éveil se prolonge.",
+        "Le prendre et le bercer longuement à chaque réveil : il se réveille complètement et la nuit se découpe encore plus.",
         "Changer de réponse chaque nuit : il ne sait plus à quoi s'attendre."
       ],
-      "consulter_si": "Consulter si : bébé se réveille en hurlant de façon inconsolable, présente de la fièvre, refuse de boire, ne prend pas de poids, ou présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire.",
-      "source": "Source : Institut national du sommeil et de la vigilance et 1000-premiers-jours.fr, le sommeil de l'enfant."
+      "consulter_si": "Consulter si : bébé se réveille en hurlant de façon inconsolable, a de la fièvre, refuse de boire, ne prend pas de poids, ou présente des pauses respiratoires, respiration bruyante ou ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
     },
     {
       "categorie": "sommeil",
       "situation": "La demande de doudou / Il réclame un doudou",
       "titre": "Câlin le jour, lit vide la nuit",
-      "explication": "Vers 7 mois, beaucoup de bébés s'attachent à un petit tissu ou à un doudou, en même temps que s'installe la réaction à la séparation. Le doudou porte ton odeur et ta présence : il aide à traverser les séparations de la journée. La règle du couchage sécurisé, elle, ne bouge pas : pendant la première année, rien dans le lit, ni doudou, ni peluche, ni couverture. Le doudou a donc sa place le jour, dans les câlins, les moments de calme et le rituel, et il attend le lendemain matin hors du lit.",
-      "ancrage": "Refuser le doudou dans le lit ne lui refuse pas de réconfort : tu peux le lui donner partout ailleurs, et garder le lit vide, parce que c'est ce qui le protège.",
+      "explication": "Vers 7 mois, beaucoup de bébés s'attachent à un petit tissu ou à un doudou, en même temps que s'installe la réaction à la séparation. Il porte ton odeur et ta présence, et **aide à traverser les séparations de la journée**. La règle du couchage sécurisé, elle, ne bouge pas : **pendant la première année, rien dans le lit**², ni doudou, ni peluche, ni couverture. Le doudou a donc sa place le jour, dans les câlins et le rituel, et il attend le matin hors du lit.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : choisir et sécuriser",
         "etapes": [
-          "Le lui donner pour le câlin : avant de le poser, le temps du rituel, dans tes bras.",
+          "Le donner pour le câlin : avant de le poser, le temps du rituel, dans tes bras.",
           "Le ranger hors du lit : sur une étagère ou une chaise à portée de vue, jamais dans les barreaux.",
-          "Dire la règle simplement : « il dort ici, tu le retrouves demain matin », avec la même phrase chaque soir.",
-          "Garder le lit vide : pas de couverture, pas de coussin, pas de tour de lit, pas de peluche.",
-          "Coucher sur le dos, matelas ferme : les règles de couchage ne changent pas."
+          "Dire la règle simplement : « il dort ici, tu le retrouves demain matin », même phrase chaque soir.",
+          "Garder le lit vide : ni couverture, ni coussin, ni tour de lit, ni peluche²."
         ]
       },
       "geste_doux": {
@@ -166,44 +147,39 @@
         "titre": "Installer le repère de jour",
         "etapes": [
           "L'imprégner de ton odeur : le garder contre toi quelques heures avant de le lui confier.",
-          "L'introduire dans le rituel : un câlin avec lui juste avant le coucher, puis le poser à côté.",
-          "En avoir deux identiques : pour les lavages et les pertes, cela évite des drames.",
-          "Le laisser choisir : c'est souvent l'enfant qui élit son doudou, pas le parent.",
-          "Le laver régulièrement : coutures et rembourrage se vérifient en même temps."
+          "En avoir deux identiques : pour les lavages et les pertes.",
+          "Le laisser choisir : c'est souvent l'enfant qui élit son doudou, pas le parent."
         ]
       },
       "pour_aller_plus_loin": [
-        "Choisir un doudou sûr : plat, léger, aux normes pour les moins de 3 ans, en un seul morceau, sans ruban, sans bille, sans partie détachable.",
-        "Vérifier régulièrement l'état : coutures, parties qui se détachent, rembourrage qui sort, car un doudou abîmé devient dangereux.",
-        "Un collier de dentition autour du cou : la ficelle peut s'enrouler, les perles se détacher. Rien ne se porte au cou d'un bébé, ni le jour ni la sieste.",
-        "Ne pas forcer : certains enfants n'adoptent jamais de doudou, et c'est parfaitement normal."
+        "Choisir un doudou sûr : plat, léger, aux normes pour les moins de 3 ans, en un seul morceau, sans ruban ni partie détachable.",
+        "Vérifier régulièrement l'état : coutures, rembourrage qui sort, un doudou abîmé devient dangereux.",
+        "Rien autour du cou : ni collier de dentition ni ruban, la ficelle peut s'enrouler.",
+        "Ne pas forcer : certains enfants n'adoptent jamais de doudou, et c'est normal."
       ],
-      "principe": "La première année, le lit reste vide. Le doudou console le jour, et il attend le lendemain matin hors du lit.",
+      "principe": "La première année, le lit reste vide. Le doudou console le jour.",
       "erreurs_a_eviter": [
-        "Mettre un doudou ou une peluche dans le lit avant 1 an : un objet, même petit, peut recouvrir son visage.",
         "Attacher le doudou aux barreaux ou à la tétine par un ruban : le lien peut s'enrouler.",
-        "Céder à ses pleurs en l'installant « juste pour cette nuit » : la règle perd sa tenue et la nuit suivante se complique.",
-        "Garder un doudou abîmé dont le rembourrage ou les coutures cèdent : des morceaux peuvent se retrouver dans sa bouche."
+        "Céder « juste pour cette nuit » : la règle perd sa tenue et la nuit suivante se complique."
       ],
-      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, ou si tu as un doute sur la sécurité de son couchage → pédiatre, PMI, ou médecin traitant ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit sans objet superflu, rien autour du cou.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment bien coucher un bébé : les règles du couchage sécurisé."
+      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, respiration bruyante ou ronflement important, ou si tu as un doute sur la sécurité de son couchage → pédiatre, PMI ou médecin traitant ; le 15 en cas de trouble respiratoire.",
+      "source": "Source : ¹ coucher sur le dos, sur un matelas ferme, sante.fr, « Comment coucher votre bébé pour lui assurer confort et sécurité ? » ; ² rien dans le lit (ni doudous, ni jouets), Haute Autorité de Santé, « Prévenir la tête plate : conseils aux parents »."
     },
     {
       "categorie": "sommeil",
       "situation": "Les siestes à la crèche / Il ne dort pas, rentre épuisé",
       "titre": "Ce qui se demande, ce qui se rattrape",
-      "explication": "À la crèche, les siestes suivent le rythme du groupe : bruit, lumière, autres enfants, un lit qui n'est pas le sien. Certains bébés dorment peu ou par petits bouts, et rentrent à bout de forces. À cet âge, le nombre de siestes varie beaucoup d'un bébé à l'autre, de une à trois environ¹. Ce n'est la faute ni de l'équipe, ni de ton bébé : il s'adapte à un nouveau cadre, et tu peux l'aider à rattraper sa fatigue le soir.",
-      "ancrage": "Tu n'as pas à choisir entre ton bébé et l'équipe : tu peux demander ce qui aide et accepter ce qui ne bouge pas. Ce n'est pas un échec.",
+      "explication": "À la crèche, les siestes suivent le rythme du groupe : bruit, lumière, autres enfants, un lit qui n'est pas le sien. Certains bébés dorment peu ou par petits bouts, et rentrent à bout de forces. À 7 mois, **le nombre de siestes varie d'un bébé à l'autre**, de 2 à 3, et **les fenêtres d'éveil tournent autour de 2 à 3 heures**. Ce n'est la faute ni de l'équipe, ni de ton bébé : il s'adapte à un cadre nouveau, et tu peux l'aider à rattraper le soir.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : en parler à l'équipe, adapter le soir",
+        "titre": "Action immédiate : équipe le jour, soir au calme",
         "etapes": [
-          "Demander ce qui se passe : combien de temps il dort, où et dans quelles conditions.",
-          "Proposer ce qui l'aide : son doudou, un tissu qui a ton odeur, le même ordre de gestes avant la sieste.",
-          "Dire ses signes de fatigue : l'équipe peut le coucher plus tôt si elle les connaît².",
-          "Avancer le coucher du soir : un peu plus tôt, plutôt que d'allonger une sieste tardive en rentrant.",
-          "Calmer le retour : un temps tranquille à la maison avant le dîner, avec peu de stimulation."
+          "Demander ce qui se passe : combien de temps il dort, où, dans quelles conditions.",
+          "Proposer ce qui l'aide : son doudou, un tissu qui a ton odeur, les mêmes gestes avant la sieste.",
+          "Dire ses signes de fatigue : l'équipe peut le coucher plus tôt si elle les connaît.",
+          "Avancer le coucher du soir : un peu plus tôt, c'est le plus simple pour rattraper.",
+          "Calmer le retour : un temps tranquille avant le dîner, peu de stimulation."
         ]
       },
       "geste_doux": {
@@ -211,27 +187,22 @@
         "couleur_texte": "#085041",
         "titre": "Un retour tout en douceur",
         "etapes": [
-          "L'accueillir sans l'interroger : un câlin, quelques mots, sans lui demander s'il a bien dormi.",
-          "Le prendre contre toi : quelques minutes, lumière douce, sans écran ni bruit.",
-          "Chanter ou lire une courte histoire : il retrouve tes repères.",
-          "Garder les mêmes gestes chaque soir : le rituel signale que le sommeil approche².",
-          "T'arrêter quand il se détend : le geste doit rester agréable."
+          "L'accueillir sans l'interroger : un câlin, quelques mots, pas de « tu as bien dormi ? ».",
+          "Une lumière douce, sans écran : quelques minutes contre toi, une courte histoire.",
+          "Garder les mêmes gestes chaque soir : le rituel signale que le sommeil approche."
         ]
       },
       "pour_aller_plus_loin": [
-        "Ouvrir la porte à l'équipe : si les siestes se passent toujours mal, ils peuvent adapter l'heure ou le lieu dans la mesure du possible.",
-        "Observer les jours sans crèche : le temps qu'il dort chez toi te dit ce dont il a besoin.",
-        "Laisser les rythmes s'installer peu à peu : on ne les force pas².",
-        "En parler à la PMI ou au médecin : ils peuvent t'aider si la fatigue s'installe²."
+        "Ouvrir la porte à l'équipe : si les siestes se passent toujours mal, elle peut adapter l'heure ou le lieu dans la mesure du possible.",
+        "Observer les jours sans crèche : ce qu'il dort chez toi dit ce dont il a besoin.",
+        "En parler à la PMI ou au médecin si la fatigue s'installe."
       ],
-      "principe": "Une crèche impose un rythme, pas un verdict. Ce que tu peux demander à l'équipe, tu le demandes ; le reste, tu le rattrapes à la maison avec un soir plus calme et un coucher plus tôt.",
+      "principe": "Une crèche impose un rythme, pas un verdict. Ce que tu peux demander à l'équipe, tu le demandes ; le reste, tu le rattrapes à la maison.",
       "erreurs_a_eviter": [
-        "Rattraper par une sieste tardive en rentrant : elle risque de repousser le coucher et de décaler la nuit.",
-        "Reprocher à l'équipe ce qui ne se négocie pas : le rythme collectif existe, et une relation tendue ne l'aide pas.",
-        "Te culpabiliser de la garde : tu fais ce que ta vie demande, et un bébé fatigué un temps n'est pas un bébé abîmé."
+        "Allonger le sommeil du soir par une sieste de fin de journée : elle repousse le coucher et décale la nuit.",
+        "Te culpabiliser de la garde : un bébé fatigué un temps n'est pas un bébé abîmé."
       ],
-      "consulter_si": "Consulter si : bébé paraît éteint ou apathique, refuse de manger ou de boire sur son lieu d'accueil plusieurs jours de suite, perd du poids, présente des pauses respiratoires, une respiration bruyante ou un ronflement important, ou pleure de façon inconsolable en permanence → pédiatre ou PMI ; appeler le 15 en cas de trouble respiratoire.",
-      "source": "Source : ¹ nombre de siestes selon l'âge, de 6 à 11 mois, Galland, Taylor, Elder et Herbison, Sleep Medicine Reviews, 2012 ; ² signes de fatigue, coucher sans trop attendre, horaires non forcés, rituel, sante.fr (Santé publique France, 1000 premiers jours, Le sommeil de bébé), décembre 2024."
+      "consulter_si": "Consulter si : bébé paraît éteint ou apathique, refuse de manger ou de boire sur son lieu d'accueil plusieurs jours de suite, perd du poids, présente des pauses respiratoires, respiration bruyante ou ronflement important, ou pleure de façon inconsolable en permanence → pédiatre ou PMI ; le 15 en cas de trouble respiratoire."
     }
   ]
 }

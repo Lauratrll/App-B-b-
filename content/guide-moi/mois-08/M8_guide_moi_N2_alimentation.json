@@ -12,8 +12,7 @@
       "categorie": "alim",
       "situation": "La nourriture jetée / Il jette tout par terre",
       "titre": "Il découvre la gravité",
-      "explication": "Il prend sa cuillère, la tend au-dessus du bord, et lâche. Puis regarde tomber. Puis recommence. Ce geste répétitif est l'une des grandes expériences de cet âge : il découvre que les objets tombent toujours vers le bas, qu'ils font du bruit en arrivant, et surtout qu'il est à l'origine de tout cela. C'est la première fois qu'il produit un effet prévisible sur le monde, et cette découverte-là vaut bien quelques cuillères par terre.",
-      "ancrage": "Ce qu'il fait est un travail, même si cela n'en a pas l'air vu du sol. Tu peux lui rendre ce geste possible ailleurs, et arrêter le repas quand jeter a remplacé manger.",
+      "explication": "Il prend sa cuillère, la tend au-dessus du bord, et lâche. Puis regarde tomber. Puis recommence. Ce geste répétitif est une grande expérience de cet âge : il découvre que les objets tombent, qu'ils font du bruit, et surtout **qu'il est à l'origine de tout cela**. C'est la première fois qu'il produit un effet prévisible sur le monde, et cette découverte vaut bien quelques cuillères par terre.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -33,41 +32,45 @@
         "etapes": [
           "Un temps de lâcher hors repas : un panier, des objets à faire tomber dedans, autant qu'il veut.",
           "Des jeux de transvasement : remplir, vider, verser d'un contenant à l'autre, sous surveillance.",
-          "Nommer ce qu'il découvre : « ça tombe », les mots accompagnent l'expérience et l'enrichissent.",
+          "Nommer ce qu'il découvre : « ça tombe », les mots accompagnent l'expérience.",
           "Le laisser toucher la nourriture : les mains dans l'assiette font partie de l'apprentissage du repas."
         ]
       },
       "pour_aller_plus_loin": [
         "Distinguer le jeu du refus : s'il jette avant d'avoir mangé, c'est le plus souvent qu'il n'a plus faim.",
+        "Laisser l'appétit décider : ne pas forcer un enfant à finir son assiette¹.",
+        "Raccourcir les repas : son attention est courte, mieux vaut un repas bref qui se passe bien.",
+        "Servir de petites quantités : une assiette peu remplie, réapprovisionnée, limite les dégâts sans limiter le repas.",
         "Laisser l'appétit décider : la pression au repas installe durablement les difficultés alimentaires.",
-        "Raccourcir les repas : l'attention d'un bébé de 8 mois se compte en minutes, pas en quarts d'heure.",
-        "Servir de petites quantités : une assiette peu remplie, réapprovisionnée, limite les dégâts sans limiter le repas."
+        "Raccourcir les repas : l'attention d'un bébé de 8 mois se compte en minutes, pas en quarts d'heure."
       ],
-      "principe": "Un geste répété chez un tout-petit est presque toujours une expérience en cours, pas un message adressé à l'adulte. La question utile n'est donc pas comment le faire cesser, mais où il peut avoir lieu.",
+      "principe": "Un geste répété chez un tout-petit est presque toujours une expérience en cours, pas un message adressé à l'adulte. La question utile n'est pas comment le faire cesser, mais où il peut avoir lieu.",
       "erreurs_a_eviter": [
         "Se fâcher ou hausser le ton : la réaction devient le vrai jeu, et il recommencera pour l'obtenir.",
         "Ramasser et rendre l'objet en boucle : la partie se met en place à deux, et elle ne s'arrête plus.",
-        "Le forcer à finir après qu'il a commencé à jeter : le repas devient un rapport de force qu'il retiendra.",
-        "Punir ou taper la main : à 8 mois il ne fait aucun lien entre son geste et la sanction, il n'en retient que la peur."
+        "Le forcer à finir après qu'il a commencé à jeter : le repas devient un rapport de force¹.",
+        "Punir ou taper la main : il ne fait pas le lien avec son geste, il retient la peur, et l'autorité parentale s'exerce sans violences physiques ou psychologiques²."
       ],
-      "consulter_si": "Consulter si : bébé refuse de manger depuis plusieurs jours, ne prend pas de poids, si sa courbe casse, s'il vomit de façon répétée, ou si les repas deviennent une source de conflit permanent → pédiatre, médecin traitant ou PMI."
+      "consulter_si": "Consulter si : bébé refuse de manger depuis plusieurs jours, ne prend pas de poids, si sa courbe casse, s'il vomit de façon répétée, ou si les repas deviennent une source de conflit permanent → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : ¹ ne pas forcer un enfant à finir son biberon ou son assiette, Santé publique France, « Pas à pas, votre enfant mange comme un grand » (mangerbouger.fr) ; ² l'autorité parentale s'exerce sans violences physiques ou psychologiques, code civil, article 371-1, loi n° 2019-721 du 10 juillet 2019."
     },
     {
       "categorie": "alim",
       "situation": "Le haut-le-cœur sur un morceau / J'ai eu très peur",
       "titre": "S'il fait du bruit, il gère",
-      "explication": "Il a toussé, ses yeux ont larmoyé, il a recraché, et ton cœur s'est arrêté. Ce qui vient de se passer est un réflexe de protection : chez un tout-petit, la zone qui le déclenche se situe très en avant sur la langue, ce qui rend l'épisode fréquent et spectaculaire, et c'est justement ce réflexe qui évacue le morceau. L'étouffement, lui, ne fait aucun bruit : rien ne passe, donc rien ne sonne. S'ajoute à cela une question de forme, car certains aliments ronds et fermes ont exactement le diamètre d'une trachée d'enfant.",
-      "ancrage": "Un enfant qui tousse à table est un enfant dont les voies respiratoires sont ouvertes. Ce que tu dois savoir reconnaître tient en une phrase : du bruit, tu restes à côté ; le silence avec un changement de couleur, tu appelles le 15.",
+      "explication": "Il a toussé, ses yeux ont larmoyé, il a recraché, et ton cœur s'est arrêté. Ce qui vient de se passer est le plus souvent **un réflexe de protection** : il tousse, il évacue le morceau lui-même. L'étouffement, lui, **ne fait aucun bruit** : rien ne passe, donc rien ne sonne. Cette différence est ce qui compte : du bruit, il gère ; le silence, c'est l'urgence.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : reconnaître, puis agir",
         "etapes": [
           "Bruit, toux, larmes : il évacue tout seul, tu restes assise à côté de lui, calme et visible.",
+          "Le laisser tousser : ne rien lui mettre dans la bouche pour chercher le morceau.",
+          "Silence total : plus de toux, il change de couleur ou cherche son air, c'est une urgence vitale.",
+          "Appeler le 15 ou le 112 en haut-parleur : les secours guident les gestes en direct, pas à pas.",
+          "Après tout épisode important, même s'il va bien : le faire examiner par un médecin.",
           "Ne rien mettre dans sa bouche : un doigt qui cherche le morceau l'enfonce plus souvent qu'il ne le sort.",
-          "Ne pas taper dans le dos tant qu'il tousse : la toux dégage mieux que n'importe quel geste.",
-          "Silence et lèvres qui changent de couleur : pas de toux, pas un son, c'est une urgence vitale.",
-          "Appeler le 15 ou le 112 en haut-parleur : les secours dictent la manœuvre en direct, pas à pas."
+          "Ne pas taper dans le dos tant qu'il tousse : la toux dégage mieux que n'importe quel geste."
         ]
       },
       "geste_doux": {
@@ -75,34 +78,36 @@
         "couleur_texte": "#085041",
         "titre": "Les formes qui bouchent",
         "etapes": [
-          "Le grain de raisin : jamais entier, coupé en quatre dans le sens de la longueur.",
-          "Les fruits à coque : jamais entiers avant plusieurs années, en poudre ou en purée fine seulement.",
+          "Raisin, fruits à coque, cacahuètes : jamais entiers¹, en poudre ou en purée fine pour les fruits à coque.",
+          "Toujours assis, tronc droit, surveillé : jamais en mouvement, jamais en voiture, jamais seul.",
+          "Des petits morceaux tendres, cuits ou écrasés : c'est ainsi qu'il apprend, à son rythme, dès 8 ou 9 mois².",
+          "Rester à portée de main pendant tout le repas : surveiller, ce n'est pas être dans la pièce d'à côté.",
           "Tout ce qui est rond et ferme : saucisse, tomate cerise, cube de fromage, coupés en longueur, jamais en rondelles.",
-          "La pomme et la carotte crues : râpées ou cuites, un morceau dur se casse en éclats qui bloquent.",
-          "Toujours assis, tronc droit, surveillé : jamais en mouvement, jamais en voiture, jamais seul."
+          "La pomme et la carotte crues : râpées ou cuites, un morceau dur se casse en éclats qui bloquent."
         ]
       },
       "pour_aller_plus_loin": [
+        "Se former aux gestes de premiers secours : quelques heures suffisent pour savoir quoi faire.",
+        "Afficher le 15 et le 112 dans la cuisine : visibles par n'importe quelle personne présente.",
+        "Transmettre la règle à toute personne qui le garde : la règle de la forme se dit, elle ne se devine pas.",
         "Écarter jusqu'à cinq ans : fruits à coque entiers, bonbons durs, morceaux de pomme crue, pop-corn.",
-        "Suivre une formation aux gestes qui sauvent : quelques heures suffisent, et beaucoup de communes en organisent gratuitement.",
-        "Afficher le 15 et le 112 dans la cuisine : visibles et lisibles par n'importe quelle personne présente."
+        "Suivre une formation aux gestes qui sauvent : quelques heures suffisent, et beaucoup de communes en organisent gratuitement."
       ],
-      "principe": "Le bruit est le meilleur signe de sécurité qui existe à table. Un enfant silencieux au moment où il devrait faire du bruit est la seule situation qui demande d'agir dans la seconde.",
+      "principe": "Le bruit est le meilleur signe de sécurité à table. Un enfant silencieux au moment où il devrait faire du bruit est la seule situation qui demande d'agir dans la seconde.",
       "erreurs_a_eviter": [
-        "Donner un grain de raisin entier, un fruit à coque ou une rondelle de saucisse : ces formes épousent le diamètre d'une trachée d'enfant.",
-        "Introduire un doigt dans sa bouche pour retirer un aliment : le geste repousse le morceau vers le fond.",
+        "Donner un grain de raisin entier, un fruit à coque ou une cacahuète entière : ces formes ne doivent pas être proposées entières¹.",
+        "Introduire un doigt dans sa bouche pour chercher l'aliment : il peut le repousser vers le fond.",
         "Revenir aux textures lisses après chaque épisode : le réflexe s'apprivoise en mangeant, il ne disparaît pas en évitant.",
         "Le laisser manger dans la voiture ou en marchant : personne ne le voit, et le mouvement multiplie les fausses routes."
       ],
       "consulter_si": "Consulter si : bébé devient silencieux en mangeant, ne tousse plus, change de couleur, ou paraît chercher son air → appeler le 15 ou le 112 immédiatement, en haut-parleur. Après tout épisode important, même si l'aliment est ressorti et qu'il va bien → faire examiner bébé le jour même.",
-      "source": "Source : ANSES, avis relatif aux risques d'étouffement liés aux aliments chez l'enfant de moins de 5 ans."
+      "source": "Source : ¹ fruits à coque, cacahuètes et grains de raisin à ne pas proposer entiers, ANSES, recommandations nutritionnelles 0-3 ans (2019), relayées par Vidal ; ² petits morceaux dès 8-9 mois, sante.fr, « Entre 6 et 12 mois, alimentation variée, rythme régulier » (repères pédiatriques mpedia, AFPA)."
     },
     {
       "categorie": "alim",
       "situation": "L'apprentissage de la tasse / Il renverse tout",
       "titre": "Cela s'apprend par imitation",
-      "explication": "Il la renverse, la mordille, la jette, en boit trois gouttes. Boire à la tasse demande une coordination entièrement nouvelle : incliner sans trop incliner, avaler pendant que le liquide arrive, respirer entre deux gorgées. Rien de tout cela n'est automatique, et l'apprentissage prend des semaines. Avec les solides, l'eau devient nécessaire, et c'est la seule boisson dont il ait besoin : les boissons sucrées n'apportent rien qu'il ne trouve déjà ailleurs.",
-      "ancrage": "Trois gorgées et une flaque, c'est une tasse réussie à cet âge. Tu peux la poser sur la table sans rien attendre de plus : les quantités viendront toutes seules.",
+      "explication": "Il la renverse, la mordille, la jette, en boit trois gouttes. Boire à la tasse demande **une coordination entièrement nouvelle** : incliner sans trop incliner, avaler pendant que le liquide arrive, respirer entre deux gorgées. Rien de tout cela n'est automatique. Vers 9 mois, il veut souvent sa propre tasse¹, et l'eau suffit en complément du lait¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -110,8 +115,8 @@
         "etapes": [
           "Proposer à chaque repas : un peu d'eau, dans une tasse ou un verre, sans attendre qu'il réclame.",
           "Le laisser manipuler : la tenir, la renverser, la mordiller, tout cela fait partie de l'apprentissage.",
-          "Boire devant lui : l'imitation est de loin le principal moteur à cet âge.",
-          "De petites quantités : quelques gorgées suffisent, on remplit peu et on remplit souvent.",
+          "Boire devant lui : l'imitation est le principal moteur à cet âge.",
+          "De petites quantités : on remplit peu et on remplit souvent.",
           "S'arrêter quand il repousse : on repropose au repas suivant, sans y revenir."
         ]
       },
@@ -120,44 +125,46 @@
         "couleur_texte": "#085041",
         "titre": "Installer le geste",
         "etapes": [
-          "Une tasse simple : légère, à deux anses, sans valve qui demande une succion forte.",
+          "Une tasse simple et légère : une seule, pour qu'elle devienne familière.",
           "L'aider sans faire à sa place : soutenir le fond de la tasse, sans la tenir pour lui.",
-          "Bébé assis, tronc droit : toujours, et toujours sous surveillance d'un adulte.",
-          "Un tapis sous la chaise : cela retire l'enjeu du désordre, pour lui comme pour toi."
+          "Bébé assis, tronc droit : toujours, et sous surveillance d'un adulte.",
+          "Un tapis sous la chaise : cela retire l'enjeu du désordre, pour lui comme pour toi.",
+          "Une tasse légère : à deux anses, sans valve qui demande une succion forte."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir la règle : l'eau est la seule boisson nécessaire, avant comme après un an.",
-        "En proposer davantage par temps chaud ou en cas de fièvre : les besoins montent vite chez un tout-petit.",
-        "Garder le lait au centre : au moins 500 ml par jour jusqu'à un an, l'eau s'ajoute, elle ne remplace pas.",
-        "Compter en semaines : la coordination de la tasse est un apprentissage long, et il aboutit toujours."
+        "Retenir la règle : l'eau suffit en complément du lait¹.",
+        "Garder le lait au centre : 500 à 800 ml de lait ou équivalents laitiers par jour¹, l'eau s'ajoute, elle ne remplace pas.",
+        "Compter en semaines : la coordination de la tasse est un apprentissage long.",
+        "En proposer davantage par temps chaud ou en cas de fièvre : les besoins montent vite chez un tout-petit."
       ],
       "principe": "Une compétence de bouche s'installe par exposition répétée, pas par insistance. Ce qui compte, c'est le nombre de fois où la tasse est là, pas ce qu'il y a bu.",
       "erreurs_a_eviter": [
-        "Donner du jus de fruits, du sirop ou une boisson sucrée : le goût du sucré s'installe vite, et il expose ses premières dents.",
-        "Forcer une quantité définie : la contrainte associe la tasse à un moment désagréable, et l'apprentissage recule.",
-        "Remplacer une partie du lait par de l'eau : le lait reste sa principale source de calcium et d'énergie jusqu'à un an.",
+        "Donner du jus de fruits, du sirop ou une boisson sucrée : l'eau suffit¹.",
+        "Forcer une quantité définie : la contrainte associe la tasse à un moment désagréable².",
+        "Remplacer une partie du lait par de l'eau : le lait reste au centre¹.",
         "Multiplier les modèles de tasses : changer d'objet chaque semaine relance l'apprentissage à zéro."
       ],
-      "consulter_si": "Consulter si : bébé refuse toute boisson, mouille très peu ses couches, présente une bouche sèche, une fontanelle creuse, une somnolence anormale, ou de la fièvre avec un refus de boire → appeler le 15 en cas de signes de déshydratation ; sinon, pédiatre ou médecin traitant sans délai.",
-      "source": "Source : ameli.fr (Assurance Maladie), l'alimentation de l'enfant de 8 mois à 3 ans : des repas équilibrés et bien répartis."
+      "consulter_si": "Consulter si : bébé refuse toute boisson, mouille très peu ses couches, présente une bouche sèche, une somnolence anormale, ou de la fièvre avec un refus de boire → appeler le 15 en cas de signes de déshydratation ; sinon, pédiatre ou médecin traitant sans délai.",
+      "source": "Source : ¹ eau en complément du lait, 500 à 800 ml de lait ou équivalents laitiers par jour, vers 9 mois il veut sa tasse, sante.fr, « Entre 6 et 12 mois, alimentation variée, rythme régulier » (repères pédiatriques mpedia, AFPA) ; ² ne pas forcer, Santé publique France, « Pas à pas, votre enfant mange comme un grand » (mangerbouger.fr)."
     },
     {
       "categorie": "alim",
       "situation": "Les régurgitations / Il rend encore, assis à table",
       "titre": "Le mot reflux, et ce qu'il change",
-      "explication": "Autour de toi, quelqu'un a fini par poser le mot : reflux. Et avec le mot arrivent les conseils, les marques de lait, parfois le médicament d'un cousin. Voilà ce qu'on peut en dire. Chez un bébé qui grossit bien, qui mange, qui dort et qui n'a pas mal, ce qu'on appelle un reflux simple ne demande aucun médicament, *c'est la position de la Haute Autorité de Santé*. Ce n'est pas de la négligence, c'est l'inverse, parce que donner un traitement inutile à un nourrisson n'est jamais neutre. Et le temps travaille pour toi : *les régurgitations ne concernent plus que 5 % des enfants entre dix et 12 mois, d'après la Haute Autorité de Santé*, au moment où ils se mettent debout et se déplacent. Tu es à quelques mois de la fin.",
-      "ancrage": "Le mot fait peur et il ne change rien à ce que tu vois. C'est ton bébé qu'on regarde, pas une étiquette.",
+      "explication": "Autour de toi, quelqu'un a fini par poser le mot : reflux. Et avec le mot arrivent les conseils, les marques de lait, parfois le médicament d'un cousin. Chez un bébé qui grossit bien, qui mange, qui dort et qui n'a pas mal, **un reflux simple ne demande pas de médicament**¹. Ce n'est pas de la négligence : on n'ajoute pas un traitement là où il n'y a rien à traiter. Et le temps travaille pour toi : les régurgitations disparaissent le plus souvent d'elles-mêmes **entre 10 et 12 mois**, quand l'enfant commence à marcher².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : répondre au mot reflux",
         "etapes": [
           "Revenir à ce que tu observes : son poids, son sommeil, ses repas, sa douleur. Ce sont les seuls critères.",
-          "Ne rien prendre dans une pharmacie familiale : aucun médicament d'un autre enfant ne se donne au tien.",
-          "Alléger la portion du soir : un estomac plein juste avant le coucher remonte davantage.",
-          "Le garder droit après le repas : 20 à 30 minutes, avant tout jeu au sol.",
-          "Poser la question au médecin, pas au groupe : c'est lui qui pose un nom, s'il y a un nom à poser."
+          "Le garder droit après le repas : dans les bras ou en écharpe, 20 à 30 minutes si possible¹, avant tout jeu au sol.",
+          "Pauses et rot : pendant la tétée ou le biberon, puis un rot à la fin pour évacuer l'air avalé¹.",
+          "Le laisser manger à sa faim : sans le forcer, ni le restreindre¹.",
+          "Desserrer ce qui serre : pas de pression sur son ventre, pas de vêtement serré².",
+          "Poser la question au médecin, pas au groupe : c'est lui qui pose un nom, s'il y a un nom à poser.",
+          "Alléger la portion du soir : un estomac plein juste avant le coucher remonte davantage."
         ]
       },
       "geste_doux": {
@@ -165,34 +172,35 @@
         "couleur_texte": "#085041",
         "titre": "Observer bébé : ce qui compte vraiment",
         "etapes": [
-          "Sa courbe de poids : elle monte régulièrement, c'est le critère le plus rassurant qui existe.",
+          "Sa courbe de poids : elle monte régulièrement, c'est le critère le plus rassurant.",
           "Son sommeil : il dort comme avant, ou ses nuits se sont hachées depuis ?",
           "Ses repas : il mange avec appétit, ou il se détourne et se cambre ?",
-          "Sa respiration : une toux qui revient à chaque repas se raconte au médecin.",
+          "Sa respiration : une toux chronique isolée ne doit pas être mise sur le compte des régurgitations¹, elle se raconte au médecin.",
           "Sa journée : un bébé qui joue et qui rit entre deux remontées n'est pas un bébé qui souffre."
         ]
       },
       "pour_aller_plus_loin": [
+        "Si les remontées gênent malgré ces gestes : en parler au médecin, qui peut proposer de fractionner les biberons (essai d'au moins 2 semaines), puis d'épaissir le lait¹. Le pharmacien conseille sur la tétine et le lait.",
         "Ce que le médecin regarde : la courbe, la douleur, le sommeil, la respiration. Un examen, pas une liste de symptômes racontés au téléphone.",
         "Laisser le médecin nommer : ce qu'un proche déclare n'engage rien, un avis rendu après examen, si.",
-        "La visite du onzième ou du douzième mois : le calendrier de suivi en prévoit une, prise en charge sans avance de frais. C'est l'endroit pour faire le point sans créer un rendez-vous exprès."
+        "Faire chercher une cause s'il en souffre : si les remontées restent abondantes ou qu'il pleure en tétant, un médecin peut regarder plusieurs pistes, dont une allergie aux protéines du lait de vache³. Rien ne se retire de son alimentation, ni de la tienne si tu allaites, sans son avis.",
+        "Savoir ce que dit la HAS des médicaments contre l'acidité : ils ne se donnent que sur avis du médecin, quand c'est justifié¹."
       ],
       "principe": "Une étiquette prononcée par l'entourage n'engage personne, et même posée par un médecin, ce que vit ton bébé n'appelle pas forcément un traitement. Ce qui décide, c'est l'enfant qu'on a devant soi.",
       "erreurs_a_eviter": [
         "Donner à ton bébé un médicament destiné à un autre enfant, même de la famille : la dose et l'indication ne sont pas les siennes.",
         "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin, jamais devant un rayon.",
-        "Surélever la tête du lit, incliner son matelas ou glisser une cale dessous : ces montages augmentent le risque d'étouffement.",
+        "Le coucher à plat sans surélever la tête, c'est la règle : surélever le matelas ou glisser une cale dessous est déconseillé¹.",
         "Multiplier les avis sur les réseaux jusqu'à en trouver un qui inquiète : l'inquiétude s'installe sans que rien n'ait changé chez lui."
       ],
-      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les repas, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre. Consulter aussi si : les régurgitations durent encore au-delà de son premier anniversaire → en parler au médecin.",
-      "source": "Source : un reflux simple ne nécessite aucun traitement médicamenteux chez un nourrisson qui va bien, Haute Autorité de Santé, fiche pertinence « Reflux gastro-œsophagien chez l'enfant de moins d'un an », 2024 ; régurgitations chez 5 % des enfants de 10 à 12 mois, Assurance Maladie, ameli.fr, définition et causes du reflux gastro-œsophagien du nourrisson."
+      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les repas, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre. Consulter aussi si : les régurgitations restent abondantes ou durent encore au-delà de son premier anniversaire → en parler au médecin.",
+      "source": "Source : ¹ reflux simple sans médicament, droit 20 à 30 minutes après le repas, pauses et rot, coucher à plat sans surélever la tête, Haute Autorité de Santé, « Reflux du nourrisson : un médicament est-il nécessaire ? » (document pour les parents, juillet 2024) et « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024) ; ² disparition spontanée entre 10 et 12 mois, pas de pression sur le ventre, ANSM ; ³ allergie aux protéines du lait de vache, sante.fr, « RGO : comment distinguer le reflux physiologique du reflux pathologique »."
     },
     {
       "categorie": "alim",
       "situation": "Le refus de manger en garde / Il mange bien à la maison",
       "titre": "Ce n'est pas le menu, c'est la sécurité",
-      "explication": "Il mange très bien à la maison et refuse chez la personne qui le garde. Manger demande quelque chose qu'on oublie souvent : s'abandonner. Manger demande de cesser de surveiller son environnement pour se concentrer sur sa bouche, et cela ne se fait que lorsqu'on se sent assez en sécurité. Chez un adulte encore peu familier, en plein pic de l'angoisse de séparation, cette sécurité n'est pas encore là. Ce n'est donc pas son appétit qui est en cause, c'est son niveau de vigilance.",
-      "ancrage": "Il ne refuse pas la nourriture, il refuse de baisser la garde. Ce qui se transmet à la personne qui le garde, ce sont ses repères, pas des recettes.",
+      "explication": "Il mange très bien à la maison et refuse chez la personne qui le garde. Manger demande quelque chose qu'on oublie souvent : **s'abandonner**. Manger suppose de cesser de surveiller son environnement pour se concentrer sur sa bouche, et cela ne se fait que lorsqu'on se sent assez en sécurité. Chez un adulte encore peu familier, cette sécurité n'est pas encore là. Ce n'est donc pas son appétit qui est en cause, c'est **son niveau de vigilance**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -201,8 +209,8 @@
           "Écrire le déroulé du repas : position, ordre, mots utilisés, rythme, à transmettre tel quel.",
           "Transmettre ses signaux : comment il montre qu'il a faim, qu'il a fini, qu'il en a assez.",
           "Confier un objet familier : un bavoir, une cuillère, une tasse, les mêmes qu'à la maison.",
-          "Demander qu'on respecte son appétit : la pression au repas aggrave tout, et plus encore en adaptation.",
-          "Accepter qu'il mange peu : le lait couvre l'essentiel de ses besoins, au moins 500 ml par jour."
+          "Demander qu'on respecte son appétit : on ne force pas un enfant à finir son assiette¹.",
+          "Accepter qu'il mange peu : le lait reste au centre de ses besoins²."
         ]
       },
       "geste_doux": {
@@ -210,44 +218,43 @@
         "couleur_texte": "#085041",
         "titre": "Soutenir l'adaptation",
         "etapes": [
-          "Un temps de familiarisation plus long : à cet âge, l'angoisse de séparation rallonge toutes les adaptations.",
+          "Un temps de familiarisation plus long : l'angoisse de séparation rallonge les adaptations.",
           "Un rituel de départ court : une phrase, un baiser, et on part, toujours les mêmes.",
-          "Des retrouvailles pleines : une demi-heure sans écran ni tâche ménagère.",
+          "Des retrouvailles pleines : sans écran ni tâche ménagère.",
           "Un repas complet au retour : sans rattrapage anxieux, simplement parce qu'il a faim."
         ]
       },
       "pour_aller_plus_loin": [
         "Faire un point régulier avec la personne qui garde : sans reproche, en cherchant ensemble ce qui bloque.",
         "Regarder les indicateurs plutôt que les quantités : couches mouillées, courbe de poids, énergie de la journée.",
-        "Compter en semaines : cela s'améliore en général en une à 3 semaines, à mesure que l'adulte devient familier.",
+        "Compter en semaines : cela s'améliore à mesure que l'adulte devient familier.",
         "Demander qu'il mange près des autres enfants : l'imitation débloque souvent ce que rien d'autre ne débloque."
       ],
-      "principe": "Un enfant mange là où il se sent en sécurité, et son appétit suit ce sentiment de sécurité avant de suivre le contenu de l'assiette. C'est pour cela qu'il mange d'abord avec les gens qu'il connaît, et seulement ensuite avec les autres.",
+      "principe": "Un enfant mange là où il se sent en sécurité, et son appétit suit ce sentiment avant de suivre le contenu de l'assiette. C'est pour cela qu'il mange d'abord avec les gens qu'il connaît.",
       "erreurs_a_eviter": [
         "Changer les menus en espérant qu'il mangera : le goût n'est pas en cause, et le changement ajoute de l'inconnu.",
-        "Demander qu'on le force à finir : la contrainte prolonge exactement la méfiance qu'on cherche à lever.",
-        "Reprocher la situation à la personne qui garde : un adulte sur la défensive devient moins disponible, et le repas se durcit.",
+        "Demander qu'on le force à finir : la contrainte prolonge exactement la méfiance qu'on cherche à lever¹.",
+        "Reprocher la situation à la personne qui garde : un adulte sur la défensive devient moins disponible.",
         "Conclure qu'il ne supporte pas d'être gardé : c'est le repas qui coince, pas la garde."
       ],
       "consulter_si": "Consulter si : bébé refuse de manger et de boire chez la personne qui garde pendant plusieurs jours, s'il perd du poids, si sa courbe casse, s'il mouille très peu ses couches, ou s'il paraît éteint ou apathique → pédiatre, médecin traitant ou PMI.",
-      "source": "Source : ameli.fr (Assurance Maladie), l'alimentation de l'enfant de 8 mois à 3 ans : des repas équilibrés et bien répartis."
+      "source": "Source : ¹ ne pas forcer un enfant à finir son assiette, Santé publique France, « Pas à pas, votre enfant mange comme un grand » (mangerbouger.fr) ; ² 500 à 800 ml de lait ou équivalents laitiers par jour, sante.fr, « Entre 6 et 12 mois, alimentation variée, rythme régulier » (repères pédiatriques mpedia, AFPA)."
     },
     {
       "categorie": "alim",
       "situation": "Les selles molles / Son transit a changé avec les repas",
       "titre": "Lire avant d'exclure quoi que ce soit",
-      "explication": "Depuis les nouveaux aliments, ses selles sont molles, plus fréquentes, parfois avec des morceaux visibles. Sa flore intestinale est en pleine réorganisation : elle apprend à traiter des aliments qu'elle n'avait jamais rencontrés, et cela prend plusieurs semaines. Voir un morceau de carotte dans la couche ne signifie pas qu'il n'a rien absorbé, seulement que les fibres, elles, traversent. Ce qui distingue ce réglage d'une vraie diarrhée : la diarrhée est liquide, très fréquente, et elle déshydrate.",
-      "ancrage": "Un transit qui bouge est un transit qui apprend. Tu as le temps d'observer avant de conclure, et retirer un aliment est la dernière chose à faire, pas la première.",
+      "explication": "Depuis les nouveaux aliments, ses selles sont molles, plus fréquentes, parfois avec des morceaux visibles. Sa digestion apprend à traiter des aliments qu'elle n'avait jamais rencontrés, et cela prend du temps. Voir un morceau de carotte dans la couche ne signifie pas qu'il n'a rien absorbé, seulement que **les fibres traversent**. Ce qui distingue ce réglage d'une vraie diarrhée : la diarrhée est abondante, et elle peut déshydrater¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : observer avant de conclure",
         "etapes": [
           "Un aliment nouveau à la fois : c'est la seule façon de savoir ce qui réagit.",
-          "Attendre 3 jours : avant d'en introduire un autre, le transit a besoin de ce délai.",
           "Noter précisément : aliment, heure, aspect des selles, durée, c'est ce que le médecin lira.",
-          "Distinguer selles molles et diarrhée : liquide et très fréquente, la diarrhée change de catégorie.",
-          "Proposer de l'eau plus souvent : des selles fréquentes font perdre plus d'eau que d'habitude."
+          "Distinguer selles molles et diarrhée : abondante et répétée, la diarrhée change de catégorie¹.",
+          "Proposer de l'eau plus souvent : des selles fréquentes font perdre plus d'eau que d'habitude.",
+          "Attendre 3 jours : avant d'en introduire un autre, le transit a besoin de ce délai."
         ]
       },
       "geste_doux": {
@@ -262,37 +269,37 @@
       },
       "pour_aller_plus_loin": [
         "Garder les légumes malgré tout : ce sont eux qui apportent les fibres, même quand le transit fait du bruit.",
+        "Beaucoup de mouvement au sol : le mouvement libre soutient le transit.",
+        "Le montrer si cela dure : cela se regarde plutôt que cela ne s'interprète.",
         "Repérer les signes de déshydratation : couches très peu mouillées, bouche sèche, somnolence, yeux cernés.",
-        "Beaucoup de mouvement au sol : le mouvement libre soutient le transit mieux que n'importe quel geste.",
-        "Le montrer si cela dure : au-delà de quelques jours, cela se regarde plutôt que cela ne s'interprète.",
         "Protéger le siège : changer sans attendre, nettoyer à l'eau tiède en tamponnant, sécher dans les plis, laisser à l'air quelques minutes à chaque change."
       ],
       "principe": "Une exclusion alimentaire décidée seule appauvrit l'assiette d'un enfant en pleine construction, et elle masque parfois la vraie cause. C'est pour cela qu'elle se décide avec un médecin, jamais à la maison.",
       "erreurs_a_eviter": [
-        "Éliminer le gluten, le lait ou une autre famille d'aliments sans avis médical : l'exclusion se voit sur la croissance, et elle brouille la piste de celui qui cherchera ensuite.",
+        "Éliminer le gluten, le lait ou une autre famille d'aliments sans avis médical : l'exclusion brouille la piste de celui qui cherchera ensuite.",
         "Introduire plusieurs aliments nouveaux le même jour : en cas de réaction, plus rien n'est identifiable.",
-        "Donner un médicament antidiarrhéique sans avis : la plupart sont contre-indiqués chez le tout-petit.",
-        "Réduire les boissons parce que les selles sont molles : c'est exactement le moment où il en a le plus besoin."
+        "Donner un médicament contre la diarrhée sans avis : demande au pharmacien ou au médecin.",
+        "Réduire les boissons parce que les selles sont molles : c'est le moment où il en a le plus besoin.",
+        "Donner un médicament antidiarrhéique sans avis : la plupart sont contre-indiqués chez le tout-petit."
       ],
-      "consulter_si": "Consulter si : les selles deviennent liquides et très fréquentes, si bébé vomit, refuse de boire, mouille très peu ses couches, présente une bouche sèche, une somnolence anormale, du sang dans les selles, de la fièvre, ou s'il perd du poids → appeler le 15 en cas de signes de déshydratation ; sinon, pédiatre ou médecin traitant sans délai.",
-      "source": "Source : ameli.fr (Assurance Maladie), troubles du transit de l'enfant : que faire et quand consulter."
+      "consulter_si": "Consulter si : la diarrhée est abondante, dure plus de deux jours, s'accompagne d'une forte fièvre, de glaires ou de sang dans les selles, ou de signes de déshydratation (bouche sèche, très peu de couches mouillées, somnolence anormale) → pédiatre ou médecin traitant sans délai ; appeler le 15 en cas de signes de déshydratation importants¹.",
+      "source": "Source : ¹ diarrhée abondante, signes de déshydratation, durée et signes qui font consulter, sante.fr, « Diarrhée et gastro-entérite de l'enfant » (Service public d'information en santé)."
     },
     {
       "categorie": "alim",
       "situation": "L'inconfort du soir / Il se tortille après son biberon",
       "titre": "Le rot, le débit, la position",
-      "explication": "Après le biberon du soir, il se tortille, grogne, se cambre. Le soir est le moment où tout se cumule : la fatigue de la journée, un système digestif encore jeune, et souvent une prise plus rapide parce qu'il est énervé. Or plus un bébé boit vite et agité, plus il avale d'air, et cet air se paie ensuite. Trois réglages suffisent dans la grande majorité des cas, et ils sont entre tes mains : le rot, le débit de la tétine, et la position pendant et après la prise.",
-      "ancrage": "Ce n'est pas le lait qu'on change en premier, c'est la façon dont il le boit. Un lait infantile ne se change pas de sa propre initiative, et cela vaut aussi pour revenir en arrière.",
+      "explication": "Après le biberon du soir, il se tortille, grogne, se cambre. Le soir est le moment où tout se cumule : la fatigue de la journée, un système digestif encore jeune, et souvent une prise plus rapide parce qu'il est énervé. Un bébé qui boit vite et agité avale davantage d'air. Trois réglages suffisent souvent et **ils sont entre tes mains** : le rot, le débit de la tétine, et la position pendant et après la prise.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : les trois réglages",
         "etapes": [
-          "Le rot sans hâte : bébé vertical, dos droit, main à plat entre les omoplates, avec une pause en cours de biberon.",
+          "Le rot sans hâte : bébé vertical, dos droit, main à plat entre les omoplates, avec une pause en cours de biberon et un rot à la fin¹.",
           "Vérifier le débit : une tétine trop rapide fait avaler beaucoup d'air, trop lente elle le fatigue.",
-          "Position redressée : pendant la prise et un moment après, sans le remuer.",
-          "Un environnement calme : un bébé énervé boit vite et avale plus d'air.",
-          "Le laisser s'arrêter quand il a fini : forcer les dernières gorgées casse son signal de satiété."
+          "Position redressée : pendant la prise, puis 20 à 30 minutes droit dans les bras si possible¹.",
+          "Un environnement calme : un bébé énervé boit vite.",
+          "Le laisser s'arrêter quand il a fini : ne pas le forcer à finir son biberon²."
         ]
       },
       "geste_doux": {
@@ -308,19 +315,20 @@
       "pour_aller_plus_loin": [
         "Desserrer ses vêtements : vérifier qu'aucun élastique ne comprime son ventre au moment de la prise.",
         "Décaler le biberon du soir : un peu plus tôt, hors de la fenêtre de fatigue maximale.",
-        "Repérer l'heure du basculement : la même gêne qui passe inaperçue l'après-midi devient insupportable en fin de journée.",
         "Faire valider tout changement de lait : la composition et la dilution engagent sa santé, et le retour en arrière est un changement de plus.",
-        "Alléger la journée avant le soir : sieste de l'après-midi protégée, un peu de sol, et une maison apaisée avant la prise."
+        "Alléger la journée avant le soir : sieste de l'après-midi protégée, un peu de sol, et une maison apaisée avant la prise.",
+        "Repérer l'heure du basculement : la même gêne qui passe inaperçue l'après-midi devient insupportable en fin de journée."
       ],
-      "principe": "L'air avalé pendant une prise se paie toujours après, et c'est le rythme de la tétée qui décide de la quantité. Un inconfort du soir se règle donc pendant le biberon, pas une fois qu'il est fini.",
+      "principe": "L'air avalé pendant une prise se paie toujours après, et c'est le rythme de la prise qui décide de la quantité. Un inconfort du soir se règle donc pendant le biberon, pas une fois qu'il est fini.",
       "erreurs_a_eviter": [
-        "Changer de lait sur conseil d'un proche, d'un vendeur ou d'un forum : l'estomac met une à 2 semaines à se réhabituer, et le transit se dérègle davantage entre-temps.",
-        "Ajouter des céréales ou de la farine dans le biberon sans avis médical : cela modifie la densité de la préparation et n'a rien d'anodin.",
-        "Donner un remède anti-gaz sans avis : la plupart n'ont pas fait la preuve de leur efficacité chez le nourrisson.",
-        "Le laisser boire seul et allongé : le risque de fausse route et d'otite augmente, et le biberon du soir se donne dans les bras, éveillé."
+        "Changer de lait sur conseil d'un proche, d'un vendeur ou d'un forum : cela se décide avec un médecin.",
+        "Ajouter des céréales ou de la farine dans le biberon sans avis médical : cela modifie la préparation et n'a rien d'anodin.",
+        "Donner un remède contre les gaz sans avis : demande au pharmacien ou au médecin.",
+        "Le laisser boire seul et allongé : le biberon du soir se donne dans les bras, éveillé.",
+        "Donner un remède anti-gaz sans avis : la plupart n'ont pas fait la preuve de leur efficacité chez le nourrisson."
       ],
       "consulter_si": "Consulter si : bébé pleure de douleur après chaque prise, refuse de boire, vomit en jet, présente du sang ou de la bile, un ventre dur et tendu, une toux ou une gêne respiratoire pendant les prises, ou si sa courbe de poids casse → pédiatre sans attendre ; le 15 en cas de malaise ou de difficulté à respirer.",
-      "source": "Source : Haute Autorité de Santé, document destiné aux parents sur le reflux du nourrisson et la place des médicaments."
+      "source": "Source : ¹ pauses et rot, droit 20 à 30 minutes après le repas, Haute Autorité de Santé, « Reflux du nourrisson : un médicament est-il nécessaire ? » (document pour les parents, juillet 2024) ; ² ne pas forcer un enfant à finir son biberon, Santé publique France, « Pas à pas, votre enfant mange comme un grand » (mangerbouger.fr)."
     }
   ]
 }

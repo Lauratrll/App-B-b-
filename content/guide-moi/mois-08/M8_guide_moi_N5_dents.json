@@ -12,18 +12,18 @@
       "categorie": "dents",
       "situation": "La deuxième vague de dents / Les incisives du haut",
       "titre": "Le même soulagement, à chaque vague",
-      "explication": "Les deux incisives du bas sont sorties, et celles du haut poussent. Cette nouvelle vague peut remettre la gencive en tension : la salive coule davantage, l'humeur se durcit. Ce qui soulage reste le même : le froid et une pression douce, directement sur la gencive.",
-      "ancrage": "Ce qui soulage vraiment tient en deux mots : le froid et la pression. Chaque percée passe, même quand une nuit difficile donne le sentiment inverse.",
+      "explication": "Les deux incisives du bas sont sorties, et celles du haut poussent. Cette nouvelle vague peut remettre la gencive en tension : la salive coule davantage, l'humeur se durcit. Ce qui soulage reste **le même à chaque vague** : la fraîcheur et une pression douce, directement sur la gencive.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : soulager la gencive",
         "etapes": [
-          "Un anneau de dentition sorti du réfrigérateur : frais, jamais congelé.",
-          "Un linge propre humidifié et frais : à mordiller sous ta surveillance.",
-          "Une pression du doigt propre sur la gencive : quelques secondes, sans forcer, en remontant vers la dent qui pousse.",
-          "Des aliments froids adaptés à son âge : une purée sortie du réfrigérateur soulage pendant qu'il mange.",
-          "Sécher le menton régulièrement : la salive irrite la peau en quelques heures."
+          "Un anneau de dentition réfrigéré : sorti du réfrigérateur¹, jamais du congélateur³.",
+          "Un linge propre et humide : tu frottes doucement sa gencive¹.",
+          "Une pression du doigt propre sur la gencive : sans forcer¹.",
+          "Rien de cru à croquer : fruits et légumes crus risquent de rester coincés dans la gorge¹.",
+          "Sécher le menton régulièrement : la salive irrite la peau.",
+          "Des aliments froids adaptés à son âge : une purée sortie du réfrigérateur soulage pendant qu'il mange."
         ]
       },
       "geste_doux": {
@@ -37,35 +37,35 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Ne donner aucun médicament, même en vente libre, sans avis médical : les doses dépendent du poids.",
-        "Prévoir des journées plus calmes pendant la percée : moins de sorties, plus de contact, un coucher plus tôt.",
+        "Demander au pharmacien avant tout médicament, même en vente libre : les doses dépendent du poids¹.",
+        "Prévoir des journées plus calmes pendant la percée : moins de sorties, plus de contact.",
         "Garder le même rituel de coucher : la stabilité rassure pendant une phase inconfortable."
       ],
-      "principe": "Une gencive douloureuse se calme par ce qu'on lui donne à sentir d'autre : du froid, un appui.",
+      "principe": "Une gencive douloureuse se calme par ce qu'on lui donne à sentir d'autre : du frais, un appui.",
       "erreurs_a_eviter": [
-        "Mettre l'anneau de dentition au congélateur : le froid extrême brûle la gencive.",
-        "Mettre une fièvre, une diarrhée ou des pleurs intenses sur le compte des dents : une autre cause reste à chercher.",
+        "Mettre de l'alcool ou un gel sur sa gencive de ta propre initiative : bébé risque de l'avaler¹, le pharmacien te dira quoi choisir.",
+        "Mettre l'anneau au congélateur : il se met au réfrigérateur, pas au congélateur³.",
+        "Mettre une fièvre, une diarrhée ou des pleurs intenses sur le compte des dents : le lien n'est pas démontré¹, une autre cause reste à chercher.",
         "Multiplier les remèdes en même temps : tu ne sais plus ce qui aide et ce qui gêne."
       ],
       "consulter_si": "Consulter si : bébé refuse de boire, a une gencive qui saigne beaucoup, des plaques blanches dans la bouche, ou une fièvre qui dure → pédiatre ou médecin traitant.",
-      "source": "Source : Santé.fr, « Poussée dentaire »."
+      "source": "Source : ¹ sante.fr, « Poussée dentaire » (Service public d'information en santé) ; ³ ARS Nouvelle-Aquitaine, « Prendre soin des dents de mon enfant 0-3 ans »."
     },
     {
       "categorie": "dents",
       "situation": "Le refus du brossage / Il serre les lèvres",
       "titre": "Apprivoiser avant de frotter",
-      "explication": "Les premières dents sont là, et avec elles la question du brossage. Deux choses sont vraies en même temps. Les dents de lait se carient, et elles se carient d'autant plus vite qu'elles sont poreuses et que le sucre stagne la nuit. Et un bébé de huit mois vit une brosse dans sa bouche comme une intrusion : il serre, il tourne la tête, il pleure. Un brossage obtenu de force marche une fois, puis installe un refus qui peut durer des années.",
-      "ancrage": "Tu n'as rien à réussir ce soir. Un brossage raté n'est pas un soin manqué, et un bébé qui refuse n'est pas un bébé négligé : à cet âge, ce qui s'installe, c'est l'habitude, pas la performance.",
+      "explication": "Les premières dents sont là, et avec elles la question du brossage. Un bébé vit une brosse dans sa bouche comme **une intrusion** : il serre, il tourne la tête, il pleure. Un brossage obtenu de force marche une fois, puis **installe un refus** qui peut durer. Ce qui compte à cet âge, c'est que l'habitude s'installe, pas la performance.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : commencer petit",
         "etapes": [
-          "Lui donner la brosse à mâchouiller d'abord : sans rien attendre de plus pendant plusieurs jours.",
-          "Viser 3 secondes : une dent frottée, c'est déjà un brossage à cet âge.",
-          "Une brosse à petite tête et poils très souples : ou un linge doux enroulé sur ton doigt si la brosse est refusée.",
-          "Une trace de dentifrice fluoré : de la largeur de la brosse, pas davantage, et l'eau seule convient pour commencer.",
-          "T'arrêter dès qu'il se braque : on repropose demain, jamais en maintenant la tête."
+          "Lui donner la brosse à mâchouiller d'abord : sans rien attendre de plus pendant quelques jours.",
+          "Une brosse souple à petite tête : ou un linge doux enroulé sur ton doigt si la brosse est refusée.",
+          "Brosser toi-même, deux fois par jour : c'est à l'adulte de le faire jusqu'à 5 ans¹, avec une trace de dentifrice fluoré de la taille d'un grain de riz².",
+          "T'arrêter dès qu'il se braque : on repropose demain, jamais en maintenant la tête.",
+          "Viser 3 secondes : une dent frottée, c'est déjà un brossage à cet âge."
         ]
       },
       "geste_doux": {
@@ -74,38 +74,36 @@
         "titre": "L'apprivoiser à son rythme",
         "etapes": [
           "Choisir un moment détendu : sur tes genoux, en chantant, pas dans la précipitation du coucher.",
-          "Te brosser les dents devant lui : l'imitation fait plus de la moitié du travail à cet âge.",
+          "Te brosser les dents devant lui : l'imitation fait beaucoup du travail.",
           "Le laisser tenir la brosse et la porter à sa bouche : c'est déjà de l'apprentissage.",
           "Passer un linge humide sur ses dents en jouant : la sensation devient familière sans enjeu.",
           "Renoncer pour ce soir sans en faire une affaire : ce qui n'est pas possible aujourd'hui le sera dans quelques semaines."
         ]
       },
       "pour_aller_plus_loin": [
-        "Connaître les repères sans t'y enfermer : deux fois par jour, une trace de dentifrice fluoré, et le geste fait par l'adulte jusque vers cinq ans",
-        "Préférer peu et serein à rien et conflictuel : une fois par jour tenue vaut mieux que deux fois arrachées.",
-        "Poser tes questions au dentiste : une première visite peut se faire sans problème particulier, juste pour voir."
+        "Préférer peu et serein à rien et conflictuel.",
+        "Poser tes questions au dentiste : une première visite peut se faire juste pour voir."
       ],
       "principe": "Un soin obtenu par la force s'obtient une fois. Un soin apprivoisé s'obtient tous les jours pendant des années.",
       "erreurs_a_eviter": [
         "Forcer l'ouverture de la bouche ou maintenir la tête : le refus se fixe, et il devient plus difficile à lever.",
-        "Mettre une noisette de dentifrice : à cet âge il l'avale, une simple trace suffit.",
+        "Mettre plus qu'une trace de dentifrice : à cet âge, il l'avale².",
         "Culpabiliser d'un brossage oublié : la culpabilité fait renoncer plus sûrement que l'oubli."
       ],
       "consulter_si": "Consulter si : tu observes une tache blanche, brune ou noire sur une dent, une gencive rouge, gonflée ou qui saigne, ou une dent qui bouge → chirurgien-dentiste ou pédiatre.",
-      "source": "Source : Union française pour la santé bucco-dentaire (UFSBD), recommandations sur le fluor et le brossage de l'enfant, 2024."
+      "source": "Source : ¹ brossage deux fois par jour, réalisé par un adulte jusqu'à 5 ans, Union française pour la santé bucco-dentaire (UFSBD), « Fluor » ; ² trace de dentifrice fluoré de la taille d'un grain de riz, UFSBD, fiche conseil patient 0-6 ans."
     },
     {
       "categorie": "dents",
       "situation": "La nuit agitée, la joue rouge / Je pense aux dents",
       "titre": "Regarder avant de conclure",
-      "explication": "Il se réveille, il a la joue rouge, la gencive gonflée : la dent est une explication crédible. Elle devient pourtant l'explication de tout, et c'est là que le problème commence, parce qu'une cause invoquée est une cause qu'on ne cherche plus. Une percée s'accompagne de signes visibles et simultanés : gencive tendue, salivation abondante, besoin de mordre, joue chaude. Sans ces signes, ou au-delà de quelques nuits, ce sont d'autres pistes qui expliquent les réveils à huit mois : un progrès moteur en cours, une fatigue accumulée, ou le pic de l'angoisse de séparation.",
-      "ancrage": "Regarder ce qui se passe vraiment évite de bouleverser un coucher qui fonctionnait.",
+      "explication": "Il se réveille, il a la joue rouge, la gencive gonflée : la dent est une explication crédible. Elle devient pourtant **l'explication de tout**, et c'est là que le problème commence : une cause invoquée est une cause qu'on ne cherche plus. Une percée donne surtout des signes locaux, et le lien avec la fièvre, la diarrhée ou les gros réveils n'est pas démontré¹. À cet âge, d'autres pistes expliquent aussi les réveils : un progrès moteur en cours, une fatigue accumulée, ou l'angoisse de séparation.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : faire la part des choses",
         "etapes": [
-          "Regarder sa gencive à la lumière : tendue et blanchie sur la crête, ou normale.",
+          "Regarder sa gencive à la lumière : gonflée ou normale.",
           "Compter les nuits : si les réveils durent, la piste dentaire s'épuise.",
           "Passer en revue ses acquisitions du moment : se hisser, ramper, se déplacer.",
           "Regarder sa journée : trop peu de sieste, trop de stimulation, un coucher trop tardif.",
@@ -130,27 +128,26 @@
       "principe": "Une explication trop commode empêche de chercher la vraie. Un symptôme qui dure plus longtemps que la cause supposée mérite qu'on reprenne l'observation à zéro.",
       "erreurs_a_eviter": [
         "Mettre tous les réveils sur le compte des dents : la cause réelle continue pendant ce temps.",
-        "Donner un médicament chaque soir pour les dents sans avis : tu masques un signal utile.",
+        "Donner un médicament chaque soir pour les dents sans avis : tu masques un signal utile, demande au pharmacien.",
         "Changer de méthode de sommeil à chaque poussée supposée : il perd ses repères et se réveille davantage."
       ],
       "consulter_si": "Consulter si : bébé a de la fièvre, refuse de boire, vomit, a la diarrhée ou une éruption, ou si les réveils s'accompagnent de pleurs inconsolables → pédiatre ou médecin traitant.",
-      "source": "Source : ameli.fr (Assurance Maladie), poussées dentaires : symptômes, soulagement et quand consulter."
+      "source": "Source : ¹ fièvre et diarrhée non démontrées comme liées à la poussée dentaire, sante.fr, « Poussée dentaire » (Service public d'information en santé)."
     },
     {
       "categorie": "dents",
       "situation": "Le mordillement / Il mordille tout ce qu'il trouve",
       "titre": "Ce qu'il peut mordre sans danger",
-      "explication": "Il mordille les barreaux, tes doigts, le coin du tapis, tout ce qui passe à sa portée. Deux choses se superposent : la bouche reste son principal outil pour connaître un objet, et la pression sur une gencive douloureuse soulage réellement, parce qu'elle diminue la sensation venue de la dent qui pousse. Ce besoin est donc sain. Ce qui pose problème, ce n'est pas qu'il morde, c'est ce qu'il a sous la main, et certains produits vendus pour cet âge sont dangereux.",
-      "ancrage": "Il ne s'agit pas de l'empêcher de mordre, mais de choisir ce qu'il mord. Deux objets sûrs à portée valent mieux que dix interdictions.",
+      "explication": "Il mordille les barreaux, tes doigts, le coin du tapis, tout ce qui passe à sa portée. Deux choses se superposent : **la bouche reste son principal outil** pour connaître un objet, et la pression sur une gencive douloureuse soulage. Ce besoin est donc sain. Ce qui pose problème, ce n'est pas qu'il morde, c'est **ce qu'il a sous la main**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : lui donner quoi mordre",
         "etapes": [
-          "Un anneau de dentition réfrigéré : sorti du réfrigérateur, jamais du congélateur.",
-          "Un gant ou un linge humide et frais : propre, tenu par lui, sous ta surveillance.",
+          "Un anneau de dentition réfrigéré : sorti du réfrigérateur¹, jamais du congélateur³.",
+          "Un linge propre et humide : tenu par lui, sous ta surveillance.",
           "Vérifier l'objet avant de le donner : rien de détachable, aucune ficelle, aucune pièce qui se dévisse.",
-          "Retirer l'objet à mordiller au moment du coucher : rien de tout cela ne reste dans le lit.",
+          "Retirer l'objet à mordiller au moment du coucher : rien ne reste dans le lit⁴.",
           "Proposer plutôt que retirer : lui tendre l'objet autorisé avant d'enlever celui qu'il a pris."
         ]
       },
@@ -160,25 +157,25 @@
         "titre": "Accompagner le besoin",
         "etapes": [
           "Varier les textures : lisse, strié, souple, ferme, chaque sensation l'intéresse différemment.",
-          "Le laisser porter les objets à sa bouche : c'est ainsi qu'il les connaît, pas par le regard.",
+          "Le laisser porter les objets à sa bouche : c'est ainsi qu'il les connaît.",
           "Mettre des mots sur ce qu'il ressent : « ça te gêne dans la bouche, tu as besoin d'appuyer ».",
-          "Sécher son menton souvent : la salive irrite la peau en quelques heures.",
-          "T'arrêter s'il se détourne : il te dit qu'il en a assez."
+          "T'arrêter s'il se détourne : il te dit qu'il en a assez.",
+          "Sécher son menton souvent : la salive irrite la peau en quelques heures."
         ]
       },
       "pour_aller_plus_loin": [
         "Garder deux anneaux en rotation au réfrigérateur : il y en a toujours un de frais quand l'autre sert.",
-        "Ranger les piles boutons en hauteur et fermées : avalées, elles provoquent des lésions graves en quelques heures.",
+        "Ranger les piles boutons hors de portée¹ : en cas d'ingestion, même supposée, appeler le centre antipoison ou le 15 immédiatement².",
         "Dire à la personne qui le garde ce qui est autorisé : les objets sûrs, et ceux qui n'entrent jamais dans sa bouche."
       ],
       "principe": "Un besoin qui insiste ne se supprime pas, il se canalise. On remplace l'objet, on ne retire pas le geste.",
       "erreurs_a_eviter": [
         "Lui laisser mordre ce qui traîne : un objet non prévu pour cela peut se casser dans sa bouche.",
-        "Mettre l'anneau au congélateur : le froid extrême blesse la muqueuse.",
-        "Laisser un objet à mordiller dans le lit pendant le sommeil : tout objet libre dans un lit est un risque d'étouffement."
+        "Lui mettre un collier de dentition, d'ambre ou autre : aucune preuve d'efficacité, et un risque d'étranglement ou d'étouffement avec tout type de collier⁵.",
+        "Laisser un objet à mordiller dans le lit pendant le sommeil : rien ne doit rester dans le lit⁴."
       ],
       "consulter_si": "Consulter si : bébé a avalé un objet ou une pile bouton, même sans symptôme → appeler le 15. Il a de la fièvre, refuse de boire ou respire mal → pédiatre ; le 15 en cas de gêne respiratoire.",
-      "source": "Source : Santé.fr, « Poussée dentaire » ; Santé publique France, prévention des ingestions de piles boutons chez le jeune enfant."
+      "source": "Source : ¹ sante.fr, « Poussée dentaire » (Service public d'information en santé) ; ² sante.fr, « Piles bouton : prévention des risques d'ingestion par les jeunes enfants » (ministère chargé de la santé, 2024) ; ³ ARS Nouvelle-Aquitaine, « Prendre soin des dents de mon enfant 0-3 ans » ; ⁴ sante.fr, « Le sommeil de bébé » (Santé publique France, 1000 premiers jours) ; ⁵ sante.fr, « Les colliers d'ambre soulagent-ils les poussées dentaires des bébés ? »."
     }
   ]
 }

@@ -10,61 +10,20 @@
   "protocoles": [
     {
       "categorie": "pleurs",
-      "situation": "La panique du départ / Il panique dès que je disparais",
-      "titre": "Tenir pendant la crise",
-      "explication": "2 secondes hors de son champ de vision, et c'est une crise entière. Ce qui se passe dans son corps à ce moment-là n'a rien de mesuré : la peur déclenche une réaction physique immédiate, le cœur s'emballe, les pleurs deviennent incontrôlables, et plus rien de ce qui se dit ne l'atteint. Un bébé de 8 mois n'a aucun moyen de faire redescendre cet état tout seul : il lui faut un corps calme à côté du sien.",
-      "ancrage": "Ces cris qui repartent à la moindre porte qui se ferme fatiguent énormément, et beaucoup de parents se demandent à ce stade s'ils ne l'ont pas rendu trop dépendant. Ce n'est pas le cas : pendant la crise, tu n'as rien à corriger, tu as juste à rester.",
-      "action_immediate": {
-        "couleur_fond": "#FCEBEB",
-        "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : annoncer, partir, revenir",
-        "etapes": [
-          "Revenir dans son champ de vision : te voir compte plus que tout ce que tu pourrais dire.",
-          "Le prendre contre toi sans parler beaucoup : ton calme se transmet par le corps avant les mots.",
-          "Une main large et immobile dans son dos : la pression constante fait redescendre plus vite que le bercement.",
-          "Ralentir ta propre respiration : il cale la sienne sur celle de l'adulte qui le porte.",
-          "Attendre que les pleurs s'espacent avant de parler : tant qu'il crie, aucune parole ne lui parvient."
-        ]
-      },
-      "geste_doux": {
-        "couleur_fond": "#E1F5EE",
-        "couleur_texte": "#085041",
-        "titre": "Réflexologie : ancrer la sécurité",
-        "etapes": [],
-        "lien_reflexologie": {
-          "id": "separation",
-          "titre": "Angoisse de séparation"
-        }
-      },
-      "pour_aller_plus_loin": [
-        "Repérer les moments où cela tombe : la panique arrive presque toujours sur un fond de fatigue ou de faim.",
-        "Prévoir les disparitions inévitables : la douche, les toilettes, la cuisine, plutôt que de les repousser toute la journée.",
-        "Compter en semaines : ce pic se situe le plus souvent entre 8 et 10 mois, puis il s'atténue."
-      ],
-      "principe": "Un tout-petit ne se calme pas par le raisonnement, il se calme par le contact d'un corps déjà calme. Ce qui apaise pendant une crise et ce qui la prévient sont deux choses différentes.",
-      "erreurs_a_eviter": [
-        "Le laisser pleurer seul le temps que cela passe : à cet âge il n'a aucun moyen interne de faire retomber la peur.",
-        "T'énerver contre toi-même de ne pas y arriver : la crise dure ce qu'elle dure, et sa durée ne mesure pas ta compétence.",
-        "Penser qu'il fait une scène pour te retenir : à 8 mois, sa panique est une vraie peur, pas un calcul."
-      ],
-      "consulter_si": "Consulter si : bébé ne se calme jamais, même quand tu reviens, ne cherche jamais ton visage ni ta voix, ne réagit pas aux bruits forts, ne babille pas, ou paraît anormalement mou ou éteint → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition."
-    },
-    {
-      "categorie": "pleurs",
       "situation": "Le regard après la chute / Il tombe, puis me cherche",
       "titre": "Ton visage décide s'il a peur",
-      "explication": "Il tombe, il se relève, il te cherche des yeux, et c'est seulement là qu'il se met à pleurer. Ce temps d'arrêt porte un nom : il consulte ton visage pour savoir ce qu'il doit penser de ce qui vient d'arriver. C'est une compétence sociale qui apparaît justement vers 8 mois, et elle vaut pour tout ce qu'il ne sait pas encore évaluer seul : un bruit inconnu, un visage nouveau, une marche ratée. Ton expression lui sert littéralement de mode d'emploi du monde.",
-      "ancrage": "Ce n'est pas de la comédie, c'est une question qu'il te pose avec les yeux. Rester calme n'est pas de l'indifférence : tu lui réponds.",
+      "explication": "Il tombe, se relève, te cherche des yeux, et c'est seulement là qu'il se met à pleurer. Ce temps d'arrêt a un sens : **il lit ton visage** pour savoir ce qu'il doit penser de ce qui vient d'arriver. C'est une compétence sociale toute neuve, qui vaut pour tout ce qu'il ne sait pas encore évaluer seul : un bruit inconnu, un visage nouveau, une marche ratée. **Ton expression lui sert de mode d'emploi** du monde.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : vérifier, puis nommer",
         "etapes": [
           "Garder un visage calme : c'est la première information qu'il reçoit, avant même la douleur.",
-          "Vérifier d'abord : où il s'est cogné, la hauteur de la chute, la façon dont il bouge.",
-          "Le prendre contre toi : sans dramatiser le moment ni le commenter longuement.",
+          "Vérifier d'abord : où il s'est cogné, de quelle hauteur il est tombé, comment il bouge.",
+          "Le prendre contre toi : sans dramatiser, sans commenter longuement.",
           "Nommer ce qui s'est passé : « tu es tombé, tu t'es fait peur, je suis là ».",
-          "Le remettre au sol une fois consolé : s'il repart jouer, c'est le meilleur des signes."
+          "Le reposer au sol une fois consolé : s'il repart jouer, c'est bon signe.",
+          "Le surveiller pendant 48 heures : des changements de comportement peuvent apparaître pendant cette période, et tu en parles à la personne qui le garde³."
         ]
       },
       "geste_doux": {
@@ -74,41 +33,42 @@
         "etapes": [
           "Aller voir l'endroit ensemble : lui montrer la marche, dire « là, tu es tombé ».",
           "Refaire le geste doucement : ta main sous la sienne, il retrouve le mouvement sans la peur.",
-          "Sourire s'il sourit : le calme revient par ton visage.",
-          "Le laisser repartir jouer : son regard qui retourne vers le sol est le signal."
+          "Le laisser repartir jouer : son regard qui retourne vers le sol est le signal.",
+          "Sourire s'il sourit : le calme revient par ton visage."
         ]
       },
       "pour_aller_plus_loin": [
+        "Sécuriser l'endroit de la chute : barrières en haut et en bas des escaliers, meubles fixés au mur, enfant jamais laissé seul en hauteur¹.",
+        "Le laisser retomber sur un sol sûr : tomber fait partie de l'apprentissage du mouvement.",
+        "Ne jamais le laisser seul en hauteur : table à langer, chaise haute, lit des parents, escalier, trotteur ; bloquer l'accès aux fenêtres, balcons et escaliers³.",
+        "Demander le même calme à l'entourage : un seul adulte qui crie brouille le message des autres.",
         "Corriger la zone dans la foulée : ce qui l'a fait tomber se sécurise pendant que c'est frais.",
-        "Le laisser retomber : c'est en tombant qu'il apprend à mettre les mains devant, et ces réflexes-là ne s'enseignent pas.",
-        "Demander le même calme à l'entourage : un seul adulte qui crie annule l'effet de tous les autres.",
-        "Connaître les signes qui font appeler : les relire une fois au calme évite d'avoir à réfléchir dans l'urgence."
+        "Le laisser retomber : c'est en tombant qu'il apprend à mettre les mains devant, et ces réflexes-là ne s'enseignent pas."
       ],
-      "principe": "Vers 8 mois, un enfant décide de ce qu'il ressent en regardant le visage de l'adulte. Cela vaut pour la peur comme pour la confiance : il emprunte l'émotion avant de fabriquer la sienne.",
+      "principe": "Il emprunte ton émotion avant d'en fabriquer une : ton visage calme lui dit que le monde tient.",
       "erreurs_a_eviter": [
         "Sursauter et crier à chaque chute : ta réaction lui apprend à craindre un moment qu'il aurait traversé sans rien.",
         "Dire « ce n'est rien » sans avoir regardé : la réassurance ne remplace pas la vérification, et il sent la différence.",
-        "Le distraire tout de suite pour qu'il oublie : l'émotion non nommée revient au prochain incident.",
-        "Donner un médicament sans avis médical : un antalgique peut masquer un signe qu'on avait besoin de voir."
+        "Donner un antalgique de ta propre initiative : il peut masquer un signe qu'on avait besoin de voir.",
+        "Le distraire tout de suite pour qu'il oublie : l'émotion non nommée revient au prochain incident."
       ],
-      "consulter_si": "Consulter si : après un choc à la tête, bébé perd connaissance même brièvement, vomit, devient anormalement somnolent ou difficile à réveiller, pleure de façon inhabituelle et inconsolable, présente une pâleur, une bosse importante, un saignement, une pupille anormale, ou un comportement qui te surprend → appeler le 15 sans attendre. Après une chute d'une hauteur, table à langer, lit ou escalier : consulter en urgence, même si bébé semble aller bien.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), éviter les accidents domestiques des enfants."
+      "consulter_si": "Consulter si : après un choc à la tête, bébé a perdu connaissance (il ne bouge plus, il est pâle, il ne réagit plus) → l'allonger sur le côté et appeler le 15, sans jamais le secouer³. S'il n'a pas perdu connaissance mais n'est pas comme d'habitude (comportement changé, vomissements répétés, faiblesse, pâleur qui dure, plainte de la tête) → consulter ton médecin. Un bébé qui ne marche pas encore est plus fragile : consulter ton médecin dans tous les cas³. Choc violent ou chute de haut → appeler le 15.",
+      "source": "Source : ¹ barrières d'escalier, meubles fixés, enfant en hauteur jamais seul, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; ³ conduite après un choc à la tête (surveillance 48 heures, réveil complet toutes les 4 heures la nuit, signes qui font consulter, bébé qui ne marche pas encore plus fragile), ARS Normandie, « Mon enfant s'est cogné la tête ? » (d'après le carnet de santé, Direction générale de la santé, août 2024)."
     },
     {
       "categorie": "pleurs",
       "situation": "La colère devant l'interdit / Il hurle si je dis non",
       "titre": "Tenir la limite et accueillir l'émotion",
-      "explication": "Tu dis non, la prise électrique, l'escalier, le four, et il hurle de rage. À 8 mois, il ne comprend pas encore le danger, mais il comprend parfaitement qu'on vient de l'empêcher. Sa colère est entière et sans filtre, parce que la partie de son cerveau qui apprendra à la modérer ne sera pas fonctionnelle avant plusieurs années. Ce qu'il vit est une contrariété immense, sans aucun outil pour la relativiser, et sans intention derrière.",
-      "ancrage": "Dire non à un bébé qui hurle demande du sang-froid, surtout devant les autres. Ta fermeté n'enlève rien à ta douceur.",
+      "explication": "Tu dis non : la prise, l'escalier, le four. Il hurle de rage. À cet âge, il ne comprend pas encore le danger, mais il comprend très bien qu'on vient de l'empêcher. **Sa colère est entière et sans filtre**, parce qu'il n'a pas encore les moyens de la modérer : c'est une contrariété immense, **sans intention derrière**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : les deux gestes",
         "etapes": [
           "Tenir la limite : l'écarter physiquement, calmement, sans négocier.",
-          "Une phrase courte et ferme : « non, c'est dangereux », une fois, sans discours.",
+          "Dire une phrase courte et ferme : « non, c'est dangereux », une fois, sans discours.",
           "Proposer un échange : un autre objet intéressant, tendu dans la seconde.",
-          "Accueillir la colère : « tu es fâché, tu voulais y aller », mettre des mots apaise sans rien céder.",
+          "Accueillir la colère : « tu es fâché, tu voulais y aller », les mots apaisent sans rien céder.",
           "Rester à côté pendant la crise : ta présence calme fait plus que n'importe quelle explication."
         ]
       },
@@ -118,40 +78,40 @@
         "titre": "Désarmer la colère",
         "etapes": [
           "L'emmener ailleurs : une autre pièce, un autre point de vue, sans commentaire.",
-          "Une chanson qui le fait sourire : la même à chaque fois.",
+          "Chanter une chanson qui le fait sourire : la même à chaque fois.",
           "Lui montrer le cache-prise : « ici on ne touche pas », en le laissant regarder."
         ]
       },
       "pour_aller_plus_loin": [
-        "Sécuriser en amont : moins il y a d'interdits à portée, moins il y a de crises, et l'aménagement fait le travail à ta place.",
+        "Sécuriser en amont : cache-prises, barrières d'escalier, produits rangés hors de portée¹, moins il y a d'interdits à portée, moins il y a de crises.",
         "Garder la même règle partout : tous les adultes, tous les jours, sinon il teste laquelle est la vraie.",
         "Réserver le non à ce qui est dangereux : un interdit qui sert dix fois par jour ne veut plus rien dire.",
-        "Prévoir la sortie : décider à l'avance où tu poses bébé et qui tu appelles si tu sens que tu ne tiens plus."
+        "Prévoir la sortie : décider à l'avance où tu poses bébé et qui tu appelles si tu sens que tu ne tiens plus.",
+        "Laisser l'aménagement faire le travail : moins il y a d'interdits à portée, moins il y a de crises."
       ],
       "principe": "Une limite protège l'enfant, l'accueil de sa colère protège la relation. Renoncer à la première le met en danger, renoncer à la seconde lui apprend que ses émotions dérangent.",
       "erreurs_a_eviter": [
         "Céder après la crise pour la faire cesser : il retient que la crise fonctionne, et la suivante sera plus longue.",
-        "Taper sur la main ou hausser le ton : la peur remplace la compréhension, et elle abîme le lien sans rien enseigner."
+        "Taper sur la main ou menacer : la peur remplace la compréhension, et l'autorité parentale s'exerce sans violences physiques ou psychologiques²."
       ],
-      "consulter_si": "Consulter si : les crises deviennent quotidiennes et inconsolables, si bébé se cogne volontairement la tête de façon répétée, s'il se raidit fortement et ne se calme jamais, ou si tu sens ta colère devenir difficile à contenir → pédiatre, PMI, ou Allo Parents Bébé (0 800 00 34 56). Si tu ne tiens plus : poser bébé sur le dos dans son lit, sortir de la pièce, appeler.",
-      "source": "Source : Haute Autorité de Santé, recommandation « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
+      "consulter_si": "Consulter si : les crises deviennent quotidiennes et inconsolables, si bébé se cogne volontairement la tête de façon répétée, s'il se raidit fortement et ne se calme jamais, ou si tu sens ta colère devenir difficile à contenir → pédiatre, PMI, ou Allo Parents Bébé (0 800 00 34 56, gratuit). Si tu ne tiens plus : poser bébé sur le dos dans son lit, sortir de la pièce, appeler.",
+      "source": "Source : ¹ cache-prises, barrières d'escalier, produits ménagers et médicaments rangés hors de portée, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; ² l'autorité parentale s'exerce sans violences physiques ou psychologiques, code civil, article 371-1, loi n° 2019-721 du 10 juillet 2019."
     },
     {
       "categorie": "pleurs",
       "situation": "L'accrochage du coucher / Il ne me lâche pas le soir",
       "titre": "Allonger le rituel, réduire l'aide",
-      "explication": "Le coucher est devenu un déchirement : il s'agrippe, hurle, ne veut pas te lâcher. La coïncidence est mauvaise et elle explique tout : le coucher est la plus longue séparation de la journée, et il tombe en plein pic de l'angoisse de séparation. S'ajoute à cela une journée entière de tension accumulée, qui ressort exactement au moment où le calme se fait. Ce n'est donc pas le sommeil qu'il refuse, c'est le fait de te perdre de vue pour 10 heures.",
-      "ancrage": "Le soir, quand il s'accroche et que tout le monde est à bout, beaucoup de parents voudraient juste pouvoir sortir de la chambre. Ce n'est pas ta présence qui doit se réduire, c'est l'aide, et elle se réduit lentement.",
+      "explication": "Le coucher est devenu un déchirement : il s'agrippe, hurle, ne veut pas te lâcher. C'est **la plus longue séparation de la journée**, et elle tombe au moment où il s'attache le plus fort à toi. S'y ajoute une journée entière de tension accumulée, qui ressort quand le calme se fait. Ce n'est donc pas le sommeil qu'il refuse, c'est **de te perdre de vue pour la nuit**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : allonger le rituel",
         "etapes": [
-          "Allonger le rituel : 15 à 20 minutes calmes, toujours les mêmes.",
+          "Allonger le rituel : un peu plus de temps calme, toujours les mêmes gestes.",
           "Le rendre prévisible : mêmes étapes, même ordre, mêmes mots, c'est la répétition qui rassure.",
-          "Rester présent.e : assis à côté du lit, une main posée si nécessaire.",
+          "Rester près de lui : assis à côté du lit, une main posée si nécessaire.",
           "Nommer le départ : « je sors et je reviens », puis revenir une première fois, vite.",
-          "Répondre s'il pleure : à 8 mois, il appelle, et on vient."
+          "Répondre s'il pleure : il appelle, et on vient."
         ]
       },
       "geste_doux": {
@@ -165,16 +125,17 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Réduire l'aide par paliers : rester allongé, puis assis, puis assis plus loin, un palier par semaine.",
-        "Confier le coucher au co-parent : cela desserre l'exclusivité et donne une soirée à l'autre parent.",
+        "Réduire l'aide par paliers : rester allongé, puis assis, puis assis plus loin, en laissant plusieurs soirs à chaque palier.",
+        "Confier le coucher à l'autre parent : cela desserre l'exclusivité et offre un deuxième repère d'endormissement.",
         "Travailler la permanence le jour : les départs annoncés et les retours nommés servent le soir venu."
       ],
-      "principe": "Le coucher est la séparation la plus longue de la journée, et il arrive quand les réserves de tout le monde sont vides. Ce qui apaise ce moment ne se joue pas dans sa durée, mais dans le fait qu'il soit toujours identique.",
+      "principe": "Le coucher est la séparation la plus longue de la journée, et il arrive quand les réserves de tout le monde sont vides. Ce qui l'apaise, c'est qu'il soit toujours identique.",
       "erreurs_a_eviter": [
-        "Laisser pleurer seul : seul dans le noir, il n'a aucun moyen de se réguler.",
-        "Changer plusieurs choses à la fois dans le rituel : sans repère stable, il recommence à zéro chaque soir."
+        "Le laisser pleurer seul : il a besoin que tu répondes, et c'est justement le moment où il en a le plus besoin.",
+        "Changer plusieurs choses à la fois dans le rituel : sans repère stable, il recommence à zéro chaque soir.",
+        "Laisser pleurer seul : seul dans le noir, il n'a aucun moyen de se réguler."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, s'il est inconsolable, difficile à réveiller, ne prend pas de poids, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin, ou Allo Parents Bébé (0 800 00 34 56)."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, s'il est inconsolable, difficile à réveiller, ne prend pas de poids, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin, ou Allo Parents Bébé (0 800 00 34 56, gratuit)."
     }
   ]
 }

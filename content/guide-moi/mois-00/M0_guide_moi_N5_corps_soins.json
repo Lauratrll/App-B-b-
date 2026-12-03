@@ -12,18 +12,17 @@
       "categorie": "corps",
       "situation": "Le cordon ombilical / Je n'ose pas y toucher",
       "titre": "Le geste quotidien, en trois temps",
-      "explication": "Le cordon sèche, noircit, puis tombe seul, en moyenne en une quinzaine de jours, parfois jusqu'à huit semaines. Il n'y a rien à accélérer et rien à arracher. Le principe du soin tient en deux mots : propre et sec. Quelques gouttes de sang ou une petite croûte au moment de la chute sont fréquentes.",
-      "ancrage": "Tu ne peux pas « rater » un cordon. Nettoyer, sécher, laisser à l'air : cela suffit. Le reste, c'est du temps.",
+      "explication": "Le cordon sèche, noircit, puis tombe seul, en 1 à 8 semaines. Il n'y a rien à accélérer et rien à arracher. Le principe du soin tient en deux mots : propre et sec. Des croûtes de sang peuvent rester autour, il suffit de les nettoyer.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le soin du jour",
         "etapes": [
           "Se laver les mains : soigneusement, avant chaque soin.",
-          "Nettoyer à l'eau et au savon : si besoin, sans frotter, en soulevant délicatement le cordon pour accéder à la base.",
-          "Sécher soigneusement : tamponner avec une compresse propre, un cordon humide sèche mal.",
-          "Fermer la couche sous le cordon : la descendre légèrement sous la taille, pour qu'il ne soit ni plaqué ni frotté.",
-          "Observer la base : rougeur, gonflement, odeur ou écoulement sont les seuls signes à surveiller."
+          "Nettoyer sous le cordon : avec une compresse, en le soulevant doucement, y compris les croûtes de sang. Une fois par jour, et chaque fois qu'il est souillé (selles, urines).",
+          "Sécher soigneusement : un cordon humide sèche mal. Le laisser à l'air libre ou le garder avec une compresse sèche.",
+          "Fermer la couche sous le cordon : la replier sous le nombril, pour qu'il ne soit ni couvert ni frotté.",
+          "Observer la base : rougeur, gonflement, mauvaise odeur ou écoulement sont les seuls signes à surveiller."
         ]
       },
       "geste_doux": {
@@ -31,43 +30,41 @@
         "couleur_texte": "#085041",
         "titre": "Un bain serein",
         "etapes": [
-          "Le bain reste possible : l'interdiction avant la chute du cordon n'a plus cours, à condition de bien sécher ensuite.",
-          "Eau à température du corps : autour de 37 °C, vérifiée au coude ou au thermomètre.",
-          "Bain court : quelques minutes suffisent, la peau du nouveau-né n'aime pas les longs bains.",
-          "Sécher les plis : en tamponnant, particulièrement autour du nombril, du cou et des aisselles.",
-          "Contact et voix : garder une main sur lui pendant tout le bain, la sécurité et l'apaisement passent par là."
+          "Le bain reste possible : bien sécher ensuite le pourtour du cordon.",
+          "Eau à température du corps : autour de 37 °C, vérifiée au thermomètre.",
+          "Bain court, pas tous les jours : la toilette quotidienne n'oblige pas au bain.",
+          "Sécher les plis : en tamponnant, autour du nombril, du cou et des aisselles.",
+          "Ne jamais le lâcher : une main sur lui pendant tout le bain, jamais seul près de l'eau, même un instant."
         ]
       },
       "pour_aller_plus_loin": [
-        "Ne rien appliquer sans avis : la désinfection n'est pas obligatoire, ni poudre, ni pansement.",
+        "Ne rien appliquer d'office : l'antiseptique n'est pas systématique, il est réservé aux rares situations où l'on te le demande.",
         "Habiller large : un body qui ne serre pas la zone du nombril limite les frottements.",
-        "Poursuivre après la chute : continuer à nettoyer et à sécher jusqu'à la cicatrisation complète."
+        "Poursuivre après la chute : continuer à nettoyer et à sécher jusqu'à la cicatrisation complète, sans écoulement."
       ],
       "principe": "Propre et sec : le cordon n'a besoin de rien d'autre, et il tombe seul.",
       "erreurs_a_eviter": [
         "Tirer sur le cordon ou le décoller pour « aider » : il se détache seul.",
-        "Le plaquer sous la couche ou sous un pansement : l'humidité retarde la chute.",
-        "S'inquiéter d'une odeur de séchage ou de quelques gouttes de sang à la chute : c'est banal."
+        "Le couvrir sous la couche ou sous un pansement : l'humidité l'empêche de sécher et de se détacher."
       ],
       "consulter_si": "Consulter si : le cordon saigne régulièrement, ne sèche pas, sent mauvais, si la peau autour du nombril est rouge, chaude ou gonflée, si bébé a de la fièvre, ou si le cordon n'est pas tombé à deux mois → pédiatre, sage-femme ou PMI.",
-      "source": "Source : mpedia.fr (Association française de pédiatrie ambulatoire), « Soin du cordon ombilical après la naissance », 20 janvier 2022, relayé par Santé.fr."
+      "source": "Source : soin du cordon ombilical après la naissance, mpedia.fr (AFPA), relayé par sante.fr (2022) ; soins de cordon sans antiseptique systématique et fréquence des soins, La Revue du Praticien ; couche repliée sous le nombril et séchage après le bain, INSPQ (Québec) ; bain et sécurité, HealthLink BC."
     },
     {
       "categorie": "corps",
       "situation": "La peau du nouveau-né / Il pèle, il a des boutons",
       "titre": "L'adaptation à l'air libre",
-      "explication": "La peau de ton bébé sort de neuf mois dans le liquide amniotique. Elle s'adapte à l'air libre : elle pèle, elle sèche, elle rougit, elle se couvre parfois de petits boutons qui apparaissent et disparaissent en quelques jours. Ces phénomènes sont très fréquents et transitoires. La règle est le minimalisme : moins on applique de produits sur une peau immature, mieux elle s'équilibre. Ce qui mérite un avis n'est pas un bouton isolé, mais une éruption qui s'étend, des vésicules, une peau qui suinte, ou de la fièvre associée.",
-      "ancrage": "Une peau qui pèle n'est pas une peau abîmée : c'est une peau qui s'adapte. Tu n'as pas besoin de la « traiter », seulement de la respecter.",
+      "explication": "La peau de ton bébé sort de neuf mois dans le liquide amniotique. Elle s'adapte à l'air libre : elle pèle, elle rougit, elle se couvre parfois de petits boutons qui apparaissent et disparaissent. La peau qui pèle est fréquente dans les premiers jours, et ces particularités sont courantes : elles n'ont généralement pas besoin d'être traitées. Ce qui mérite un avis, ce n'est pas un bouton isolé, mais une éruption qui s'étend, des vésicules, une peau qui suinte, ou de la fièvre associée.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le minimum efficace",
         "etapes": [
-          "Toilette courte : eau tiède, savon doux sans parfum, une fois par jour ou tous les deux jours suffit.",
+          "Toilette courte : eau tiède, un peu de savon doux non parfumé. Le bain n'est pas nécessaire chaque jour.",
           "Sécher en tamponnant : sans frotter, en insistant sur les plis du cou, des aisselles et de l'aine.",
-          "Hydrater si la peau tire : une crème émolliente simple, sans parfum, sur les zones sèches uniquement.",
+          "Si la peau tire vraiment : demander au pharmacien ou au médecin ce qui convient à son âge, plutôt que d'essayer des produits.",
           "Laisser les boutons tranquilles : ne pas percer, gratter ni appliquer de produit dessus.",
-          "Habiller en coton : des matières douces, sans étiquette, ni trop chaudes."
+          "Habiller doux et léger : des vêtements souples, pas trop chauds."
         ]
       },
       "geste_doux": {
@@ -75,44 +72,40 @@
         "couleur_texte": "#085041",
         "titre": "Le temps du contact peau à peau",
         "etapes": [
-          "Après le bain : garder bébé nu contre ton torse, sous une couverture, quelques minutes.",
-          "Un temps de calme : lumière douce, voix basse, sans écran ni musique forte.",
-          "Rythme lent : ta respiration ralentie, ta voix basse. Le contact fait tout le travail.",
-          "Habillage sans hâte : gestes doux, membres soutenus, sans tirer sur les bras.",
-          "S'arrêter s'il se crispe : le peau à peau doit rester un plaisir pour vous deux."
+          "Après le bain, le sécher : en tamponnant, puis le garder nu contre ton torse, sous une couverture, visage dégagé, toi bien éveillé(e).",
+          "Un temps de calme : lumière douce, voix basse, sans écran.",
+          "Habillage sans hâte : gestes doux, membres soutenus, sans tirer sur les bras."
         ]
       },
       "pour_aller_plus_loin": [
-        "Éviter les produits parfumés : lingettes, huiles, laits parfumés, poudres, plus la liste d'ingrédients est courte, mieux c'est.",
-        "Utiliser des huiles essentielles : contre-indiquées chez le nourrisson, y compris en diffusion.",
-        "Protéger du soleil par l'ombre et le vêtement : avant six mois, on ne l'expose pas, la crème solaire ne remplace pas l'ombre.",
-        "Observer l'évolution : la desquamation des premières semaines s'atténue seule ; il n'y a rien à accélérer."
+        "Éviter les produits parfumés et les poudres : lingettes, huiles, laits parfumés. Les poudres peuvent être inhalées.",
+        "Observer l'évolution : la desquamation des premières semaines s'atténue seule."
       ],
-      "principe": "La peau du nouveau-né s'équilibre toute seule. Moins de produits, des toilettes courtes, un peu d'observation : c'est tout ce qu'il y a à faire, et c'est ce qui marche le mieux.",
+      "principe": "On observe et on garde une toilette simple : ces particularités passent le plus souvent sans traitement.",
       "erreurs_a_eviter": [
-        "Multiplier les crèmes et les produits « spécial bébé » : ils fragilisent une barrière cutanée immature.",
+        "Utiliser des huiles essentielles : à ne pas utiliser chez un nourrisson. L'Anses les déconseille aux enfants.",
+        "Multiplier les produits sur sa peau : cela multiplie aussi les risques d'irritation.",
         "Percer ou gratter les petits boutons : risque d'infection, sans aucun bénéfice.",
-        "Donner un bain long et chaud tous les jours : cela dessèche davantage la peau."
+        "Donner un bain long et chaud tous les jours : le savon et l'eau chaude contribuent à assécher la peau."
       ],
       "consulter_si": "Consulter si : l'éruption s'étend vite, avec fièvre, vésicules, pus ou peau qui suinte, ou si bébé paraît anormalement mou ou refuse de boire → pédiatre sans délai. Taches qui ne s'effacent pas à la pression avec fièvre → le 15.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment changer un nourrisson et faire sa toilette."
+      "source": "Source : soins de la peau du nouveau-né, Société canadienne de pédiatrie ; desquamation, acné du nouveau-né, AboutKidsHealth et 811 Nouvelle-Écosse ; bains et savon, INSPQ (Québec) ; toilette, ameli.fr ; huiles essentielles déconseillées aux enfants, Anses."
     },
     {
       "categorie": "corps",
       "situation": "Le portage / Je ne sais pas si je le tiens bien",
-      "titre": "La position physiologique, point par point",
-      "explication": "Porter un nouveau-né n'est pas seulement pratique : c'est ce qui l'apaise le plus efficacement. Mais le portage a des règles de sécurité, et elles ne sont pas négociables. Un nouveau-né n'a pas le contrôle de sa tête ni de ses voies aériennes : mal installé, menton collé au torse, il peut se retrouver en difficulté respiratoire sans émettre le moindre bruit. La position physiologique, dos rond, jambes repliées, tête soutenue, visage dégagé, est à la fois la plus sûre et la plus confortable pour lui.",
-      "ancrage": "Le portage est le geste le plus apaisant dont tu disposes. Il demande une seule chose en retour : une vérification systématique du visage et du menton, à chaque installation.",
+      "titre": "Cinq vérifications avant de marcher",
+      "explication": "Porter un nouveau-né, c'est garder un contact physique avec lui, et ça l'apaise souvent. Quelques vérifications font tout : un nouveau-né n'a pas encore le contrôle de sa tête, et si son menton repose sur sa poitrine, il a plus de mal à respirer, comme si l'on buvait avec une paille pincée. Le risque est plus élevé chez les bébés de moins de 4 mois et chez les prématurés.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : vérifier avant de marcher",
         "etapes": [
-          "Visage dégagé : toujours visible, jamais couvert par un tissu, jamais collé contre ton corps.",
-          "Menton décollé : au moins la largeur d'un doigt entre son menton et son torse, c'est la règle vitale.",
-          "Assez haut pour l'embrasser : sa tête à hauteur de tes lèvres, pas au niveau de ton ventre.",
-          "Dos rond, jambes repliées : les genoux plus hauts que les fesses, en position accroupie.",
-          "Tête soutenue : par le tissu ou ta main, sans que la nuque ne parte en arrière."
+          "Menton relevé : son menton ne repose pas sur sa poitrine.",
+          "Visage visible en tout temps : il ne touche ni le tissu, ni ton corps, ni tes vêtements.",
+          "Dos soutenu : poitrine et ventre collés contre toi, dos dans une position naturelle, jambes non repliées contre son ventre.",
+          "À portée de câlins : assez haut pour embrasser le sommet de sa tête en penchant la tienne.",
+          "Bien ajusté : à la verticale, serré assez pour soutenir son dos. Vérifier souvent sa respiration et sa température."
         ]
       },
       "geste_doux": {
@@ -120,44 +113,42 @@
         "couleur_texte": "#085041",
         "titre": "Le portage qui apaise",
         "etapes": [
-          "Peau à peau en portage : bébé en couche contre ton torse nu, sous un vêtement ample, visage toujours dégagé.",
-          "Marche lente et régulière : le rythme constant est ce qui apaise le plus son système nerveux.",
-          "Une main sur son dos : posée, immobile, pendant la marche.",
-          "Ta voix en fond : parler ou fredonner tout bas pendant le portage.",
-          "Vérifier régulièrement : un coup d'œil au visage et au menton, la position bouge avec la marche."
+          "Marcher lentement : d'un pas régulier, sans à-coups.",
+          "Une main sur son dos : posée, immobile.",
+          "Ta voix en fond : parler ou fredonner tout bas."
         ]
       },
       "pour_aller_plus_loin": [
-        "Choisir un moyen adapté : écharpe de portage ou porte-bébé physiologique conçu pour les nouveau-nés, les modèles qui laissent les jambes pendre ne conviennent pas.",
-        "Se faire aider une première fois : une monitrice de portage, une sage-femme ou la PMI peuvent vérifier ton installation.",
-        "Éviter les gestes à risque pendant le portage : cuisiner près d'une source de chaleur, boire chaud, se pencher en avant sans soutenir bébé.",
-        "Alterner les porteurs : le portage n'est pas réservé au parent qui allaite, chacun peut porter."
+        "Choisir un porte-bébé adapté à son âge et à son poids : selon les recommandations du fabricant. Pour un bébé de moins de 4 mois ou né prématuré, demander d'abord l'avis du médecin.",
+        "Se faire aider une première fois : les professionnels de PMI accompagnent gratuitement pour apprendre à porter, avec l'outil de ton choix.",
+        "Ne pas porter pendant certaines activités : course, vélo, cuisine, ou en mangeant ou buvant chaud.",
+        "Alterner les porteurs : chaque parent peut porter, ce qui rend le contact accessible aux deux."
       ],
-      "principe": "Un portage sûr tient en deux vérifications : visage dégagé, menton décollé. Le reste, confort, apaisement, lien, en découle naturellement.",
+      "principe": "Un portage sûr tient à peu de chose : visage visible, menton relevé, dos soutenu. Le confort et le lien en découlent.",
       "erreurs_a_eviter": [
-        "Porter bébé menton collé au torse ou visage enfoui dans le tissu : c'est le risque principal du portage, et il est silencieux.",
-        "S'endormir avec bébé dans l'écharpe, assis sur un canapé : risque grave d'enfouissement.",
-        "Vérifier une seule fois au départ : la position bouge avec la marche."
+        "Le laisser dormir dans le porte-bébé : sa tête peut tomber en avant et bloquer ses voies respiratoires. S'il s'endort, le coucher dans son lit.",
+        "Relever ton manteau sur son visage : cela peut provoquer un excès de chaleur ou la suffocation.",
+        "Ne vérifier qu'une fois au départ : la position peut bouger pendant la marche."
       ],
-      "consulter_si": "Consulter si : bébé change de couleur, respire bruyamment, se cambre ou paraît en difficulté dans le porte-bébé → appeler le 15. En cas de doute sur ton installation : une sage-femme, la PMI ou une monitrice de portage peut la vérifier."
+      "consulter_si": "Consulter si : bébé change de couleur, respire bruyamment, se cambre ou paraît en difficulté dans le porte-bébé → appeler le 15. En cas de doute sur ton installation : une sage-femme, la PMI ou une monitrice de portage peut la vérifier.",
+      "source": "Source : sécurité des porte-bébés (5 principes clés pour les jeunes bébés), Santé Canada ; portage en position verticale, visage dégagé, Ville de Paris (conseils pour la santé des enfants) ; accompagnement gratuit en PMI, Département de la Gironde."
     },
     {
       "categorie": "corps",
       "situation": "Le nez bouché / Il respire bruyamment",
       "titre": "Le lavage de nez, bref et prévisible",
-      "explication": "Ton bébé respire surtout par le nez pendant les premières semaines : un nez encombré le gêne pour téter, pour dormir, pour respirer tranquillement. Il grogne, siffle, semble « pris ». Chez le nouveau-né, un nez bruyant est très souvent lié à des sécrétions dans un nez minuscule, pas à une maladie. Le geste utile est le lavage de nez au sérum physiologique : c'est un geste d'hygiène, simple, à faire avant les prises et avant le coucher.",
-      "ancrage": "Un nez bruyant n'est pas forcément un bébé en difficulté. Ce que tu regardes, ce n'est pas le bruit : c'est la façon dont il respire, et dont il boit.",
+      "explication": "Ton bébé respire essentiellement par le nez : un nez encombré le gêne pour téter, pour dormir, pour respirer tranquillement. Il grogne, siffle, semble « pris ». Le geste de base : un sérum physiologique dans chaque narine, plusieurs fois par jour, notamment avant les repas.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le lavage de nez",
         "etapes": [
-          "Installer bébé sur le côté : allongé, tête tournée sur le côté pour éviter la fausse route ; fais-toi aider pour le maintenir si besoin.",
-          "Placer l'embout doucement : à l'entrée de la narine du haut, sans précipitation.",
-          "Appuyer sur la dosette : le sérum entre dans la narine et ressort souvent par l'autre avec les sécrétions.",
-          "Attendre : que bébé ait dégluti et que les sécrétions se soient bien écoulées.",
-          "Essuyer son nez : avec un mouchoir jetable, puis garder bébé quelques instants vertical contre toi.",
-          "Selon son nez : s'il reste bouché, recommence de l'autre côté, bébé couché sur l'autre côté, avec une autre dosette ; s'il est dégagé, change de narine au prochain lavage."
+          "Se laver les mains : et préparer les dosettes de sérum physiologique.",
+          "Allonger bébé : sur le dos ou sur le côté, la tête maintenue sur le côté pour éviter la fausse route. Fais-toi aider si besoin.",
+          "Placer doucement l'embout : à l'entrée de la narine du haut.",
+          "Appuyer sur la dosette : en fermant la bouche de bébé, le sérum ressort par l'autre narine avec les sécrétions.",
+          "Attendre : qu'il ait dégluti, puis essuyer son nez avec un mouchoir jetable.",
+          "Faire l'autre narine : avec une autre dosette, en couchant bébé sur l'autre côté, la tête tournée de l'autre côté."
         ]
       },
       "geste_doux": {
@@ -165,43 +156,36 @@
         "couleur_texte": "#085041",
         "titre": "Respirer plus librement",
         "etapes": [
-          "Avant les prises et le coucher : un lavage juste avant le sein, le biberon ou la nuit lui permet de respirer sans lâcher.",
-          "Hydrater l'air : une pièce entre 18 et 20 °C, pas surchauffée, aérée chaque jour.",
-          "Position verticale : le garder contre toi quelques minutes après le lavage.",
-          "Aucun produit dans le nez : ni huile, ni pommade, ni spray décongestionnant chez un nourrisson.",
-          "Selon la gêne : de 4 à 6 fois par jour, voire plus si son nez est très encombré."
+          "Avant les prises : un lavage juste avant le sein ou le biberon l'aide à respirer sans lâcher.",
+          "Une pièce entre 18 et 20 °C : pas surchauffée, aérée chaque jour."
         ]
       },
       "pour_aller_plus_loin": [
-        "Utiliser des dosettes de sérum physiologique à usage unique : jetées après chaque narine, jamais réutilisées.",
-        "Vérifier les prises : un bébé qui lâche le sein ou le biberon pour respirer et qui boit moins doit être vu.",
-        "Éviter la fumée : le tabagisme dans l'environnement aggrave l'encombrement et les risques respiratoires.",
-        "Pas d'eau du robinet ni d'eau minérale : elles ne sont pas assez salées et peuvent contenir des germes."
+        "Dosettes à usage unique : une dosette par narine, jamais réutilisée.",
+        "Sérum physiologique ou solution de lavage : ce sont les produits prévus pour le nez du nourrisson.",
+        "Ne pas fumer près de lui : fumer en présence d'un bébé ou dans son lieu de vie est très dangereux pour sa santé."
       ],
-      "principe": "Le lavage de nez est un geste d'hygiène, pas un traitement. Il soulage le confort et facilite les prises, mais c'est la qualité de la respiration, jamais le bruit, qui décide d'un appel au médecin.",
+      "principe": "Ce geste d'hygiène n'est pas un traitement : ce n'est pas le bruit, mais la façon dont il respire et dont il boit, qui décide d'un appel au médecin.",
       "erreurs_a_eviter": [
-        "Utiliser trop souvent le mouche-bébé : il peut être irritant, et il débouche moins bien le nez que le lavage.",
-        "Introduire un coton-tige ou un objet dans le nez : il peut blesser la muqueuse.",
-        "Donner un sirop ou un décongestionnant : contre-indiqués chez le nourrisson."
+        "Mettre de l'huile, une pommade ou un spray décongestionnant dans son nez : les vasoconstricteurs nasaux sont contre-indiqués chez l'enfant, bien avant 15 ans.",
+        "Introduire un coton-tige ou un objet dans le nez : il peut blesser la muqueuse."
       ],
       "consulter_si": "Consulter si : bébé respire vite, siffle, creuse entre les côtes ou bat des ailes du nez, change de couleur, boit beaucoup moins, ou a de la fièvre avant trois mois → appeler le 15 en cas de gêne respiratoire, sinon le pédiatre sans délai.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment pratiquer un lavage de nez chez un enfant ; rhinopharyngite de l'enfant : que faire et quand consulter ?"
+      "source": "Source : lavage de nez du nourrisson, Haute Autorité de Santé (fiche parents) et ameli.fr (Assurance Maladie) ; rhinopharyngite de l'enfant, sante.fr ; avant les repas, CHUV ; vasoconstricteurs, ANSM ; fumer près d'un bébé, Ville de Paris."
     },
     {
       "categorie": "corps",
       "situation": "Le retour à la maison / Né avant terme, j'ai peur",
       "titre": "Les premières semaines d'un bébé prématuré",
-      "explication": "Rentrer à la maison après un séjour en néonatalogie est un moment mêlé : soulagement et vertige à la fois. Ton bébé n'est pas fragile comme du verre, mais il a besoin d'un environnement calme, de beaucoup de sommeil et de beaucoup de contact. Un repère structure tout le reste : l'âge corrigé. Ses acquisitions se lisent à l'âge qu'il aurait s'il était né à terme, pas à sa date de naissance. Le comparer aux autres bébés de son âge civil n'a aucun sens et fabrique une inquiétude inutile. Chaque enfant avance à son rythme, et lui plus encore.",
-      "ancrage": "Tu rentres avec un bébé, pas avec un dossier médical. Ton rôle n'est pas de le surveiller comme un appareil : c'est de le porter, de le nourrir, et de t'appuyer sur l'équipe qui le suit.",
+      "explication": "Rentrer à la maison après un séjour en néonatalogie est un moment mêlé : soulagement et vertige à la fois. Un repère structure beaucoup de choses : l'âge corrigé, l'âge réel diminué des mois de prématurité. C'est le bon point de repère pour considérer ses capacités et suivre son développement. Chaque enfant avance à son rythme, et lui plus encore.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : les premiers jours à la maison",
         "etapes": [
-          "Compter en âge corrigé : c'est le repère à utiliser pour le sommeil, l'éveil et les acquisitions.",
-          "Peau à peau largement : le contact prolongé est ce qui soutient le mieux sa régulation et son lien avec toi.",
-          "Protéger le calme : peu de visites, peu de bruit, lumière basse. Son seuil de saturation est plus bas.",
-          "Respecter le sommeil : ne pas le réveiller pour les visites, et le laisser dormir de longues plages.",
+          "Compter en âge corrigé : c'est le repère pour son développement. Les vaccins se font à l'âge réel, dès 2 mois.",
+          "Peau à peau : ton contact l'apaise et le réchauffe.",
+          "Limiter les visites : un bébé né prématuré n'a pas toutes ses défenses immunitaires, il est plus exposé aux infections.",
           "Suivre les consignes de sortie : rythme des prises, compléments éventuels, rendez-vous de suivi, sans improviser."
         ]
       },
@@ -210,27 +194,24 @@
         "couleur_texte": "#085041",
         "titre": "Le contact qui régule",
         "etapes": [
-          "Peau à peau quotidien : bébé en couche contre ton torse nu, sous une couverture, visage dégagé.",
-          "Enveloppement des mains : tes paumes posées, immobiles, sur sa tête et son siège, un contact contenant plutôt que mobile.",
-          "Rythme lent : ta respiration ralentie, sans parole, sans mouvement.",
-          "Un seul adulte à la fois : le nombre de bras et de voix compte davantage encore chez lui.",
-          "S'arrêter dès qu'il détourne le regard : c'est son signal de saturation, on réduit, on ne compense pas."
+          "Peau à peau : bébé en couche contre ton torse nu, sous une couverture, visage dégagé, toi bien éveillé(e).",
+          "Une main posée sur lui : calme et immobile.",
+          "Ta voix, basse et régulière : pour l'accompagner."
         ]
       },
       "pour_aller_plus_loin": [
-        "S'appuyer sur le réseau de suivi : les enfants nés prématurément bénéficient d'un suivi spécialisé. Ces rendez-vous sont là pour porter tes questions.",
+        "S'appuyer sur le suivi spécialisé : les enfants nés prématurément bénéficient d'un suivi spécifique les premières années. Ces rendez-vous sont là pour porter tes questions.",
         "Se protéger des comparaisons : à la crèche, en famille, sur les réseaux, un seul repère compte pour lui.",
-        "Accueillir ce que tu ressens : l'anxiété, l'hypervigilance, les images du service sont fréquentes après une hospitalisation ; en parler à la PMI, à la sage-femme ou à un psychologue périnatal est légitime.",
-        "Doser les stimulations : ce dont il a le plus besoin, c'est de calme, de sommeil et de contact, pas d'activités d'éveil supplémentaires."
+        "Accueillir ce que tu ressens : l'inquiétude, la fatigue et la culpabilité sont normales après une naissance avant terme. En parler à la PMI, à la sage-femme ou à un psychologue périnatal est légitime.",
+        "Porte-bébé : le risque est plus élevé chez les prématurés, en parler au médecin avant de l'utiliser."
       ],
-      "principe": "L'âge corrigé est la boussole des premiers mois. Ce dont ton bébé a le plus besoin n'est pas d'un programme de stimulation, mais de contact, de sommeil et d'un environnement calme.",
+      "principe": "L'âge corrigé est la boussole de son développement, l'âge réel celle des vaccins : l'équipe qui le suit te dit le reste.",
       "erreurs_a_eviter": [
         "Comparer ses acquisitions à celles d'un bébé né à terme du même âge civil : la référence est l'âge corrigé.",
-        "Ajouter des exercices ou des programmes d'éveil de sa propre initiative : le suivi spécialisé indique ce qui est utile.",
-        "Garder l'anxiété pour soi : l'après-néonatalogie se traverse mieux accompagné."
+        "Ajouter des exercices ou des programmes d'éveil de sa propre initiative : le suivi spécialisé indique ce qui est utile."
       ],
       "consulter_si": "Consulter si : bébé a une gêne à respirer ou des pauses respiratoires, ne prend pas de poids, boit mal ou est difficile à réveiller, ou a de la fièvre → appeler le 15 en cas de trouble respiratoire, sinon l'équipe qui le suit. Pour ton propre vécu : PMI, sage-femme, psychologue périnatal.",
-      "source": "Source : mpedia.fr (Association Française de Pédiatrie Ambulatoire), prématurité, âge corrigé et suivi du développement."
+      "source": "Source : âge corrigé et suivi d'un prématuré, La Revue du Praticien ; âge corrigé et émotions des parents, INSPQ (Québec) ; prématurés et défenses immunitaires, sante.fr (mpedia, AFPA) ; peau à peau, sante.fr (mpedia, AFPA) ; porte-bébé et prématurés, Santé Canada."
     }
   ]
 }

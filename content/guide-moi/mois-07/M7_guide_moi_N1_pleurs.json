@@ -12,18 +12,16 @@
       "categorie": "pleurs",
       "situation": "La rage de l'immobile / Il veut avancer et ne peut pas",
       "titre": "Soutenir l'effort sans le supprimer",
-      "explication": "Il voit l'objet, il tend le bras, il pousse sur ses jambes, et il ne bouge pas. Ou il recule. La rage est immédiate et totale. À 7 mois, l'intention de se déplacer est bien installée, mais la coordination ne suit pas encore. Cette frustration est le moteur même de l'apprentissage : c'est en ratant qu'il ajuste.",
-      "ancrage": "Le voir s'acharner donne envie d'intervenir. Rester à côté sans faire à sa place, c'est déjà l'aider.",
+      "explication": "Il voit l'objet, il tend le bras, il pousse sur ses jambes, et il ne bouge pas. Ou il recule. La rage est immédiate et totale. À 7 mois, **l'intention d'aller quelque part est bien installée**, mais **la coordination ne suit pas encore**. Cette frustration est le moteur de l'apprentissage : c'est en ratant qu'il ajuste.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : ajuster, pas résoudre",
+        "titre": "Action immédiate : rester dans l'effort",
         "etapes": [
-          "Rapprocher de quelques centimètres : juste assez pour que l'effort redevienne possible.",
           "Nommer ce qu'il vit : « tu veux y aller et ton corps ne suit pas, c'est rageant ».",
-          "Ne pas donner l'objet : cela met fin à l'apprentissage et à la satisfaction.",
-          "Rester à côté, calme : ta présence tranquille l'aide à tenir l'effort.",
-          "Le libérer avant l'effondrement : quand la rage devient détresse, on change d'activité."
+          "Te mettre à son niveau : allongée au sol, face à lui, ton visage devient le but.",
+          "Varier la distance : un coup à portée, un coup un peu plus loin, pour que l'effort reste possible sans être gagné d'avance.",
+          "Le libérer avant l'effondrement : quand la rage devient détresse, tu changes de jeu ou de position."
         ]
       },
       "geste_doux": {
@@ -37,18 +35,17 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Aménager le sol : un tapis ferme, dégagé, avec deux ou trois objets à bonne distance.",
-        "Limiter l'immobilisation : pas plus d'une heure d'affilée en transat, poussette, coque ou siège.",
-        "Doser les sessions : quelques minutes suffisent, car la fatigue transforme l'effort en détresse.",
-        "Ne jamais l'installer dans une position qu'il n'atteint pas seul."
+        "Aménager le sol : un tapis ferme et dégagé, deux ou trois objets seulement.",
+        "Doser les sessions : quelques minutes suffisent, la fatigue transforme l'effort en détresse.",
+        "Limiter l'immobilisation : pas plus d'une heure d'affilée assis ou allongé hors sommeil, poussette comprise¹."
       ],
-      "principe": "Faire à sa place supprime l'apprentissage.",
+      "principe": "Faire à sa place supprime l'apprentissage. Rester à côté sans faire, c'est déjà l'aider.",
       "erreurs_a_eviter": [
         "Mettre l'objet dans sa main dès qu'il s'énerve : il n'apprend plus à l'atteindre lui-même.",
         "Retirer tous les objets pour lui éviter la frustration : sans effort possible, il n'y a plus rien à apprendre."
       ],
-      "consulter_si": "Consulter si : bébé ne se déplace d'aucune façon vers dix mois, ne se retourne pas, ne tend jamais la main vers un objet, paraît anormalement mou ou raide, s'il perd une compétence acquise, ou si tu observes une asymétrie entre les deux côtés du corps → pédiatre ou PMI, qui orientera si nécessaire vers un kinésithérapeute pédiatrique ou un psychomotricien.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), l'activité physique du tout-petit et les étapes du développement de bébé."
+      "consulter_si": "Consulter si : bébé ne se déplace d'aucune façon vers 10 mois, ne se retourne pas, ne tend jamais la main vers un objet, paraît anormalement mou ou raide, perd une compétence acquise, ou présente une asymétrie entre les deux côtés du corps → pédiatre ou PMI, qui orientera si nécessaire vers un kinésithérapeute pédiatrique ou un psychomotricien.",
+      "source": "Source : ¹ pas plus d'une heure d'affilée assis ou allongé hors sommeil, poussette citée, sante.fr, « Les recommandations pour les enfants jusqu'à 5 ans » (Santé publique France, mangerbouger.fr)."
     },
     {
       "categorie": "pleurs",
@@ -96,14 +93,13 @@
       "categorie": "pleurs",
       "situation": "L'objet retiré / Il hurle quand on le lui reprend",
       "titre": "Proposer l'échange plutôt que l'arrachage",
-      "explication": "Tu lui retires la télécommande, un câble, un objet dangereux, et il hurle de rage. C'est son premier heurt frontal entre son désir et un interdit, et il n'a aucun outil pour le gérer. Arracher l'objet déclenche une crise maximale ; expliquer ne sert à rien à cet âge. Son attention se déplace bien plus facilement qu'elle ne se raisonne.",
-      "ancrage": "Reprendre un objet à un bébé qui hurle donne l'impression d'être dure. Tu protèges, tu n'es pas méchante.",
+      "explication": "Tu lui retires la télécommande, un câble, un objet dangereux, et il hurle de rage. C'est son premier heurt entre **son désir** et **un interdit**, et il n'a aucun outil pour le gérer. Arracher l'objet déclenche une crise maximale ; expliquer ne sert à rien à cet âge. **Son attention se déplace bien plus facilement qu'elle ne se raisonne**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : l'échange",
         "etapes": [
-          "Tendre l'échange avant de retirer : un autre objet intéressant, présenté à la main.",
+          "Tendre un autre objet avant de retirer : intéressant, présenté à la main.",
           "Retirer calmement : sans arracher, sans hausser le ton.",
           "Poser la limite en une phrase : « ça, ce n'est pas pour toi », courte, ferme, sans colère.",
           "Nommer sa colère : « tu es fâché, tu voulais le garder », la validation apaise.",
@@ -115,42 +111,38 @@
         "couleur_texte": "#085041",
         "titre": "Un jeu pour passer à autre chose",
         "etapes": [
-          "Reproposer l'objet de remplacement : tendu sans insister, il le prend ou non.",
           "T'asseoir près de lui avec un jeu simple : tu joues, tu ne l'invites pas.",
           "Un doudou à tenir : il se console par lui-même si besoin.",
           "Laisser la colère partir : elle passe plus vite quand l'attention change."
         ]
       },
       "pour_aller_plus_loin": [
-        "Sécuriser l'environnement en amont : moins il y a d'objets interdits à portée, moins il y a de crises.",
-        "Ranger en hauteur : câbles, télécommandes, piles boutons, produits ménagers, petits objets.",
-        "Ne pas céder après avoir retiré : rendre l'objet après la crise apprend que la crise fonctionne.",
-        "Être constant : la même règle, tous les jours, par tous les adultes."
+        "Sécuriser en amont : câbles, télécommandes, piles boutons, produits ménagers et petits objets rangés en hauteur.",
+        "Être constant : la même règle, tous les jours, par tous les adultes.",
+        "Ne pas rendre l'objet après la crise : cela apprend que la crise fonctionne."
       ],
-      "principe": "À cet âge, une limite se pose et se remplace ; elle ne s'explique pas. L'échange déplace l'attention ; l'arrachage déclenche la crise.",
+      "principe": "À cet âge, une limite se pose et se remplace, elle ne s'explique pas. L'échange déplace l'attention ; l'arrachage déclenche la crise.",
       "erreurs_a_eviter": [
         "Expliquer longuement : son cerveau n'en a pas encore les moyens, et le discours prolonge la crise.",
-        "Hausser le ton ou taper sur la main : la violence, même légère, n'enseigne rien et abîme la confiance."
+        "Hausser le ton ou taper sur la main : l'autorité parentale s'exerce sans violences physiques ou psychologiques¹."
       ],
-      "consulter_si": "Consulter si : les crises deviennent quotidiennes et inconsolables, si bébé se cogne volontairement la tête de façon répétée, s'il se raidit fortement et ne se calme jamais, ou si tu sens ta colère devenir difficile à contenir → pédiatre, PMI, ou Allo Parents Bébé (0 800 00 34 56).",
-      "source": "Source : Haute Autorité de Santé, recommandation « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
+      "consulter_si": "Consulter si : les crises deviennent quotidiennes et inconsolables, si bébé se cogne volontairement la tête de façon répétée, ou si tu sens ta colère devenir difficile à contenir → pédiatre, PMI, ou Allo Parents Bébé (0 800 00 34 56).",
+      "source": "Source : ¹ l'autorité parentale s'exerce sans violences physiques ou psychologiques, code civil, article 371-1, loi n° 2019-721 du 10 juillet 2019 relative à l'interdiction des violences éducatives ordinaires (Journal officiel du 11 juillet 2019)."
     },
     {
       "categorie": "pleurs",
       "situation": "La peur de l'étranger / Il pleure devant un inconnu",
       "titre": "Laisser venir lentement",
-      "explication": "Il souriait à tout le monde ; maintenant il se fige, pleure, se colle à toi dès qu'un visage inconnu s'approche. Sa mémoire des visages s'est précisée : il sait désormais distinguer les siens des autres. Cette peur est un progrès cognitif, pas un défaut de sociabilité, et elle est parfaitement normale. Il a besoin de temps, et d'une base sûre, toi, pour observer avant d'approcher.",
-      "ancrage": "Quand il pleure devant une grand-mère ou une voisine, la gêne vient vite. Tu n'as pas à t'excuser pour lui.",
+      "explication": "Il souriait à tout le monde, et maintenant il se fige, pleure ou enfouit son visage dans ton cou dès qu'un visage inconnu s'approche. **Sa mémoire des visages s'est précisée** : il distingue désormais les siens des autres. Se réfugier contre toi est exactement ce qu'il doit faire : c'est un progrès, pas un défaut de sociabilité. Il a besoin de **temps** et d'**une base sûre**, toi, pour observer avant d'approcher.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : laisser venir",
         "etapes": [
-          "Le garder contre toi : il observe depuis sa base sûre, sans être exposé.",
+          "Le garder contre toi, et le laisser se cacher dans ton cou : il observe depuis sa base sûre et ressort quand il est prêt.",
           "Demander à la personne de ralentir : ne pas le fixer, ne pas tendre les bras d'emblée.",
-          "Laisser la rencontre se faire par le jeu : un objet tendu, un sourire, sans contact direct.",
-          "Nommer ce qu'il vit : « tu ne le connais pas, tu as le droit d'être surpris ».",
-          "Ne pas le forcer : ni bras tendus, ni « fais un sourire »."
+          "Laisser la rencontre passer par le jeu : un objet tendu, un sourire, sans contact direct.",
+          "Nommer ce qu'il vit : « tu ne le connais pas, tu as le droit d'être prudent »."
         ]
       },
       "geste_doux": {
@@ -166,60 +158,52 @@
       "pour_aller_plus_loin": [
         "Familiariser progressivement : plusieurs rencontres courtes valent mieux qu'une longue.",
         "Prévenir la personne qui garde : cette peur peut compliquer une adaptation, mieux vaut l'anticiper.",
-        "Se rappeler que cela passe : cette phase s'atténue au fil des mois, chaque enfant à son rythme."
+        "Ne pas t'excuser de sa réaction : « il fait la différence, c'est bon signe » suffit."
       ],
-      "principe": "La peur de l'étranger est un progrès de la mémoire, pas un défaut de caractère. Ton rôle est d'être sa base sûre, pas de le pousser au contact.",
+      "principe": "Un bébé qui se réfugie contre toi n'est pas timide : il regarde. Ton rôle n'est pas de faire les présentations, c'est de rester le point d'où il observe.",
       "erreurs_a_eviter": [
-        "Forcer bébé à aller dans les bras d'un inconnu : la peur se confirme au lieu de s'apaiser.",
+        "Forcer bébé à aller dans les bras d'un inconnu, ou lui demander « fais un sourire » : la peur se confirme au lieu de s'apaiser.",
         "Le laisser seul avec une personne qu'il ne connaît pas, sans transition : la rupture est brutale."
       ],
-      "consulter_si": "Consulter si : bébé ne sourit à personne, y compris à toi, ne fixe pas les visages, ne réagit pas aux bruits, ne cherche jamais le contact, ou paraît anormalement mou ou éteint → pédiatre ou PMI.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), les étapes du développement de bébé."
+      "consulter_si": "Consulter si : bébé ne sourit à personne, y compris à toi, ne fixe pas les visages, ne réagit pas aux bruits, ou paraît anormalement mou ou éteint → pédiatre ou PMI."
     },
     {
       "categorie": "pleurs",
       "situation": "La fatigue qu'on rate / Il craque sans prévenir",
       "titre": "Repérer la fatigue avant le craquage",
-      "explication": "Il jouait tranquillement, et d'un coup il hurle, s'agite, se raidit. Ce n'est pas arrivé sans prévenir : à cet âge, un bébé tient peu de temps éveillé, car son besoin de sommeil monte vite¹. Avant les pleurs, il y a souvent de petits signes : les yeux qu'il frotte, des pleurnicheries sans raison, une agitation inhabituelle². Ils passent facilement inaperçus quand on est occupé. Quand on les manque, la fatigue prend le dessus, et il devient irritable, accroché, difficile à calmer.",
-      "ancrage": "Tu n'as pas « raté » quelque chose : ces signes sont discrets et la journée est pleine. Les repérer s'apprend avec le temps, ce n'est pas un test.",
+      "explication": "Il jouait tranquillement, et d'un coup il hurle, s'agite, se raidit. Ce n'est pas arrivé sans prévenir : **ses fenêtres d'éveil s'allongent**, autour de 2 à 3 heures, et **les signes de fatigue changent avec elles**. Son regard se fige ou décroche, l'intérêt pour ses jouets tombe, il se frotte les yeux, les oreilles ou le nez. Ou au contraire, il s'agite, se hisse sans cesse, ou **s'accroche à toi** et refuse d'être posé. Ces signes passent facilement inaperçus quand on est occupé.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le ramener au calme",
         "etapes": [
           "Arrêter ce qui se passe : jeu, sortie, visite, tout ce qui stimule peut attendre.",
-          "Le prendre contre toi : bras, voix basse, lumière douce, sans le distraire.",
-          "Vérifier l'essentiel : faim, couche, douleur, puis penser à la fatigue.",
-          "Lui proposer le sommeil : dans son lit habituel, avec son rituel, même si c'est plus court.",
-          "Accompagner ses larmes : elles passent mieux dans tes bras que tout seul."
+          "Se demander : faim, couche, douleur, ou fatigue ? Son regard, ses mains et son agitation donnent la réponse.",
+          "Proposer la sieste : dans son lit habituel, avec son rituel, même si elle sera plus courte.",
+          "Accompagner ses larmes : elles passent mieux dans tes bras que tout seul.",
+          "Baisser la lumière : un volet, une pièce calme, une seule voix."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Redescendre ensemble",
+        "titre": "Observer bébé : ses signes à lui",
         "etapes": [
-          "Bébé contre ton torse : sa joue sur ton épaule, une main sur son dos.",
-          "Marcher doucement : un pas régulier, dans une pièce sans bruit autour.",
-          "Murmurer toujours la même phrase : elle devient un repère pour lui.",
-          "Baisser la lumière : fermer un volet, aller dans une pièce calme.",
-          "Le poser quand il se détend : jamais pendant qu'il lutte encore."
+          "Noter trois signes par jour : l'heure et ce que tu vois juste avant l'agitation.",
+          "Comparer sur quelques jours : ses signes sont personnels, ils reviennent presque toujours dans le même ordre.",
+          "Les dire aux autres adultes : grands-parents, nounou, crèche les repèrent aussi."
         ]
       },
       "pour_aller_plus_loin": [
-        "Observer ses signes à lui : en quelques jours, tu repères les siens, ils sont personnels.",
-        "Proposer le sommeil sans trop attendre : dès qu'il montre des signes, le moment passe vite².",
-        "Garder un rythme souple : des siestes à des heures à peu près régulières, sans horaire forcé².",
-        "Partager ses signes avec les autres adultes : grands-parents, nounou, crèche, ils peuvent les repérer aussi."
+        "Proposer la sieste dès les premiers signes : le bon moment passe vite.",
+        "Garder des heures de sieste à peu près régulières, sans horaire forcé : c'est sa fatigue qui décide, pas l'horloge."
       ],
-      "principe": "La fatigue se voit avant de s'entendre. Quand tu repères ses petits signes, tu lui évites le craquage ; quand tu les manques, tu l'aides à redescendre : dans les deux cas, tu fais bien.",
+      "principe": "La fatigue se voit avant de s'entendre. Repérée à temps, elle évite le craquage ; manquée, elle se rattrape dans tes bras. Dans les deux cas, tu fais bien.",
       "erreurs_a_eviter": [
-        "Attendre « encore un peu » pour finir la sortie : le bon moment passe, et l'endormissement devient plus difficile².",
-        "Le stimuler pour le tenir éveillé : l'agitation remplace la somnolence, et il devient plus difficile à calmer.",
-        "Te reprocher de ne pas avoir vu : ces signes sont discrets et varient d'un bébé à l'autre."
+        "Attendre « encore un peu » pour finir la sortie : l'endormissement devient plus difficile.",
+        "Le stimuler pour le tenir éveillé : l'agitation remplace la somnolence, et il devient plus difficile à calmer."
       ],
-      "consulter_si": "Consulter si : bébé paraît éteint ou apathique, pleure de façon inconsolable malgré ton aide, refuse de manger ou de boire, ou a de la fièvre → pédiatre ou PMI ; appeler le 15 s'il respire avec difficulté ou reste difficile à réveiller.",
-      "source": "Source : ¹ pression de sommeil qui s'accumule vite chez le tout-petit, Webb, Phillips et Roberts, PLOS Computational Biology, 2024 ; ² signes de fatigue, coucher sans trop attendre, horaires non forcés, rituel, sante.fr (Santé publique France, 1000 premiers jours, Le sommeil de bébé), décembre 2024."
+      "consulter_si": "Consulter si : bébé paraît éteint ou apathique, pleure de façon inconsolable malgré ton aide, refuse de manger ou de boire, ou a de la fièvre → pédiatre ou PMI ; appeler le 15 s'il respire avec difficulté ou reste difficile à réveiller."
     }
   ]
 }

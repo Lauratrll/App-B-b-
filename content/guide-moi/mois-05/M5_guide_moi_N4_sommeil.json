@@ -12,18 +12,16 @@
       "categorie": "sommeil",
       "situation": "Le retour des réveils / Après des semaines calmes",
       "titre": "C'est sa motricité qui déborde",
-      "explication": "Vous aviez retrouvé des nuits acceptables, et tout repart. Avant de chercher une régression mystérieuse ou un problème caché, regarde ce qu'il vient d'apprendre : se retourner, attraper, pivoter, se redresser. Chaque grande acquisition motrice perturbe le sommeil, parce que le cerveau rejoue la nuit ce qu'il a travaillé le jour. Ce n'est pas un recul, ce n'est pas une erreur de ta part, et cela ne demande pas une nouvelle méthode. Cela demande de tenir le cadre, et de donner beaucoup plus d'espace au mouvement pendant la journée.",
-      "ancrage": "Ses réveils ne sont pas un mystère : c'est un cerveau qui s'entraîne. Ce qui les réduit, ce n'est pas une méthode. C'est du mouvement libre en journée.",
+      "explication": "Tu avais retrouvé des nuits acceptables, et tout repart. Avant de chercher une régression mystérieuse, regarde ce qu'il vient d'apprendre : se retourner, attraper, pivoter, se redresser. **Chaque grande acquisition motrice** perturbe le sommeil, parce que **le cerveau rejoue la nuit** ce qu'il a travaillé le jour. Ce n'est ni un recul ni une erreur de ta part : cela demande de tenir le cadre et de donner beaucoup d'espace au mouvement dans la journée.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : pendant la phase",
         "etapes": [
-          "Garder les repères actuels : une phase de progrès moteur n'est pas le moment d'en changer.",
-          "Tenir le cadre : mêmes repères, mêmes horaires approximatifs, même rituel.",
-          "Intervenir par paliers : voix, puis main posée, puis portage seulement si nécessaire.",
+          "Garder les repères actuels : mêmes horaires approximatifs, même rituel, une phase de progrès n'est pas le moment d'en changer.",
+          "Intervenir par paliers : ta voix, puis une main posée, puis le portage seulement si nécessaire.",
           "Offrir du mouvement le jour : plusieurs temps au sol, sur un tapis ferme, sans entrave.",
-          "Se relayer : chaque parent un bloc de sommeil continu."
+          "Se relayer : chaque parent a son bloc de sommeil continu."
         ]
       },
       "geste_doux": {
@@ -37,36 +35,31 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Limiter l'immobilisation : ne pas laisser bébé plus d'une heure d'affilée en transat, poussette, siège-coque ou siège.",
         "Proposer du temps sur le ventre : éveillé, surveillé, pendant un jeu qu'il aime.",
-        "S'attendre à ce que cela recommence : chaque nouvelle acquisition motrice perturbera à nouveau les nuits.",
+        "T'attendre à ce que cela recommence : chaque nouvelle acquisition motrice peut perturber à nouveau les nuits.",
         "Mesurer sur plusieurs semaines : le sommeil se lit en tendance, jamais sur deux nuits."
       ],
-      "principe": "Un cerveau qui vient d'apprendre continue de s'entraîner pendant qu'il dort. La journée est donc le seul endroit où l'on peut agir sur ce genre de nuits.",
+      "principe": "Un cerveau qui vient d'apprendre continue de s'entraîner pendant qu'il dort : la journée est le seul endroit où tu peux agir sur ces nuits-là.",
       "erreurs_a_eviter": [
         "Changer de méthode de sommeil en pleine phase : le bouleversement s'ajoute à celui que son cerveau traverse déjà.",
-        "Laisser pleurer seul pour « rétablir » les nuits : le stress s'ajoute, rien ne se consolide.",
-        "Repousser le coucher pour qu'il dorme mieux : la sur-fatigue aggrave la phase.",
-        "Réduire les temps au sol par peur qu'il se fatigue : c'est l'inverse qui aide."
+        "Réduire les temps au sol par peur de la fatigue : le mouvement libre est ce qui aide."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable en permanence, s'il est difficile à réveiller pour les prises, ou s'il présente des pauses respiratoires ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, est agité et inconsolable en permanence, est difficile à réveiller pour les prises, ou présente des pauses respiratoires ou un ronflement important → pédiatre ; le 15 en cas de trouble respiratoire."
     },
     {
       "categorie": "sommeil",
       "situation": "Le retournement de nuit / Coincé sur le ventre",
       "titre": "Sécuriser sans freiner",
-      "explication": "Il se retourne, se retrouve sur le ventre, et se réveille en pleurant parce qu'il ne sait pas encore revenir. La règle du couchage ne change pas : on couche toujours bébé sur le dos. En revanche, quand il se retourne seul, on ne passe pas la nuit à le repositionner, l'apprentissage moteur doit se faire, et il se fera. Ce qui devient absolument critique, c'est le lit : dès qu'un bébé bouge, tout ce qui s'y trouve devient un risque d'étouffement. Le lit doit être totalement vide, le matelas ferme, le drap tendu.",
-      "ancrage": "Il apprendra à revenir, et cela prendra quelques semaines. En attendant, tu ne peux pas veiller sur sa position, mais tu peux veiller sur son lit.",
+      "explication": "Il se retourne, se retrouve sur le ventre, et se réveille en pleurant parce qu'il ne sait pas encore revenir. **La règle du couchage ne change pas** : on couche toujours bébé sur le dos¹. En revanche, quand il se retourne seul, on ne passe pas la nuit à le repositionner². Ce qui devient critique, c'est **le lit** : dès qu'un bébé bouge, tout ce qui s'y trouve est un risque d'étouffement. Le lit est vide, le matelas ferme, le drap tendu.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : sécuriser le lit",
         "etapes": [
-          "Coucher sur le dos : systématiquement, à chaque mise au lit, sans exception.",
-          "Un lit totalement vide : pas de doudou, pas de couverture, pas de coussin, pas de tour de lit.",
-          "Matelas ferme, drap tendu : rien qui puisse se soulever et couvrir son visage.",
-          "Gigoteuse adaptée : à sa taille, sans excès de tissu, jamais de couverture libre.",
-          "Dormir en gigoteuse, les bras libres : dès qu'il cherche à se retourner, rien ne doit le retenir ni le couvrir."
+          "Coucher sur le dos : à chaque mise au lit, y compris pour les siestes.",
+          "Garder un lit vide : pas de doudou, de couverture, de coussin ni de tour de lit.",
+          "Choisir un matelas ferme et un drap bien tendu : rien qui puisse se soulever et couvrir son visage.",
+          "Utiliser une gigoteuse à sa taille : bras libres, sans excès de tissu et sans couverture libre."
         ]
       },
       "geste_doux": {
@@ -80,29 +73,25 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Retirer tout accessoire : cale-bébé, réducteur, coussin de positionnement, dangereux et interdits pendant le sommeil.",
+        "Retirer tout accessoire : cale-bébé, réducteur, coussin de positionnement, rien ne reste pendant le sommeil.",
         "Beaucoup de temps au sol en journée : c'est là qu'il s'exerce à revenir du ventre au dos.",
-        "Proposer du temps sur le ventre : éveillé, surveillé, pour qu'il exerce le mouvement.",
-        "Le rassurer sans le sortir du lit : voix, main posée. S'il pleure vraiment, le prendre, le calmer, le recoucher sur le dos.",
-        "Sécuriser la chambre : rien à portée, meubles fixés, barreaux conformes, température entre 18 et 20 °C (la surchauffe est un facteur de risque).",
-        "Se rappeler que cette phase est courte : quand il saura revenir seul, les réveils cesseront."
+        "Le rassurer sans le sortir du lit : ta voix, ta main posée. S'il pleure vraiment, prends-le, calme-le, recouche-le sur le dos.",
+        "Aérer la chambre sans la chauffer trop : la surchauffe est un facteur de risque."
       ],
-      "principe": "À partir du moment où un bébé se déplace dans son lit, la sécurité ne dépend plus de la position dans laquelle on l'a posé, mais de ce qu'il peut atteindre une fois qu'on est parti.",
+      "principe": "À partir du moment où un bébé se déplace dans son lit, la sécurité tient moins à la position dans laquelle on l'a posé qu'à ce qu'il peut atteindre une fois que tu es partie.",
       "erreurs_a_eviter": [
-        "Installer un tour de lit pour l'empêcher de se cogner en bougeant : le risque d'étouffement dépasse celui d'un petit choc.",
-        "Vérifier le lit une fois par semaine seulement : à cet âge, il se regarde chaque soir.",
-        "Le remettre sur le dos toute la nuit dès qu'il a bougé : on le réveille pour de bon et on ne l'aide pas à apprendre.",
-        "Un collier de dentition autour du cou : la ficelle peut s'enrouler, les perles se détacher. Rien ne se porte au cou d'un bébé, ni le jour ni la sieste."
+        "Installer un tour de lit pour l'empêcher de se cogner : le risque d'étouffement dépasse celui d'un petit choc.",
+        "Lui mettre un collier de dentition autour du cou : la ficelle peut s'enrouler. Rien ne se porte au cou d'un bébé qui dort.",
+        "Le remettre sur le dos toute la nuit dès qu'il bouge : tu le réveilles pour de bon et tu ne l'aides pas à apprendre."
       ],
-      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante ou gênée, un ronflement important, s'il paraît anormalement mou ou raide, ou si tu observes une asymétrie entre les deux côtés du corps → pédiatre ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide, rien autour du cou, chambre des parents jusqu'à six mois.",
-      "source": "Source : Santé publique France, le couchage sécurisé du nourrisson et la prévention de la mort inattendue du nourrisson."
+      "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante ou gênée, un ronflement important, paraît très mou ou très raide, ou montre une asymétrie entre les deux côtés du corps → pédiatre ; le 15 en cas de trouble respiratoire. Rappel : couchage sur le dos, matelas ferme, lit vide, chambre des parents pendant les premiers mois.",
+      "source": "Source : ¹ couchage sur le dos, lit vide, matelas ferme, prévention de la mort inattendue du nourrisson, Santé publique France ; ² inutile de remettre sur le dos un nourrisson qui se tourne seul, Haute Autorité de Santé, « Prévention des déformations crâniennes positionnelles et de la mort inattendue du nourrisson »."
     },
     {
       "categorie": "sommeil",
       "situation": "L'effondrement des siestes / Plus aux mêmes heures",
       "titre": "Ses fenêtres d'éveil se sont allongées",
-      "explication": "Les siestes qui fonctionnaient depuis des semaines se réduisent, s'effondrent, deviennent imprévisibles. La cause la plus fréquente est simple, et presque toujours négligée : sa fenêtre d'éveil s'est allongée. Un bébé de 5 mois tient éveillé plus longtemps qu'à 3 mois, et les horaires qui marchaient produisent désormais des couchers trop précoces, ou au contraire, si tu as suivi son excitation, des couchers bien trop tardifs. Le sommeil de jour se recalibre régulièrement : ce n'est pas un réglage définitif, c'est un réglage vivant.",
-      "ancrage": "Ses siestes ne se dérèglent pas : c'est ton réglage qui a vieilli. Ce qui se recalibre, c'est la fenêtre d'éveil, pas la durée de la sieste.",
+      "explication": "Les siestes qui marchaient depuis des semaines se raccourcissent, deviennent imprévisibles. La cause la plus fréquente est simple : **sa fenêtre d'éveil s'est allongée**. À 5 mois, il tient éveillé plus longtemps qu'à 3 mois, et les horaires d'hier le couchent désormais trop tôt, ou trop tard si tu as suivi son excitation. Le sommeil de jour **se recalibre régulièrement**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -110,9 +99,8 @@
         "etapes": [
           "Observer les signes de fatigue : regard qui se perd, mouvements plus lents, léger geignement, avant les bâillements francs.",
           "Noter les horaires : quelques jours d'observation révèlent sa nouvelle fenêtre.",
-          "Allonger un peu l'éveil : à 5 mois, la fenêtre est souvent de 2h à 3h, nettement plus qu'avant.",
-          "Coucher aux premiers signes : ni avant, ni après, c'est le point d'équilibre.",
-          "Garder une petite pénombre : un peu de lumière du jour l'aide à faire la différence avec la nuit."
+          "Allonger un peu l'éveil : à 5 mois, il se situe souvent entre 2h et 3h.",
+          "Coucher aux premiers signes : ni avant, ni après, c'est le point d'équilibre."
         ]
       },
       "geste_doux": {
@@ -127,34 +115,31 @@
       },
       "pour_aller_plus_loin": [
         "Recalibrer régulièrement : la fenêtre d'éveil s'allonge tout au long de la première année.",
-        "Garder la sieste de fin de journée : la dette de sommeil hache la nuit qui suit.",
+        "Garder la sieste de fin de journée : sans elle, le soir devient plus difficile et la nuit plus hachée.",
         "Accepter les siestes en contact : à cet âge, une sieste en portage reste une vraie sieste."
       ],
-      "principe": "Les horaires de sommeil d'un bébé ne se règlent pas une fois pour toutes. Ce qui fonctionnait il y a 6 semaines devient faux sans prévenir, et le seul indice est la sieste qui se casse.",
+      "principe": "Les horaires d'un bébé ne se règlent pas une fois pour toutes : ce qui marchait il y a 6 semaines devient faux sans prévenir, et la sieste qui se casse en est le premier signe.",
       "erreurs_a_eviter": [
-        "Garder les mêmes horaires qu'il y a 2 mois : les couchers tombent trop tôt ou trop tard pour sa fenêtre.",
         "Attendre les pleurs pour coucher : la fenêtre est déjà dépassée.",
-        "Réveiller bébé d'une sieste pour « préserver la nuit » : la fatigue s'accumule et la nuit en pâtit.",
+        "Réveiller bébé d'une sieste pour préserver la nuit : la fatigue s'accumule et la nuit en pâtit.",
         "Utiliser transat, balancelle ou siège-coque pour prolonger la sieste : ce ne sont pas des lieux pour dormir."
       ],
-      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, s'il est agité et inconsolable, s'il est difficile à réveiller pour les prises, ou s'il présente des pauses respiratoires → pédiatre ou PMI ; le 15 en cas de trouble respiratoire."
+      "consulter_si": "Consulter si : bébé dort très peu au total et ne prend pas de poids, est agité et inconsolable, est difficile à réveiller pour les prises ou présente des pauses respiratoires → pédiatre ou PMI ; le 15 en cas de trouble respiratoire."
     },
     {
       "categorie": "sommeil",
       "situation": "Le sommeil en mouvement / Que poussette ou voiture",
       "titre": "Défaire l'habitude par étapes",
-      "explication": "Il ne s'endort qu'en poussette, en voiture, ou dans les bras qui marchent. Le mouvement est un régulateur puissant, et l'habitude s'est installée sans que personne n'ait rien mal fait. Deux points de sécurité d'abord : un bébé ne doit pas dormir longtemps en siège-coque ou en transat, sa position semi-assise comprime les voies aériennes, et un sommeil en poussette n'équivaut pas à un sommeil dans un lit. Si cette association t'épuise, elle se défait par étapes, doucement, sans jamais laisser bébé pleurer seul.",
-      "ancrage": "Rien n'a été mal fait. Si cela te convient, tu peux le garder. Si cela t'épuise, cela se défait par étapes, mais le sommeil long se fait dans un lit, à plat, sur le dos.",
+      "explication": "Il ne s'endort qu'en poussette, en voiture, ou dans des bras qui marchent. Le mouvement est un régulateur puissant, et l'habitude s'est installée sans que personne ait mal fait. Deux points de sécurité d'abord : un bébé ne dort pas longtemps en **siège-coque** ou en **transat**, dont la position semi-assise peut gêner sa respiration¹, et un sommeil en poussette n'équivaut pas à un sommeil dans un lit. Si cette association t'épuise, elle se défait par étapes, sans jamais laisser bébé sans réponse.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : les étapes de transition",
+        "titre": "Action immédiate : les étapes",
         "etapes": [
-          "Réduire l'amplitude du mouvement : bercer plus lentement, marcher moins, jusqu'à l'immobilité.",
+          "Réduire l'amplitude : berce plus lentement, marche moins, jusqu'à l'immobilité.",
           "Passer du mouvement au contact : bras immobiles, puis main posée dans le lit.",
-          "Terminer l'endormissement dans le lit : le poser somnolent mais pas totalement endormi.",
-          "Y aller très progressivement : une étape à la fois, sur plusieurs semaines.",
-          "Répondre s'il pleure : on ne laisse jamais un bébé de 5 mois pleurer seul."
+          "Terminer l'endormissement dans le lit : pose-le somnolent mais pas tout à fait endormi.",
+          "Avancer une étape à la fois : sur plusieurs semaines, et réponds-lui toujours s'il pleure."
         ]
       },
       "geste_doux": {
@@ -168,20 +153,19 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Sécuriser les sommeils en déplacement : ne pas laisser bébé dormir longtemps en siège-coque, transat ou siège auto en dehors des trajets, la position semi-assise gêne la respiration.",
-        "Transférer dans le lit dès l'arrivée : un sommeil qui commence en poussette peut se poursuivre dans le lit, à plat, sur le dos.",
-        "Impliquer le co-parent : il peut installer un autre repère d'endormissement, sans les bras habituels.",
+        "Sécuriser les sommeils en déplacement : hors des trajets, le sommeil long se fait dans un lit, à plat, sur le dos¹.",
+        "Transférer dans le lit dès l'arrivée : un sommeil commencé en poussette peut se poursuivre allongé.",
+        "Impliquer l'autre parent : il peut installer un autre repère d'endormissement, sans les bras habituels.",
         "Choisir un moment calme pour commencer : hors poussée dentaire, hors maladie, hors changement de garde."
       ],
-      "principe": "Un bébé s'endort dans les conditions qu'il connaît, et il les redemande à chaque fin de cycle. Ces conditions se modifient une par une, jamais toutes ensemble, et jamais dans la semaine où quelque chose d'autre change déjà.",
+      "principe": "Un bébé s'endort dans les conditions qu'il connaît et les redemande à chaque fin de cycle. On les modifie une par une, jamais toutes ensemble.",
       "erreurs_a_eviter": [
         "Enchaîner deux étapes dans la même semaine parce que la première a bien marché : il n'a pas le temps de s'y retrouver.",
-        "Supprimer brutalement le bercement : il perd d'un coup le repère qui le calme.",
-        "Laisser pleurer seul pour « casser » l'habitude : le stress remplace le repère, sans rien construire.",
-        "Multiplier les trajets en voiture pour l'endormir : le sommeil en siège auto reste un sommeil assis."
+        "Supprimer d'un coup le bercement : il perd le repère qui le calme.",
+        "Multiplier les trajets en voiture pour l'endormir : le sommeil en siège auto reste un sommeil assis¹."
       ],
-      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, s'il est inconsolable, difficile à réveiller pour les prises, s'il présente des pauses respiratoires ou une respiration gênée en position semi-assise, ou si le manque de sommeil devient dangereux pour toi → pédiatre, PMI, médecin, ou Allo Parents Bébé (0 800 00 34 56) ; le 15 en cas de trouble respiratoire.",
-      "source": "Source : ameli.fr (Assurance Maladie), comment bien coucher un bébé."
+      "consulter_si": "Consulter si : bébé ne parvient jamais à s'endormir malgré un cadre calme, est inconsolable, difficile à réveiller pour les prises, présente des pauses respiratoires ou une respiration gênée en position semi-assise, ou si le manque de sommeil devient trop lourd pour toi → pédiatre, PMI, médecin ou Allo Parents Bébé (0 800 00 34 56) ; le 15 en cas de trouble respiratoire.",
+      "source": "Source : ¹ coucher à plat sur le dos, éviter siège-coque et transat pour dormir, ameli.fr, « Comment bien coucher un bébé »."
     }
   ]
 }

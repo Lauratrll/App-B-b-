@@ -12,8 +12,7 @@
       "categorie": "digestion",
       "situation": "Les régurgitations / Il rend, même assis",
       "titre": "Regarder le poids et le confort",
-      "explication": "On t'avait promis que la position assise réglerait le problème. Il se redresse, et le linge est toujours autant taché. La déception est réelle, et elle vient d'une promesse mal calibrée : ce n'est pas la position qui règle les remontées, c'est la maturité d'un muscle, et elle se poursuit bien au-delà de quatre mois. Beaucoup d'enfants ne s'assèchent vraiment qu'une fois debout et en mouvement. Ce qui doit changer maintenant, ce n'est donc pas ta façon de le caler : c'est la question que tu te poses. Non pas « est-ce que cela dure trop ? » mais « est-ce que cela lui coûte quelque chose ? ».",
-      "ancrage": "Tu n'as pas à trancher toi-même. Note ce que tu vois, sur quelques jours, et apporte-le au rendez-vous : c'est exactement ce dont le médecin a besoin.",
+      "explication": "On t'avait promis que la position assise réglerait le problème. Il se redresse, et le linge est toujours autant taché. La déception est réelle : les régurgitations s'estompent avec la croissance¹, mais cela peut prendre bien plus de temps que 4 mois. Ce qui change maintenant, c'est la question à te poser. Non pas « est-ce que cela dure trop ? » mais « est-ce que cela lui coûte quelque chose ? » : son poids, son confort, son appétit².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -23,47 +22,39 @@
           "Observer la douleur : se cambre-t-il, pleure-t-il pendant ou après les prises, de façon répétée ?",
           "Observer le retentissement : refuse-t-il de boire, dort-il mal, tousse-t-il pendant les prises ?",
           "Distinguer du vomissement : la régurgitation remonte sans effort, le vomissement est projeté avec contraction.",
-          "Écrire trois lignes : la date, ce que tu as vu, ce qui l'accompagnait. C'est ce qui manque le plus au rendez-vous."
+          "Écrire trois lignes : la date, ce que tu as vu, ce qui l'accompagnait. C'est ce qui manque le plus au rendez-vous. Une courte vidéo d'un épisode se montre aussi au médecin."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Au moment du lait : le confort de l'après-prise",
-        "etapes": [
-          "Prendre le temps du rot : bébé vertical contre ton épaule, ta main à plat entre ses omoplates.",
-          "Le garder droit 20 à 30 minutes : contre toi, sans le remuer et sans le faire jouer.",
-          "Éviter le siège incliné après la tétée : transat et siège-coque compriment le ventre et aggravent les remontées.",
-          "Desserrer ce qui comprime : un élastique de body ou une couche serrée suffisent à faire remonter.",
-          "Le coucher à plat, sur le dos : cette règle ne change pas, même chez un bébé qui régurgite beaucoup."
-        ],
+        "titre": "Réflexologie : accompagner le reflux",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "reflux",
           "titre": "Reflux"
         }
       },
       "pour_aller_plus_loin": [
-        "Fractionner les prises : un peu moins, un peu plus souvent, si les grosses prises sont suivies de grosses remontées.",
-        "Faire vérifier la prise : une consultante en lactation, une sage-femme ou la puéricultrice de la PMI voit en une tétée ce qu'on cherche depuis des semaines.",
-        "Ne rien épaissir ni changer sans avis : lait, préparation, traitement se décident avec le médecin.",
-        "Prendre rendez-vous : une persistance à quatre mois se fait examiner. C'est une consultation, pas une urgence."
+        "Tenir les réglages qui aident : bébé vertical 20 à 30 minutes après le repas, rot en cours de prise, pas de siège incliné, rien qui serre le ventre¹.",
+        "Fractionner les prises : un peu moins, un peu plus souvent, si les grosses prises sont suivies de grosses remontées¹.",
+        "Prendre rendez-vous : une persistance à 4 mois se fait examiner, c'est une consultation, pas une urgence.",
+        "Faire chercher une cause s'il en souffre : si les remontées restent abondantes ou qu'il pleure en tétant, un médecin peut regarder plusieurs pistes, dont une allergie aux protéines du lait de vache. Rien ne se retire de l'alimentation sans son avis²."
       ],
-      "principe": "Un bébé qui rend beaucoup mais qui grossit, qui boit, qui dort et qui ne pleure pas ne souffre pas de ses régurgitations. Ce n'est pas la durée qui décide d'une consultation, c'est ce que son corps en subit.",
+      "principe": "Ce n'est pas la durée qui décide d'une consultation, c'est ce que son corps en subit.",
       "erreurs_a_eviter": [
-        "Surélever la tête du lit, incliner son matelas ou glisser une cale dessous : ces montages augmentent le risque d'étouffement.",
-        "Coucher bébé sur le ventre ou sur le côté parce qu'il régurgite : le dos, à plat, reste la seule position de sommeil sûre.",
-        "Nommer une pathologie à partir de ce qu'on lit en ligne.",
-        "Espacer les prises en espérant réduire les remontées : un estomac trop plein remonte davantage."
+        "Surélever le matelas ou le coucher sur le ventre ou sur le côté parce qu'il régurgite : le dos, à plat, reste la seule position de sommeil sûre².",
+        "Changer de lait, sa dose ou sa dilution sans avis médical.",
+        "Nommer une pathologie à partir de ce qu'on lit en ligne."
       ],
-      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les tétées, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
-      "source": "Source : Haute Autorité de Santé, fiche « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024)."
+      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang, ou s'il vomit en jet avant 6 mois → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les tétées, s'il refuse de boire, si sa courbe de poids casse, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
+      "source": "Source : ¹ sante.fr, « Régurgitations du nourrisson » (Service public d'information en santé, 2026) ; ² Haute Autorité de Santé, « Reflux du nourrisson : un médicament est-il nécessaire ? » (2024) ; HAS, « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024)."
     },
     {
       "categorie": "digestion",
       "situation": "Les selles dures / Il pousse et ça lui fait mal",
       "titre": "Ce qui a changé juste avant",
-      "explication": "Il pousse, il devient rouge, il pleure, et ce qui sort est dur et sec, en petites billes ou en boudin. À quatre mois c'est fréquent, surtout au biberon, et c'est le plus souvent passager. Deux choses valent la peine d'être sues. La première, c'est ce qui définit une constipation : la dureté de la selle et la douleur qu'elle provoque, jamais le nombre de jours d'attente. La seconde, c'est qu'un transit qui se dérègle suit presque toujours un changement, et qu'il vaut la peine de remonter deux ou trois semaines en arrière. Un nouveau lait, un passage de l'allaitement au biberon, une marque changée pour cause de rupture ou de promotion : un estomac de nourrisson met du temps à s'habituer à une nouvelle composition.",
-      "ancrage": "Cherche d'abord ce qui a bougé récemment. Et si c'est le lait, sache qu'un changement se corrige avec la personne qui l'a conseillé, et pas de ton côté.",
+      "explication": "Il pousse, il devient rouge, il pleure, et ce qui sort est dur et sec. À 4 mois c'est fréquent, surtout au biberon, et le plus souvent passager. Ce qui définit une constipation, c'est la dureté de la selle et la douleur qu'elle provoque, jamais le nombre de jours d'attente¹. Et un transit qui se dérègle suit presque toujours un changement : il vaut la peine de remonter 2 ou 3 semaines en arrière, un nouveau lait, un passage de l'allaitement au biberon, une marque changée.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -79,41 +70,33 @@
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Confort du ventre et du siège",
-        "etapes": [
-          "Le poser sur le dos, couche ouverte : plan ferme, jambes entièrement dégagées.",
-          "Ramener ses genoux vers son ventre : tenir 3 secondes, relâcher, recommencer sans forcer.",
-          "Poser ta paume tiède sur son ventre : immobile, sans appuyer, le temps de quelques respirations.",
-          "Le laisser gigoter au sol chaque jour : le mouvement libre fait plus pour le transit qu'un geste ponctuel.",
-          "Veiller au siège : eau tiède, séchage en tamponnant, quelques minutes à l'air."
-        ],
+        "titre": "Réflexologie : le transit",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "constipation",
           "titre": "Constipation"
         }
       },
       "pour_aller_plus_loin": [
-        "Laisser une à deux semaines d'adaptation : un nouveau lait modifie aussi la flore de son intestin, et elle met ce temps-là à se réinstaller. C'est de là que vient le délai.",
-        "Ne pas rechanger pour corriger : un second changement pendant l'adaptation remet le compteur à zéro et prolonge l'inconfort.",
-        "Servir le lait tiède : à température du corps il passe mieux. On le réchauffe au bain-marie, le micro-ondes chauffe de façon inégale.",
-        "Vérifier l'eau : eau froide du robinet, ou eau embouteillée portant la mention convenant à l'alimentation des nourrissons."
+        "Veiller à son confort : jambes libres sur un plan ferme, ramener doucement ses genoux vers son ventre, le laisser gigoter au sol chaque jour.",
+        "Laisser une à deux semaines d'adaptation à un nouveau lait : sa flore intestinale se réinstalle, et c'est là que vient le délai².",
+        "Ne pas rechanger pour corriger : un second changement remet le compteur à zéro.",
+        "Servir le lait tiède, réchauffé au bain-marie plutôt qu'au micro-ondes, qui chauffe de façon inégale."
       ],
-      "principe": "Un lait infantile n'est pas un produit qu'on essaie. Il se choisit avec un médecin, on laisse à l'estomac le temps de s'y faire, et c'est la même personne qui décide du retour en arrière.",
+      "principe": "Un lait infantile n'est pas un produit qu'on essaie : il se choisit avec un médecin, et c'est la même personne qui décide du retour en arrière.",
       "erreurs_a_eviter": [
-        "Chercher à déclencher la selle en introduisant quelque chose dans son siège : le risque est d'ulcérer l'anus ou d'aggraver une fissure, même quand il a mal.",
-        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de six mois : le lait couvre tous ses besoins, y compris en eau.",
-        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin, jamais devant un rayon.",
-        "Suivre le conseil d'un proche, d'un vendeur ou d'un forum plutôt que celui du médecin."
+        "Introduire quelque chose dans son siège pour déclencher la selle : le risque est d'ulcérer l'anus ou d'aggraver une fissure.",
+        "Donner de l'eau, du jus de fruit ou une tisane avant 6 mois : le lait couvre tous ses besoins, y compris en eau.",
+        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin."
       ],
       "consulter_si": "Consulter si : son ventre est dur, il vomit, et plus rien ne passe, ni selle ni gaz → appeler immédiatement le 15. Consulter si, par ailleurs : ce qui sort est dur et sec, s'il pleure en poussant, si tu vois du sang, si son ventre reste tendu même au calme, s'il vomit, s'il refuse de boire, s'il ne prend pas de poids, ou s'il mouille très peu ses couches → pédiatre, sage-femme ou PMI. Consulter aussi si : les selles restent dures au-delà de deux semaines après un changement de lait, ou si l'effort s'aggrave → c'est le médecin qui décidera d'un éventuel retour en arrière.",
-      "source": "Source : constipation de l'enfant, que faire et quand consulter, Assurance Maladie, ameli.fr ; préparation du biberon, une mesure rase pour 30 ml d'eau du robinet froide, Assurance Maladie, ameli.fr ; facteurs de constitution de la flore intestinale du nourrisson, Anses, rapport du groupe de travail « Alimentation infantile et modification de la flore intestinale »."
+      "source": "Source : ¹ ameli.fr, constipation de l'enfant, que faire et quand consulter ; préparation du biberon, une mesure rase pour 30 ml d'eau ; ² Anses, rapport « Alimentation infantile et modification de la flore intestinale »."
     },
     {
       "categorie": "digestion",
       "situation": "La bave avalée / Il a des hauts-le-cœur et gargouille",
       "titre": "Une déglutition encore immature",
-      "explication": "Ton bébé produit désormais beaucoup de salive, et il ne sait pas encore l'avaler. Résultat : il gargouille, il tousse, il a parfois des hauts-le-cœur, il se réveille en toussant. C'est un décalage de maturation qui se comble avec la coordination, pas un signe de dents. Sa bouche travaille bien avant que les dents n'arrivent : c'est par elle qu'il découvre, il y porte ses mains puis tout ce qu'il attrape, et ses gencives s'activent longtemps à l'avance. Ce n'est pas non plus une infection. La seule chose qui compte : distinguer un gargouillis d'une vraie gêne respiratoire.",
-      "ancrage": "Ces bruits sont inconfortables à entendre et rarement inconfortables à vivre. Entre deux, il continue de boire, de dormir et de sourire.",
+      "explication": "Ton bébé produit désormais beaucoup de salive, et il ne sait pas encore l'avaler. Résultat : il gargouille, il tousse, il a parfois des hauts-le-cœur, il se réveille en toussant. C'est un décalage de maturation qui se comble avec la coordination, ni un signe de dents, ni une infection. Sa bouche travaille bien avant que les dents n'arrivent¹. La seule chose qui compte : distinguer un gargouillis d'une vraie gêne respiratoire.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -133,23 +116,19 @@
         "etapes": [
           "Nettoyer à l'eau tiède : sans savon, plusieurs fois par jour, sur le menton et le cou.",
           "Sécher en tamponnant : particulièrement dans les plis du cou.",
-          "Laisser respirer : quelques minutes sans bavoir, à l'air libre.",
-          "Position redressée pour jouer : le temps passé verticalement réduit l'accumulation de salive.",
-          "S'arrêter s'il s'agite : le soin doit rester bref et doux."
+          "Laisser respirer : quelques minutes sans bavoir, à l'air libre."
         ]
       },
       "pour_aller_plus_loin": [
         "Chercher la dent avant d'y croire : une pointe blanche et dure sous la gencive, c'est cela qui signe, pas la salive.",
-        "Prévoir plusieurs bavoirs en coton : changés dès qu'ils sont humides, ils protègent mieux qu'une crème appliquée sur une peau mouillée.",
-        "Aménager les temps de jeu : au sol, à plat, plutôt que dans un siège incliné qui comprime le ventre.",
-        "Se rappeler la règle : une fièvre ne s'explique jamais par les dents, elle se fait examiner."
+        "Prévoir plusieurs bavoirs en coton : changés dès qu'ils sont humides, ils protègent mieux qu'une crème sur une peau mouillée.",
+        "Aménager les temps de jeu : au sol, à plat, plutôt que dans un siège incliné qui comprime le ventre."
       ],
-      "principe": "Un bébé fabrique sa salive bien avant de savoir l'avaler, et ce décalage fait beaucoup de bruit pour rien. Ce qui s'entend inquiète le parent, ce qui se regarde le renseigne.",
+      "principe": "Ce qui s'entend inquiète le parent, ce qui se regarde le renseigne : la respiration, pas le bruit.",
       "erreurs_a_eviter": [
         "Attribuer une fièvre, une diarrhée ou des pleurs intenses aux dents : une dent qui perce ne fait ni monter la température ni changer les selles.",
         "Mettre l'anneau au congélateur : le froid extrême peut brûler la gencive.",
-        "Choisir un produit pour sa gencive sans avis : cela se demande au pharmacien.",
-        "Donner un sirop antitussif : contre-indiqué chez le nourrisson."
+        "Donner un sirop antitussif ou choisir un produit pour la gencive sans avis : cela se demande au pharmacien."
       ],
       "consulter_si": "Consulter si : bébé présente une gêne à respirer, une respiration sifflante ou rapide, un creusement entre les côtes, une toux persistante, des étouffements répétés en buvant, une salivation soudaine avec difficulté à avaler, de la fièvre, ou s'il refuse de boire → pédiatre sans délai ; appeler le 15 en cas de difficulté à respirer.",
       "source": "Source : salivation et signes de la poussée dentaire, Assurance Maladie (ameli.fr) ; exploration par la bouche entre trois et six mois, sante.fr et mpedia.fr (Association Française de Pédiatrie Ambulatoire) ; UFSBD, rubrique « Bébés et enfants »."
@@ -158,8 +137,7 @@
       "categorie": "digestion",
       "situation": "Le retour des coliques / Il se tord de nouveau le soir",
       "titre": "Tenir sans multiplier les remèdes",
-      "explication": "Tu avais retrouvé des soirées calmes, et voilà que le ventre se durcit à nouveau, que les jambes se replient, que les pleurs reviennent. Ces rechutes de fin de parcours sont fréquentes : la maturation digestive n'est pas linéaire, et une poussée de croissance, une journée chargée ou une fatigue accumulée suffisent à faire ressurgir un épisode. Le danger, à ce stade, n'est pas le ventre de bébé : c'est le découragement du parent, et la tentation de repartir dans une quête de remèdes qu'on avait abandonnée à raison.",
-      "ancrage": "Voir revenir ce qu'on croyait fini est décourageant, et il n'y a rien d'anormal à s'entendre soupirer devant son propre bébé. Une rechute n'annule pas les progrès : ce qui te protège maintenant, ce n'est pas un nouveau produit, c'est de ne pas repartir en arrière.",
+      "explication": "Tu avais retrouvé des soirées calmes, et voilà que le ventre se durcit à nouveau, que les jambes se replient, que les pleurs reviennent. Ces rechutes de fin de parcours sont fréquentes¹ : une poussée de croissance, une journée chargée ou une fatigue accumulée suffisent à faire ressurgir un épisode. Le danger, à ce stade, n'est pas le ventre de bébé : c'est le découragement du parent, et la tentation de repartir dans une quête de remèdes qu'on avait abandonnée à raison.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -175,14 +153,8 @@
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Le bain avant la soirée",
-        "etapes": [
-          "Un bain tiède en début de soirée : l'eau chaude détend, et le moment tombe bien avant la montée des pleurs.",
-          "Le tenir en flexion dans l'eau : dos rond contre ton avant-bras, genoux repliés, il se relâche mieux ainsi.",
-          "Sortir et sécher sans agiter : lumière basse, pas de jeu, on enchaîne sur la tétée ou le coucher.",
-          "Ta paume tiède sur son ventre ensuite : immobile, sans appuyer, le temps de quelques respirations.",
-          "S'arrêter s'il se crispe : un bain qui excite au lieu d'apaiser ne se force pas, il s'essaie le matin."
-        ],
+        "titre": "Réflexologie : le ventre du soir",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "inconfort-digestif",
           "titre": "Inconfort digestif"
@@ -190,19 +162,18 @@
       },
       "pour_aller_plus_loin": [
         "Regarder la journée entière : le nombre d'heures d'éveil et de sollicitations explique souvent la soirée.",
-        "Vérifier la température du biberon : tiède, à température du corps, c'est ce qui se digère le mieux. Réchauffage au bain-marie plutôt qu'au micro-ondes, qui brûle par endroits.",
-        "Protéger le parent : c'est l'épuisement, pas le ventre, qui est le vrai risque à ce stade.",
-        "Consulter si le doute persiste : une réévaluation par le pédiatre vaut mieux qu'un essai de plus."
+        "Essayer un bain tiède en début de soirée, bébé tenu en flexion, puis lumière basse : à tester le matin s'il l'excite au lieu de l'apaiser.",
+        "Vérifier la température du biberon : tiède, réchauffé au bain-marie plutôt qu'au micro-ondes.",
+        "Demander une réévaluation au pédiatre si le doute persiste : elle vaut mieux qu'un essai de plus."
       ],
-      "principe": "Une amélioration qui recule n'annule pas les semaines gagnées. À ce stade, l'énergie du parent est devenue la ressource la plus rare de la maison : c'est elle qu'on dépense en dernier.",
+      "principe": "Une amélioration qui recule n'annule pas les semaines gagnées : c'est l'énergie du parent qu'on dépense en dernier.",
       "erreurs_a_eviter": [
         "Conclure que les progrès étaient une illusion parce qu'une soirée a été mauvaise.",
-        "Multiplier les remèdes trouvés en ligne : beaucoup sont inutiles, certains dangereux avant un an.",
-        "Utiliser des huiles essentielles : contre-indiquées chez le nourrisson, y compris en diffusion.",
-        "Reprendre une méthode qu'on avait laissée tomber, faute de mieux : la fatigue fait rouvrir des portes qu'on avait fermées pour de bonnes raisons."
+        "Utiliser des huiles essentielles : interdit chez le bébé et le jeune enfant, ni sur la peau ni en diffusion.",
+        "Reprendre une méthode qu'on avait laissée tomber, faute de mieux : la fatigue fait rouvrir des portes fermées pour de bonnes raisons."
       ],
-      "consulter_si": "Consulter si : son ventre est dur et tendu en permanence avec des vomissements, ou si ton bébé devient anormalement mou → appeler immédiatement le 15. Consulter si, par ailleurs : les pleurs s'accompagnent de fièvre, de vomissements en jet, de sang dans les selles, d'un refus de boire, ou d'une cassure de la courbe de poids → pédiatre ou médecin traitant sans délai. Si tu sens que tu pourrais le secouer : pose bébé sur le dos dans son lit, sors de la pièce, et appelle Allo Parents Bébé au 0 800 00 34 56. Et si tu as besoin de parler de ce que tu ressens envers ton enfant, le 119 répond aussi aux parents, jour et nuit, et il n'apparaît sur aucun relevé de téléphone.",
-      "source": "Source : mpedia.fr (Association Française de Pédiatrie Ambulatoire), « Décoder les pleurs et les coliques »."
+      "consulter_si": "Consulter si : son ventre est dur et tendu en permanence avec des vomissements, ou si ton bébé devient anormalement mou → appeler immédiatement le 15. Consulter si, par ailleurs : les pleurs s'accompagnent de fièvre, de vomissements en jet, de sang dans les selles, d'un refus de boire, ou d'une cassure de la courbe de poids → pédiatre ou médecin traitant sans délai. Si tu sens que tu pourrais le secouer : pose bébé sur le dos dans son lit, sors de la pièce, et appelle Allo Parents Bébé au 0 800 00 34 56.",
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Coliques et pleurs du nourrisson, comment les décoder ? » ; Haute Autorité de Santé, syndrome du bébé secoué (recommandation de bonne pratique) ; solidarites.gouv.fr, Allo Parents Bébé ; ² ANSES, « Sprays et diffuseurs à base d'huiles essentielles : l'Anses appelle à la vigilance ». ; ² ANSES, « Huiles essentielles : risques et précautions » (huiles essentielles déconseillées aux enfants, conseil d'un professionnel de santé avant tout usage).."
     }
   ]
 }

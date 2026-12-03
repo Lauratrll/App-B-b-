@@ -12,17 +12,18 @@
       "categorie": "sepa",
       "situation": "Le pic de l'angoisse / Je ne peux plus quitter la pièce",
       "titre": "Annoncer, partir, revenir",
-      "explication": "Il pleure dès que tu quittes la pièce, te suit partout, panique quand une porte se ferme. Cette angoisse apparaît vers 8 mois, avec un pic entre 10 et 18 mois, et elle vient d'un progrès : il a compris que tu continues d'exister quand il ne te voit plus. Ce qu'il n'a pas encore, c'est la certitude que tu reviens. Cette certitude ne se construit pas par le raisonnement, elle se construit par l'expérience : autant de départs suivis d'un retour, autant de fois où la chose se vérifie.",
-      "ancrage": "Être réclamée en permanence, ne plus pouvoir aller aux toilettes seule, cela devient lourd au bout de quelques semaines, et l'agacement qui monte n'enlève rien à ton lien avec lui. Ce qui l'apaise n'est pas de rester collée, c'est de partir et de revenir souvent.",
+      "explication": "Il pleure dès que tu quittes la pièce, te suit partout, panique quand une porte se ferme, parfois avant même que tu aies bougé. Cette angoisse vient d'un progrès : il a compris que tu continues d'exister quand il ne te voit plus. Ce qu'il n'a pas encore, c'est **la certitude que tu reviens**. Elle ne se construit pas par le raisonnement mais **par l'expérience** : autant de départs suivis d'un retour, autant de preuves.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : la séquence du départ",
+        "titre": "Action immédiate : annoncer, partir, revenir",
         "etapes": [
-          "Annoncer chaque départ avec la même phrase : « je pars, je reviens », même pour 2 minutes.",
-          "Partir pour de bon : sans revenir sur tes pas, sans rallonger.",
-          "Continuer à parler depuis l'autre pièce : ta voix maintient le lien pendant que tu n'es pas visible.",
+          "Annoncer chaque départ : toujours la même phrase, « je pars, je reviens », même pour un court moment.",
+          "Garder un corps calme : voix basse, gestes lents, ta détente est le premier signal qu'il lit.",
+          "Partir pour de bon : sans revenir sur tes pas, sans rallonger l'au revoir.",
+          "Parler depuis l'autre pièce : ta voix maintient le lien pendant que tu n'es pas visible.",
           "Nommer le retour : « je suis partie, je suis revenue », à chaque fois.",
+          "S'il est déjà en pleine panique : le prendre, rester immobile, une main posée sur son dos, et attendre que son corps se relâche avant de parler.",
           "Recommencer plusieurs fois par jour : ce sont les répétitions courtes qui l'entraînent."
         ]
       },
@@ -40,23 +41,21 @@
         "Jouer à coucou souvent dans la journée : c'est l'entraînement direct à la disparition suivie du retour.",
         "Cacher un objet sous un linge devant lui : il apprend que ce qui disparaît continue d'exister.",
         "Confier de courts moments à un autre adulte : la fréquence compte plus que la durée.",
-        "Compter en semaines : ce pic s'atténue, à un rythme propre à chaque enfant."
+        "Compter en semaines : cette angoisse s'atténue, à un rythme propre à chaque enfant."
       ],
       "principe": "La confiance dans le retour ne s'explique pas, elle s'expérimente. Chaque départ annoncé suivi d'un retour est une preuve de plus ; chaque départ évité en retire une.",
       "erreurs_a_eviter": [
         "Éviter toute séparation pour ne pas le perturber : il n'a alors aucune occasion de vérifier que tu reviens.",
         "Partir en cachette : la disparition sans signal lui apprend à surveiller ton départ au lieu de jouer.",
-        "Y voir un problème d'éducation : cette angoisse apparaît chez les bébés bien entourés, elle est le signe d'un lien qui fonctionne."
+        "Y voir un problème d'éducation : cette angoisse apparaît chez des bébés bien entourés, elle est le signe d'un lien qui fonctionne."
       ],
-      "consulter_si": "Consulter si : bébé ne se calme jamais, même à ton retour, ou ne cherche jamais ton visage ni ta voix → pédiatre ou PMI.",
-      "source": "Source : 1000-premiers-jours.fr (ministère chargé de la Santé), les étapes du développement de bébé ; Le Manuel MSD (édition professionnelle), « Anxiété de séparation et peur de l'étranger », D. M. Consolini, relu par A. R. Pekarsky, mars 2025."
+      "consulter_si": "Consulter si : bébé ne se calme jamais, même à ton retour, paraît éteint, ou ne cherche jamais ton visage ni ta voix → pédiatre ou PMI."
     },
     {
       "categorie": "sepa",
       "situation": "Le refus de l'autre parent / Il le repousse, vers moi",
       "titre": "Ce qui la renverse, c'est la présence",
-      "explication": "Il hurle dès que l'autre parent le prend, se tend vers toi, le repousse des deux mains. Entre huit et douze mois, beaucoup de bébés concentrent leur attachement sur une figure principale, celle qui les a le plus souvent apaisés jusque-là. Ce n'est pas une préférence définitive, et cela ne dit rien de la qualité du lien avec l'autre parent. Ce qui compte, c'est ce qui se passe ensuite : plus l'adulte rejeté s'efface, moins le bébé a d'occasions d'apprendre qu'il est apaisant lui aussi.",
-      "ancrage": "Se faire repousser par son enfant, jour après jour, fait mal, et beaucoup de parents n'osent pas le dire. Ce n'est pas un jugement sur lui, et cela se renverse par la présence, pas par le retrait.",
+      "explication": "Il hurle dès que l'autre parent le prend, se tend vers toi, le repousse des deux mains. À cet âge, beaucoup de bébés concentrent leur attachement sur **la figure qui les a le plus souvent apaisés**. Ce n'est pas une préférence définitive, et cela ne dit rien de la qualité du lien avec l'autre parent. Ce qui compte, c'est la suite : **plus l'adulte rejeté s'efface, moins le bébé a d'occasions d'apprendre qu'il est apaisant lui aussi**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -65,7 +64,8 @@
           "Confier des séquences complètes : le bain, le coucher, une sortie, du début à la fin.",
           "Quitter la pièce, voire la maison : tant que tu es visible, il te réclame.",
           "Ne rien corriger : ni conseil pendant, ni commentaire après.",
-          "Tenir pendant les protestations : les premières minutes sont les plus difficiles, et elles passent.",
+          "Tenir pendant les protestations : les premiers instants sont les plus durs.",
+          "Recommencer souvent : de petits moments répétés valent mieux qu'un seul long.",
           "Recommencer souvent : plusieurs fois par semaine, plutôt que longtemps une fois."
         ]
       },
@@ -82,33 +82,33 @@
       "pour_aller_plus_loin": [
         "Nommer le mécanisme à voix haute entre adultes : dire d'où cela vient enlève une bonne part de la blessure.",
         "Se méfier de la place d'irremplaçable : plus une seule personne sait faire, plus la charge lui revient entièrement.",
-        "Laisser l'autre faire autrement : un bébé s'adapte très bien à deux façons de faire différentes.",
-        "Savoir que cela s'inverse : les préférences se déplacent souvent d'un parent à l'autre au fil des mois."
+        "Laisser l'autre faire autrement : un bébé s'adapte à deux façons de faire différentes.",
+        "Savoir que cela bouge : les préférences se déplacent souvent d'un parent à l'autre au fil des mois."
       ],
       "principe": "Un lien se construit dans les moments où l'on est seul avec l'enfant. Se retirer devant le refus prive l'adulte des occasions qui feraient changer les choses.",
       "erreurs_a_eviter": [
         "Reprendre bébé dès qu'il pleure avec l'autre parent : il apprend que pleurer met fin au moment.",
         "Rester dans la pièce pour rassurer : ta présence l'empêche d'investir l'autre adulte.",
-        "Corriger la façon de faire de l'autre : il perd sa confiance, et le bébé la perçoit."
+        "Corriger la façon de faire de l'autre : il perd confiance, et le bébé le perçoit."
       ],
-      "consulter_si": "Consulter si : l'autre parent se sent durablement exclu, triste ou détaché → en parler au médecin traitant, à la sage-femme ou à la PMI.",
-      "source": "Source : ameli.fr (Assurance Maladie), la dépression périnatale : reconnaître les signes et trouver de l'aide."
+      "consulter_si": "Consulter si : l'autre parent se sent durablement exclu, triste ou détaché (les pères aussi peuvent traverser une dépression après une naissance¹, souvent avec de l'irritabilité, de la colère ou du retrait²) → en parler au médecin traitant, à la sage-femme ou à la PMI, ou appeler Allo Parents Bébé (0 800 00 34 56, gratuit).",
+      "source": "Source : ¹ la dépression post-partum peut aussi toucher les pères, sante.fr, « Le baby blues et la dépression post-partum » (Santé publique France, 1000 premiers jours) ; ² symptômes plus typiques chez les pères, Psycom, « Santé mentale, grossesse et parentalité » (brochure, 2025)."
     },
     {
       "categorie": "sepa",
       "situation": "Le matin à la crèche / Il hurle en me lâchant la main",
       "titre": "Court, identique, prévisible",
-      "explication": "Il s'accroche, il hurle, il te regarde partir. Ce moment est difficile pour tout le monde, et il obéit à une règle simple : ce qui apaise un tout-petit, c'est la prévisibilité. Un au revoir qui s'étire, avec des retours en arrière et des explications qui s'allongent, maintient la situation ouverte et prolonge sa détresse, parce qu'il ne sait plus si tu pars ou si tu restes. Un au revoir court et toujours identique referme la question.",
-      "ancrage": "Partir pendant qu'il pleure demande beaucoup, et la culpabilité qui suit dans la voiture est partagée par presque tous les parents qui font garder leur enfant. Ce que tu peux lui offrir de plus utile, c'est un départ clair et toujours le même.",
+      "explication": "Il s'accroche, il hurle, il te regarde partir. Ce moment est dur pour tout le monde, et il obéit à une règle simple : **ce qui apaise un tout-petit, c'est la prévisibilité**. Un au revoir qui s'étire, avec des retours en arrière et des explications qui s'allongent, maintient la situation ouverte, parce qu'il ne sait plus si tu pars ou si tu restes. Un au revoir **court et toujours identique** referme la question.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : le rituel du matin",
         "etapes": [
           "Une séquence très courte : une phrase, un baiser, un geste, toujours dans le même ordre.",
-          "Le confier au même adulte quand c'est possible : le visage connu fait la moitié du travail.",
+          "Le confier au même adulte quand c'est possible : le visage connu fait une grande partie du travail.",
           "Partir franchement après le rituel : sans revenir sur tes pas, sans le reprendre.",
           "Lui dire que tu reviens : la même phrase chaque matin, y compris s'il pleure.",
+          "Prendre des nouvelles plus tard : demander à l'équipe comment il va, plutôt que rester avec l'image de ses pleurs.",
           "Demander le soir combien de temps il a pleuré : la réponse rassure presque toujours."
         ]
       },
@@ -117,11 +117,11 @@
         "couleur_texte": "#085041",
         "titre": "Ce qui reste de toi",
         "etapes": [
-          "Glisser un tissu portant ton odeur dans son sac : pour les temps d'éveil, jamais dans le lit pendant le sommeil.",
-          "Faire le rituel toujours au même endroit : le même mètre carré du couloir devient un repère.",
+          "Glisser un tissu portant ton odeur dans son sac : pour les temps d'éveil, jamais dans le lit pendant le sommeil¹.",
+          "Faire le rituel toujours au même endroit : le même coin du couloir devient un repère.",
           "Poser une main sur son dos pendant la phrase d'au revoir : le contact accompagne le mot.",
-          "Le passer de bras en bras : il change de portage, pas d'univers, et cela vaut mieux que de le poser au sol.",
-          "Le prévenir juste avant : quelques secondes suffisent, mais elles évitent l'effet de surprise."
+          "Le prévenir juste avant de partir : cela évite l'effet de surprise.",
+          "Le passer de bras en bras : il change de portage, pas d'univers, et cela vaut mieux que de le poser au sol."
         ]
       },
       "pour_aller_plus_loin": [
@@ -136,14 +136,14 @@
         "Partir en cachette pour éviter les pleurs : il se met à surveiller ta présence toute la journée.",
         "Juger la garde à partir de ses pleurs de séparation : ces pleurs disent la séparation, pas le lieu."
       ],
-      "consulter_si": "Consulter si : bébé refuse de manger et de boire plusieurs jours de suite sur son lieu de garde, ou paraît éteint ou apathique → pédiatre ou PMI."
+      "consulter_si": "Consulter si : bébé refuse de manger et de boire plusieurs jours de suite sur son lieu de garde, ou paraît éteint ou apathique → pédiatre ou PMI.",
+      "source": "Source : ¹ rien dans le lit du bébé qui dort (ni doudou, ni couverture), sante.fr, « Le sommeil de bébé » (Santé publique France, 1000 premiers jours)."
     },
     {
       "categorie": "sepa",
       "situation": "Les retrouvailles tendues / Il tend les bras, repousse",
       "titre": "Deux émotions qui sortent ensemble",
-      "explication": "Tu arrives, il tend les bras vers toi, et à la seconde où tu le prends il se cambre et te repousse. Ce mouvement est contradictoire : il veut deux choses en même temps, venir vers toi et te faire sentir qu'il t'a attendue, et il n'a aucun moyen de trier ces deux élans. Ce n'est donc pas un rejet, et il ne cherche pas à te punir : c'est un mélange de soulagement et de colère qui sort d'un seul bloc, parce que rien en lui ne sait encore les séparer.",
-      "ancrage": "Se faire repousser au moment que l'on a attendu toute la journée serre le cœur. Il ne te punit pas : il te montre, avec les moyens qu'il a, que ton absence a compté.",
+      "explication": "Tu arrives, il tend les bras vers toi, et à la seconde où tu le prends il se cambre et te repousse. Ce mouvement est contradictoire : **il veut deux choses à la fois**, venir vers toi et te faire sentir qu'il t'a attendue, et il n'a aucun moyen de les trier. Ce n'est pas un rejet : c'est **un mélange de soulagement et de colère** qui sort d'un seul bloc.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -152,7 +152,7 @@
           "Le reposer sans insister : ne pas forcer le contact quand il se cambre.",
           "T'asseoir à sa hauteur, à côté de lui : disponible, sans le solliciter.",
           "Mettre des mots simples : « tu m'as attendue, tu es en colère, je suis là ».",
-          "Attendre qu'il vienne : il revient presque toujours de lui-même en quelques minutes.",
+          "Attendre qu'il vienne : le contact revient souvent de lui-même.",
           "L'accueillir sans commentaire quand il revient : ni reproche, ni excès de joie."
         ]
       },
@@ -164,13 +164,13 @@
           "Rester à portée de main sans le toucher : c'est lui qui rouvre le contact.",
           "Lui tendre une main ouverte, paume vers le haut : une proposition qu'il peut refuser.",
           "Accepter un contact partiel : un pied posé sur ta jambe est déjà des retrouvailles.",
-          "Reprendre le portage quand il grimpe : sans le serrer trop fort au début.",
-          "Finir par une main immobile dans son dos : la pression constante fait redescendre ce qui reste."
+          "Finir par une main immobile dans son dos : une pression douce et constante aide à redescendre.",
+          "Reprendre le portage quand il grimpe : sans le serrer trop fort au début."
         ]
       },
       "pour_aller_plus_loin": [
         "Prévenir la personne qui le garde que cela arrive : elle voit souvent un bébé calme jusqu'à ton arrivée.",
-        "Ne pas chercher à obtenir un sourire tout de suite : la joie revient après la décharge, jamais avant.",
+        "Ne pas chercher un sourire tout de suite : la joie revient après la décharge, pas avant.",
         "Reconnaître ce que ce moment te fait : ce sentiment de rejet est fréquent et rarement exprimé.",
         "Observer sur plusieurs jours : la même scène se rejoue et se raccourcit à mesure qu'il grandit."
       ],

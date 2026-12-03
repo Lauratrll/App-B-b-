@@ -12,16 +12,15 @@
       "categorie": "pleurs",
       "situation": "Les pleurs de fatigue / Je ne les vois pas venir",
       "titre": "Repérer les signes avant les cris",
-      "explication": "À 3 mois, un nouveau type de pleurs apparaît, et il piège beaucoup de parents : les pleurs de fatigue. Ils ne ressemblent pas à un appel. Ils sont geignards, irréguliers, sans vrai crescendo, et ils arrivent après des signes plus discrets que personne ne nous apprend à lire. On les prend souvent pour de la faim ou de l'ennui, alors on stimule, et tout empire. Un bébé sur-fatigué ne s'endort pas mieux : son système nerveux s'emballe, et l'endormissement devient beaucoup plus difficile.",
-      "ancrage": "Ces pleurs-là ne demandent ni jeu, ni nourriture, ni consolation active. Ils demandent le lit, et le plus tôt possible.",
+      "explication": "À 3 mois, tu commences à reconnaître ce que disent ses pleurs : faim, fatigue¹. Ceux de fatigue arrivent après des signes plus discrets : il bâille, pleure un peu, se frotte les yeux². On les prend souvent pour de la faim ou de l'ennui, alors on stimule, et tout s'emballe. Un bébé qui vient de boire et qui geint en bâillant a surtout besoin de dormir.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : coucher au bon moment",
         "etapes": [
-          "Repérer la signature : bâillements, regard qui se perd, frottement du visage, mouvements saccadés, pleurs geignards.",
+          "Repérer ses signes : bâillements, regard qui se perd, frottement du visage, mouvements saccadés².",
           "Baisser la stimulation : ni jeu, ni promenade, ni bras qui bougent, tout cela relance l'éveil.",
-          "Coucher sans attendre : dès les premiers signes, pas quand les pleurs deviennent forts.",
+          "Le coucher sans attendre : dès les premiers signes, avant que les pleurs deviennent forts².",
           "Accompagner sans animer : main posée, voix basse, immobilité."
         ]
       },
@@ -36,10 +35,9 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Observer son temps d'éveil : à 3 mois, il reste court, une heure trente en moyenne, avec de grandes variations d'un bébé à l'autre.",
-        "Noter les horaires pendant quelques jours : les signes précoces apparaissent toujours au même moment.",
-        "Éviter la sur-fatigue en fin de journée : c'est là qu'elle fait le plus de dégâts sur la nuit.",
-        "Distinguer de la faim : un bébé qui vient de boire et qui geint en bâillant n'a pas faim."
+        "Observer son temps d'éveil : à 3 mois il reste court, de l'ordre d'1 h 30 à 2 h, avec de grandes variations d'un bébé à l'autre.",
+        "Noter les horaires pendant quelques jours : ses signes reviennent souvent à peu près aux mêmes moments.",
+        "Surveiller la fin de journée : c'est là que la fatigue accumulée pèse le plus sur la nuit."
       ],
       "principe": "La fatigue se lit avant de s'entendre. Tant qu'on attend les pleurs pour coucher, on couche toujours avec un train de retard.",
       "erreurs_a_eviter": [
@@ -47,14 +45,14 @@
         "Proposer une tétée à chaque pleur, sans distinguer faim et fatigue.",
         "Se fier à l'horloge plutôt qu'à ses signes : le bon moment se déplace d'un jour à l'autre."
       ],
-      "consulter_si": "Consulter si : bébé pleure de façon inconsolable plusieurs heures, s'il ne dort quasiment pas, s'il présente de la fièvre, refuse de boire, ne prend pas de poids, ou paraît anormalement mou → pédiatre ou PMI, le 15 si l'état général se dégrade."
+      "consulter_si": "Consulter si : les pleurs s'accompagnent d'un ventre tendu, d'un bébé qui se tortille ou ne bouge pas comme d'habitude, qui ne mange pas ou ne dort pas, vomit ou a de la fièvre³ → pédiatre ou PMI ; le 15 si l'état général se dégrade.",
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Le développement psychomoteur des enfants de la naissance à 3 mois » (2025) ; ² sante.fr, mpedia (AFPA), « Quel est le rythme de sommeil de mon bébé ? » ; ³ sante.fr, Santé publique France – 1000 Premiers Jours, « Calmer les pleurs de bébé »."
     },
     {
       "categorie": "pleurs",
       "situation": "Les vagues de pleurs / Il s'arrête puis repart",
       "titre": "Tenir une seule réponse jusqu'au bout",
-      "explication": "Il se calme, tu souffles, et il repart. Trois fois, cinq fois, pendant une heure. Cette décharge par vagues est déroutante parce qu'elle donne l'impression que rien ne fonctionne. En réalité, chaque vague est une décharge de tension qui descend d'un cran.",
-      "ancrage": "Tenir sans rien changer demande beaucoup, et l'envie de tout essayer vient justement du sentiment de ne rien faire. Chaque vague qui retombe est pourtant un cran de tension en moins, même si cela ne se voit pas.",
+      "explication": "Il se calme, tu souffles, et il repart. Trois fois, cinq fois, pendant une heure. Cette décharge par vagues est déroutante, parce qu'elle donne l'impression que rien ne fonctionne. Un bébé en bonne santé peut pleurer 2 à 3 heures par jour¹, et chaque vague qui retombe est souvent une tension de moins, même si cela ne se voit pas.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -80,24 +78,22 @@
       },
       "pour_aller_plus_loin": [
         "Se relayer par tranches : 20 minutes chacun, montre en main, la constance vient du relais, pas de l'endurance.",
-        "Se rappeler la trajectoire : les décharges s'espacent nettement dans les mois qui viennent.",
-        "Mesurer autrement : rester présent.e pendant les pleurs est déjà une réponse complète.",
+        "Se rappeler la trajectoire : les pleurs atteignent leur maximum vers 6 semaines puis diminuent¹, et ceux du soir s'atténuent vers 3 à 4 mois².",
         "Protéger l'après : une fois la vague passée, laisser le calme s'installer sans relancer d'activité."
       ],
       "principe": "Un bébé qui décharge n'attend pas une solution, il attend de finir. La réponse qui échoue le moins est celle qu'on ne change pas en cours de route.",
       "erreurs_a_eviter": [
         "Changer de technique toutes les 2 minutes : chaque nouvel essai relance la vague au lieu de la laisser descendre.",
-        "Bercer de plus en plus fort quand la vague monte : aucune secousse n'est anodine."
+        "Bercer de plus en plus fort quand la vague monte : un bébé ne se secoue jamais, même une seconde³."
       ],
       "consulter_si": "Consulter si : les pleurs sont inconsolables plusieurs heures par jour, s'ils s'accompagnent de fièvre, de vomissements, d'un refus de boire, d'une cassure de la courbe de poids, ou d'un bébé anormalement mou → pédiatre, le 15 si l'état se dégrade. Si tu sens la perte de contrôle monter : poser bébé sur le dos dans son lit, sortir de la pièce, appeler Allo Parents Bébé (0 800 00 34 56).",
-      "source": "Source : Haute Autorité de Santé, recommandation de bonne pratique « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
+      "source": "Source : ¹ sante.fr, Santé publique France – 1000 Premiers Jours, « Calmer les pleurs de bébé » ; ² sante.fr, mpedia (AFPA), « Coliques et pleurs du nourrisson, comment les décoder ? » ; ³ Haute Autorité de Santé, recommandation de bonne pratique « Syndrome du bébé secoué ou traumatisme crânien non accidentel par secouement »."
     },
     {
       "categorie": "pleurs",
       "situation": "La recherche du regard / Il pleure s'il ne me voit pas",
       "titre": "Répondre par la voix depuis l'autre pièce",
-      "explication": "Ton bébé pleure dès que tu sors de son champ de vision, et se calme dès que tu reviens. C'est une étape : il commence à percevoir que tu existes, mais pas encore que tu continues d'exister quand il ne te voit plus. Cette permanence-là se construira progressivement dans les mois qui viennent. En attendant, quand tu disparais de sa vue, tu disparais tout court : c'est un cerveau qui n'a pas encore l'outil.",
-      "ancrage": "Il ne te réclame pas : il te perd. Ta voix, depuis l'autre pièce, est la preuve qu'il attend, et il l'attend souvent plusieurs fois par jour.",
+      "explication": "Ton bébé pleure dès que tu sors de son champ de vision, et se calme dès que tu reviens. À cet âge, il réagit à ta voix et aux présences familières, et il s'arrête de pleurer au son de ta voix¹. Savoir qu'un objet existe toujours quand on ne le voit pas ne vient qu'à partir de 6 mois environ² : jusque-là, ce qui le rassure, c'est ta voix.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -128,18 +124,18 @@
       ],
       "principe": "Ce qui rassure un bébé de 3 mois, ce n'est pas la présence permanente, c'est la continuité. Une voix, une phrase toujours la même, un départ annoncé : autant de preuves qu'il peut apprendre à te faire confiance à distance.",
       "erreurs_a_eviter": [
-        "Partir en silence pour éviter les pleurs : la disparition brusque augmente l'insécurité.",
-        "Le prendre dans les bras à chaque appel : il n'apprend alors à se rassurer que par le contact.",
-        "Penser qu'il pleure pour te retenir : à 3 mois, il t'appelle plutôt qu'il ne calcule."
+        "Partir en silence pour éviter les pleurs : la disparition brusque l'inquiète davantage.",
+        "Le laisser pleurer pour qu'il s'habitue à ton absence : il a besoin de sentir que tu réponds.",
+        "Penser qu'il pleure pour te retenir : à 3 mois, il t'appelle."
       ],
-      "consulter_si": "Consulter si : bébé ne se calme jamais, même quand tu reviens, s'il ne cherche jamais ton visage ni ta voix, s'il ne réagit pas aux bruits forts, ou s'il paraît anormalement mou ou éteint → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition et de la vision."
+      "consulter_si": "Consulter si : bébé ne se calme jamais, même quand tu reviens, s'il ne cherche jamais ton visage ni ta voix, s'il ne réagit pas aux bruits forts, ou s'il paraît anormalement mou ou éteint → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition et de la vision³.",
+      "source": "Source : ¹ sante.fr, Santé publique France – 1000 Premiers Jours, « Les étapes du développement de bébé » (2025) ; ² HealthLink BC (Canada), « Développement de l'enfant : de la naissance à 6 ans », source canadienne, la France ne précise pas cet âge ; ³ sante.fr, mpedia (AFPA), « De la naissance à 2 mois : début du langage » : en cas de doute (absence de réaction aux sons, manque d'interaction), consulter."
     },
     {
       "categorie": "pleurs",
       "situation": "Les cris aigus / Il rit, puis il crie très fort",
       "titre": "Un signal de surcharge, pas de douleur",
-      "explication": "Il rit, il gazouille, et soudain il pousse des cris aigus, brefs, presque stridents. Beaucoup de parents y entendent une douleur et se mettent à chercher ce qui fait mal. Ces cris-là ont pourtant une signature reconnaissable : ils arrivent au sommet d'un moment agréable, ils sont courts et répétés, le visage reste ouvert et mobile, et ils cèdent dès que le niveau baisse autour de lui. Un cri de douleur ne ressemble pas à cela : il est plus long, le corps se raidit, le visage se ferme, et il ne s'arrête pas parce qu'on a baissé la voix.",
-      "ancrage": "Ce cri t'inquiète parce qu'il ressemble à un cri de mal. Regarde son visage : s'il reste ouvert, ce n'est pas la douleur qui parle.",
+      "explication": "Il rit, il gazouille, et soudain il pousse des cris aigus, brefs, presque stridents. Entre 3 et 6 mois, un bébé rit et crie quand il est heureux¹ : ces cris, en plein jeu, sont le plus souvent de l'excitation. Quand le plaisir déborde, ils peuvent virer aux pleurs. Un cri de douleur se reconnaît autrement : il dure, le corps se raidit, le visage se ferme, et il ne cède pas quand on baisse le niveau.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -147,7 +143,7 @@
         "etapes": [
           "Regarder son visage : ouvert et mobile, c'est la surcharge ; fermé et plissé, c'est autre chose.",
           "Baisser d'un cran : ta voix, tes mouvements, la lumière si c'est possible.",
-          "Attendre 10 secondes : un cri de surcharge décroît, un cri de douleur non.",
+          "Attendre 10 secondes : s'il s'agit d'excitation, le cri décroît ; sinon, il continue.",
           "Le prendre contre toi, immobile : sans bercer et sans parler.",
           "Si rien ne cède : sortir de la logique du jeu et chercher ailleurs."
         ]
@@ -164,25 +160,25 @@
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir la différence : un cri de surcharge vient après un bon moment, jamais de nulle part.",
+        "Retenir la différence : un cri d'excitation vient après un bon moment, il ne tombe pas de nulle part.",
         "Compter les épisodes : plusieurs par jour sans lien avec un échange, c'est autre chose.",
-        "Regarder l'heure : les cris de fin de journée relèvent presque toujours de la fatigue accumulée.",
+        "Regarder l'heure : en fin de journée, c'est souvent la fatigue accumulée.",
         "Filmer 30 secondes si tu doutes : une vidéo vaut mieux qu'une description pour le professionnel."
       ],
-      "principe": "Un cri de surcharge arrive au sommet du plaisir et cède quand l'environnement baisse.",
+      "principe": "Un cri d'excitation arrive au sommet du plaisir et cède quand le niveau baisse autour de lui.",
       "erreurs_a_eviter": [
         "Chercher une douleur avant d'avoir baissé le niveau : le test le plus simple passe en premier.",
         "Répondre au cri par plus de stimulation : parler plus fort, agiter un jouet, relancer.",
-        "Le laisser crier pour qu'il se fatigue : à 3 mois, la surcharge ne se vide pas toute seule."
+        "Le laisser crier pour qu'il se fatigue : à 3 mois, il a besoin d'aide pour redescendre."
       ],
-      "consulter_si": "Consulter si : les cris surviennent en dehors de tout échange, s'ils s'accompagnent d'un corps raide, d'un refus de boire, de vomissements ou de fièvre, ou s'ils ne cèdent jamais quand l'environnement baisse → pédiatre ou médecin traitant."
+      "consulter_si": "Consulter si : les cris surviennent en dehors de tout échange, s'ils s'accompagnent d'un corps raide, d'un bébé qui ne mange pas, vomit ou a de la fièvre², ou s'ils ne cèdent jamais quand l'environnement baisse → pédiatre ou médecin traitant.",
+      "source": "Source : ¹ HealthLink BC (Canada), « Développement de l'enfant : de la naissance à 6 ans » (3 à 6 mois : rit et crie quand il est heureux), source canadienne ; ² sante.fr, Santé publique France – 1000 Premiers Jours, « Calmer les pleurs de bébé »."
     },
     {
       "categorie": "pleurs",
       "situation": "L'après-supermarché / Il est inconsolable au retour",
-      "titre": "Anticiper la saturation plutôt que la consoler",
-      "explication": "Une heure au supermarché, et il s'effondre en rentrant, ou pire, il hurle dans la voiture. Un lieu comme celui-là cumule ce qu'un bébé de 3 mois ne sait pas encore trier : néons, musique, annonces au micro, dizaines de visages penchés sur la poussette, chaud dehors et froid au rayon frais. Pendant la sortie, il encaisse. Ce qui explose au retour a été accumulé pendant tout ce temps, et cela ne se rattrape pas avec un câlin de plus.",
-      "ancrage": "Ce n'est pas une sortie ratée : c'est un système nerveux qui a absorbé plus qu'il ne peut traiter. On dose avant, on décharge après.",
+      "titre": "Prévoir du calme avant, pendant, après",
+      "explication": "Une heure au supermarché, et il s'effondre en rentrant, ou pire, il hurle dans la voiture. Néons, musique, annonces, visages penchés sur la poussette : c'est un exemple parmi d'autres de lieu très stimulant, et chaque bébé y réagit à sa façon. Quand les pleurs arrivent au retour, c'est souvent qu'il a eu beaucoup à recevoir. Un environnement apaisant l'aide à retrouver son calme¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -212,25 +208,25 @@
         "Le protéger visuellement : capote de poussette, portage face à toi, moins de visages, moins de lumière.",
         "Prévoir la décompression : rentrer directement, sans enchaîner une autre activité."
       ],
-      "principe": "Un bébé absorbe tout et ne trie rien. Ce n'est pas le nombre de sorties qui compte, c'est le temps de calme qu'on laisse entre elles.",
+      "principe": "Un lieu très stimulant se paie souvent au retour : on protège, on raccourcit, on laisse du calme ensuite.",
       "erreurs_a_eviter": [
         "Réveiller bébé pour partir faire des courses : il part sans réserve et craque plus vite.",
         "Le tourner face au monde en portage dans un lieu bruyant : il ne peut plus se protéger du regard."
       ],
-      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, s'il refuse de boire, s'il présente de la fièvre, ou s'il paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence."
+      "consulter_si": "Consulter si : bébé reste inconsolable plusieurs heures malgré le retour au calme, s'il refuse de boire, s'il présente de la fièvre, ou s'il paraît anormalement mou ou difficile à réveiller → pédiatre, le 15 selon l'urgence.",
+      "source": "Source : ¹ sante.fr, mpedia (AFPA), « Pleurs de mon enfant, les comprendre et les calmer » (2025) : créer un environnement apaisant."
     },
     {
       "categorie": "pleurs",
       "situation": "L'écran allumé / Il pleure devant la télévision en fond",
       "titre": "Couper la source, pas le distraire",
-      "explication": "Le carnet de santé est clair : pas d'écran avant 3 ans. Cette règle ne concerne pas seulement les écrans que bébé regarde. Une télévision allumée en fond, même s'il ne la fixe pas, perturbe son attention, réduit le temps qu'il passe à jouer et à explorer, et diminue le nombre de mots que les adultes lui adressent. Pour un bébé de 3 mois, un écran est une source de stimulation qu'il ne peut ni filtrer ni fuir : lumière changeante, sons brusques, rythme impossible à suivre.",
-      "ancrage": "Ce n'est pas une question de discipline parentale, c'est une question de charge sensorielle. Un écran allumé en fond n'est jamais neutre pour un bébé.",
+      "explication": "Avant 3 ans, l'exposition aux écrans est proscrite, y compris en bruit de fond¹. Devant un écran, bébé est passif : personne pour l'imiter, répondre à ses sourires, joindre le geste à la parole². À 3 mois, une télévision allumée en fond est une source de lumière et de sons qu'il ne peut ni filtrer ni fuir. Ton propre smartphone compte aussi : il peut interférer avec vos échanges³.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : couper la source",
         "etapes": [
-          "Éteindre, pas baisser : un écran en sourdine reste une source de lumière changeante.",
+          "Éteindre, pas baisser : en sourdine, l'image continue de changer.",
           "Retirer bébé du champ : le sortir de la pièce si l'écran ne peut pas être éteint.",
           "Revenir au calme : lumière basse, silence, contact.",
           "Laisser le trop-plein sortir : les pleurs peuvent continuer un moment après l'extinction.",
@@ -250,16 +246,15 @@
       },
       "pour_aller_plus_loin": [
         "Repérer les moments à risque : le repas, le trajet en poussette, la fin de journée, là où l'écran s'allume presque tout seul.",
-        "Inclure le bruit de fond : une télévision allumée sans être regardée perturbe son attention et son jeu.",
-        "Surveiller ton propre écran : un parent absorbé par son téléphone parle beaucoup moins à son bébé."
+        "Garder ton téléphone hors de vos échanges : il interfère avec les interactions avec ton bébé³."
       ],
-      "principe": "Ce qu'un écran prend à un bébé ne se voit pas sur le moment : du temps de jeu, du regard échangé, des mots qu'on ne lui adresse plus. Éteindre coûte moins cher que compenser.",
+      "principe": "Ce qu'un écran prend à un bébé, ce sont des échanges : du regard, de la voix, du jeu. Éteindre coûte moins cher que compenser.",
       "erreurs_a_eviter": [
-        "Utiliser une vidéo pour calmer les pleurs ou occuper bébé : l'apaisement est immédiat, et le contrecoup arrive après.",
-        "Croire qu'un contenu « pour bébé » est adapté avant 3 ans : aucun ne l'est."
+        "Utiliser une vidéo pour calmer ses pleurs ou l'occuper : il se calme, captivé par le rythme des images, mais il n'échange avec personne.",
+        "Croire qu'un contenu « pour bébé » est adapté avant 3 ans : le conseil vaut pour tous les contenus¹."
       ],
       "consulter_si": "Consulter si : bébé fixe les écrans de façon soutenue et ne réagit plus à ton visage ni à ta voix, s'il paraît absent ou éteint, s'il ne sourit pas vers trois mois, ou s'il ne réagit pas aux bruits forts → pédiatre ou PMI, qui pourra proposer un contrôle de l'audition et de la vision.",
-      "source": "Source : Haut Conseil de la santé publique, avis sur les effets de l'exposition des enfants et des jeunes aux écrans."
+      "source": "Source : ¹ ministères du Travail, de la Santé et des Solidarités, « Écrans : des risques pour la santé physique et mentale des enfants » (mis à jour 31/03/2026) ; ² sante.fr, mpedia (AFPA), « Progrès du langage de 2 à 12 mois » ; ³ Santé publique France, La santé en action n° 474, dossier « Grandir avec les écrans » (juillet-septembre 2026)."
     }
   ]
 }

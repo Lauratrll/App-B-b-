@@ -12,14 +12,14 @@
       "categorie": "parent",
       "situation": "La fatigue des six mois / Je n'arrive plus à récupérer",
       "titre": "Reprendre du sommeil dans la journée",
-      "explication": "Tu t'es surprise à ne plus savoir quel jour on est. Pas une seconde d'inattention : vraiment, pendant plusieurs secondes, tu as cherché. À six mois, la fatigue n'est plus un accident, c'est un état. Et la nuit, souvent, ne peut pas encore être réparée : les réveils sont là, ils appartiennent à cet âge, et attendre qu'ils cessent pour aller mieux revient à attendre des mois. Il reste pourtant un terrain qu'on n'exploite presque jamais : la journée. Une courte sieste, même sans endormissement complet, remonte réellement la vigilance et l'humeur, et ne dégrade pas la nuit suivante tant qu'elle reste courte et qu'elle n'est pas prise trop tard. Ce n'est pas une solution élégante, et cela ne remplace pas une nuit. Mais c'est ce qui est disponible maintenant, et cela se prend.",
+      "explication": "Tu t'es surprise à ne plus savoir quel jour on est. Pas une seconde d'inattention : pendant plusieurs secondes, tu as cherché. À 6 mois, **la fatigue n'est plus un accident, c'est un état**. Et la nuit ne peut souvent pas encore être réparée : les réveils appartiennent à cet âge. Attendre qu'ils cessent pour aller mieux revient à attendre des mois. Il reste **un terrain qu'on n'exploite presque jamais : la journée**. Une courte sieste, même sans endormissement complet, aide à retrouver de la vigilance et de l'humeur. Elle ne remplace pas une nuit, mais elle est disponible maintenant.",
       "ancrage": "Attendre que les nuits s'arrangent pour récupérer, c'est repousser le moment d'aller mieux de plusieurs mois. Ce qui est disponible aujourd'hui, c'est la journée, et elle vaut mieux que rien.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
         "couleur_texte": "#72243E",
         "titre": "Action immédiate : installer la sieste courte",
         "etapes": [
-          "Viser 20 minutes, pas plus : au-delà, le réveil est difficile et la nuit peut en pâtir.",
+          "Viser 20 minutes, pas plus : au-delà, le réveil est difficile.",
           "La caler sur sa première sieste : c'est le créneau qui existe déjà, pas un créneau à créer.",
           "Mettre un réveil avant de s'allonger : sans lui, on ne s'autorise pas à s'endormir.",
           "S'allonger même sans dormir : les yeux fermés à l'horizontale font déjà une partie du travail.",
@@ -32,32 +32,32 @@
         "titre": "Quand il n'y a aucun créneau",
         "etapes": [
           "S'asseoir et fermer les yeux 3 minutes : le dos appuyé, les mains posées, sans rien faire d'autre.",
-          "Sortir à la lumière du jour : elle relève la vigilance mieux qu'une boisson.",
-          "Bouger 5 minutes : marcher réveille davantage qu'un café en fin de journée.",
-          "Boire de l'eau avant tout autre chose : la déshydratation imite exactement la fatigue.",
+          "Sortir à la lumière du jour : quelques minutes dehors relèvent la vigilance.",
+          "Boire de l'eau : un verre avant tout autre chose.",
           "Baisser le niveau de la journée : une chose enlevée vaut une demi-heure gagnée."
         ]
       },
       "pour_aller_plus_loin": [
-        "Regarder l'accueil occasionnel près de chez toi : les haltes-garderies et beaucoup de crèches accueillent quelques heures sans contrat régulier. Les lieux se cherchent sur monenfant.fr.",
-        "Négocier une matinée par mois : quelqu'un prend le relais, tu dors. C'est le rendez-vous le plus utile de tout le mois.",
-        "Se coucher 30 minutes plus tôt trois soirs par semaine : plus atteignable qu'une bonne nuit, et plus efficace qu'une grasse matinée isolée.",
-        "Repérer ce qui vole du sommeil : le téléphone du soir en prend souvent bien plus qu'on ne croit.",
+        "Regarder l'accueil occasionnel près de chez toi : haltes-garderies et beaucoup de crèches accueillent quelques heures sans contrat régulier. Les lieux se cherchent sur monenfant.fr¹.",
+        "Négocier une matinée par mois : quelqu'un prend le relais, tu dors.",
+        "Se coucher 30 minutes plus tôt trois soirs par semaine : plus atteignable qu'une bonne nuit.",
+        "Repérer ce qui vole du sommeil : le téléphone du soir en prend souvent plus qu'on ne croit.",
         "Prendre au sérieux la somnolence au volant : elle se dit au médecin, et elle change les décisions de trajet."
       ],
       "principe": "Quand la nuit reste hors de portée, c'est la journée qui devient le terrain de récupération. Une sieste courte et régulière fait plus qu'une longue nuit espérée.",
       "erreurs_a_eviter": [
-        "Attendre le week-end pour tout rattraper : la dette produit ses effets chaque jour de la semaine.",
+        "Attendre le week-end pour tout rattraper : la fatigue pèse chaque jour de la semaine.",
         "Utiliser la sieste de bébé uniquement pour les tâches : la maison peut attendre, la fatigue non.",
-        "Dormir une heure en pleine journée : le réveil est plus dur et la nuit se dégrade."
+        "Dormir une heure en pleine journée : le réveil est plus dur et la nuit peut en pâtir."
       ],
-      "consulter_si": "Consulter si : la fatigue s'accompagne d'une tristesse qui s'installe, d'infections à répétition ou de douleurs persistantes → médecin sans attendre. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : la fatigue s'accompagne d'une tristesse qui s'installe, d'infections à répétition ou de douleurs persistantes → médecin sans attendre. Allo Parents Bébé, 0 800 00 34 56, gratuit.",
+      "source": "Source : ¹ accueil occasionnel et lieux d'accueil, monenfant.fr (Caisse nationale des allocations familiales)."
     },
     {
       "categorie": "parent",
       "situation": "La charge mentale qui déborde / J'anticipe sans arrêt",
       "titre": "Décider une fois plutôt que chaque jour",
-      "explication": "Tu es assise, il dort, la maison est calme. Et tu es en train de te demander s'il reste des couches de cette taille. Ce qui use, à six mois, ce n'est pas la difficulté des décisions, c'est leur nombre. Que met-on dans le sac, que mange-t-on ce soir, quel jour est le rendez-vous, qui va le chercher jeudi. Prises une par une, aucune n'est lourde. Additionnées, elles occupent la tête du matin au soir et empêchent de se poser même quand tout est calme. Il existe une sortie très concrète : transformer une décision répétée en décision prise une seule fois. Un sac dont le contenu est fixe ne se pense plus. Une semaine dont les repas sont attribués à des jours ne se pense plus non plus. Ce qui devient une habitude cesse d'occuper de la place.",
+      "explication": "Tu es assise, il dort, la maison est calme. Et tu te demandes s'il reste des couches de cette taille. Ce qui use, à 6 mois, ce n'est pas la difficulté des décisions, **c'est leur nombre** : que met-on dans le sac, que mange-t-on ce soir, quel jour est le rendez-vous, qui va le chercher jeudi. Prises une par une, aucune n'est lourde. Additionnées, elles occupent la tête du matin au soir. Une sortie très concrète : **transformer une décision répétée en décision prise une seule fois**. Un sac au contenu fixe ne se pense plus, ni une semaine dont les repas sont attribués à des jours.",
       "ancrage": "Ce n'est pas de l'anxiété. Tu anticipes parce que trente petites décisions par jour reposent sur une seule personne, et c'est toi. Une tête qui ne se pose pas n'est pas une tête inquiète, c'est une tête qui n'a jamais été relayée.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -65,9 +65,9 @@
         "titre": "Action immédiate : figer trois choses cette semaine",
         "etapes": [
           "Fixer le contenu du sac : une liste collée dedans, on remplace ce qui manque, on ne réfléchit plus.",
-          "Attribuer les repas à des jours : le même dîner le même jour de la semaine, cela supprime sept décisions.",
+          "Attribuer les repas à des jours : le même dîner le même jour de la semaine supprime sept décisions.",
           "Mettre tous les rendez-vous dans un agenda partagé : ce qui est visible par deux cesse d'être porté par un seul.",
-          "Programmer les rachats récurrents : couches, lait, lessive. Une alerte mensuelle vaut mieux qu'une vérification quotidienne.",
+          "Programmer les rachats récurrents : couches, lait, lessive, une alerte mensuelle plutôt qu'une vérification quotidienne.",
           "Écrire la routine du soir dans l'ordre : elle se déroule ensuite toute seule, y compris quand ce n'est pas toi."
         ]
       },
@@ -77,15 +77,14 @@
         "titre": "Quand la tête tourne encore le soir",
         "etapes": [
           "Vider la liste sur un papier : ce qui est écrit cesse de revenir.",
-          "Décider que rien ne se règle après une certaine heure : une heure fixée protège la soirée entière.",
+          "Décider que rien ne se règle après une certaine heure : une heure fixée protège la soirée.",
           "Poser le téléphone dans une autre pièce : chaque notification relance l'anticipation.",
-          "Relâcher la mâchoire et les épaules : c'est là que l'anticipation s'installe en premier.",
-          "Souffler en comptant : quatre temps dedans, six dehors, dix fois."
+          "Relâcher la mâchoire et les épaules, puis souffler : quatre temps dedans, six dehors, dix fois."
         ]
       },
       "pour_aller_plus_loin": [
         "Écrire les routines pour que quelqu'un d'autre puisse les faire : tant que c'est dans ta tête, c'est toi qui les portes.",
-        "Se donner le droit d'un mois identique : la variété se paie en décisions, et elle attendra.",
+        "Se donner le droit d'un mois identique : la variété se paie en décisions, elle attendra.",
         "Regarder ce qui peut être supprimé plutôt que rangé : certaines choses n'ont pas besoin d'être organisées, seulement abandonnées.",
         "Revoir la liste une fois par mois : les habitudes utiles se gardent, les autres tombent."
       ],
@@ -95,13 +94,13 @@
         "Tout figer d'un coup : trois choses par semaine suffisent, et elles restent.",
         "Garder les listes dans sa tête pour aller plus vite : c'est exactement ce qui fatigue."
       ],
-      "consulter_si": "Consulter si : l'anticipation devient impossible à arrêter, elle s'accompagne d'insomnies même quand bébé dort ou d'attaques de panique → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : l'anticipation devient impossible à arrêter, s'accompagne d'insomnies même quand bébé dort ou d'attaques de panique → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
     },
     {
       "categorie": "parent",
       "situation": "La comparaison aux autres / Je compare mon bébé",
       "titre": "Comparer des choix n'a pas de sens",
-      "explication": "Elle a dit « nous on ne donne aucun écran, jamais », et tout le monde a hoché la tête. Tu as repensé aux 10 minutes de dessin animé de dimanche. À six mois, la comparaison change d'objet : ce ne sont plus seulement les capacités du bébé, ce sont les choix des familles. La façon de diversifier, l'âge du sevrage, le mode de garde, le couchage, le portage. Chacun raconte le sien avec assurance, et chaque récit donne l'impression qu'il existe une bonne manière de faire qu'on n'aurait pas trouvée. En réalité, ces choix dépendent de choses qui ne se comparent pas : le tempérament de l'enfant, les horaires de travail, la présence ou non d'un autre adulte, la santé, l'argent, le logement. Deux familles qui font l'inverse peuvent avoir raison toutes les deux, parce qu'elles ne résolvent pas le même problème.",
+      "explication": "Elle a dit « nous on ne donne aucun écran, jamais », et tout le monde a hoché la tête. Tu as repensé aux 10 minutes de dessin animé de dimanche. À 6 mois, **la comparaison change d'objet** : ce ne sont plus seulement les capacités du bébé, ce sont les choix des familles. Diversification, sevrage, mode de garde, couchage, portage. Chacun raconte le sien avec assurance, et chaque récit donne l'impression qu'il existe une bonne manière qu'on n'aurait pas trouvée. En réalité, **ces choix dépendent de choses qui ne se comparent pas** : le tempérament de l'enfant, les horaires de travail, la présence d'un autre adulte, la santé, l'argent, le logement.",
       "ancrage": "Une famille qui fait autrement ne fait pas mieux. Elle a d'autres contraintes, et elle ne les raconte presque jamais en même temps que ses choix.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -109,10 +108,10 @@
         "titre": "Action immédiate : ramener la conversation au concret",
         "etapes": [
           "Repérer le sujet qui déclenche : c'est presque toujours le même, sommeil, repas ou garde.",
-          "Demander les contraintes derrière le choix : « comment vous faites pour les horaires ? » change complètement l'échange.",
-          "Vérifier une seule chose : est-ce que ce choix serait possible chez vous, concrètement ?",
-          "Répondre sans se défendre : « chez nous ça marche autrement » n'appelle aucune justification.",
-          "Garder ce qui est utile et laisser le reste : une idée prise dans une conversation ne vaut pas une méthode complète."
+          "Demander les contraintes derrière le choix : « comment tu fais pour les horaires ? » change l'échange.",
+          "Vérifier une seule chose : ce choix serait-il possible chez toi, concrètement ?",
+          "Répondre sans te défendre : « chez nous ça marche autrement » n'appelle aucune justification.",
+          "Garder ce qui est utile : une idée prise dans une conversation ne vaut pas une méthode complète."
         ]
       },
       "geste_doux": {
@@ -121,16 +120,14 @@
         "titre": "Après une discussion qui a semé le doute",
         "etapes": [
           "Attendre avant de tout changer : une décision prise en sortant d'une conversation tient rarement.",
-          "Regarder ce qui fonctionne chez vous : il y a des choses, elles sont juste devenues invisibles.",
-          "Nommer l'émotion exacte : de la honte, du doute, de l'agacement. Elles ne se calment pas pareil.",
-          "Souffler longuement cinq fois : la comparaison se loge dans la poitrine.",
-          "En parler à quelqu'un qui vous connaît : un regard extérieur bienveillant remet les proportions."
+          "Regarder ce qui fonctionne chez vous : il y a des choses, elles sont devenues invisibles.",
+          "Nommer l'émotion exacte : honte, doute ou agacement ne se calment pas pareil.",
+          "En parler à quelqu'un qui te connaît : un regard bienveillant remet les proportions."
         ]
       },
       "pour_aller_plus_loin": [
         "Poser les questions de fond à un professionnel : le médecin, la PMI ou la puéricultrice répondent sur ce qui se discute vraiment.",
-        "Se rappeler qu'il existe des repères et des marges : sur la diversification comme sur le sommeil, plusieurs façons de faire sont valables.",
-        "Choisir avec qui on parle de ces sujets : certaines conversations n'apportent rien et coûtent la soirée.",
+        "Choisir avec qui parler de ces sujets : certaines conversations n'apportent rien et coûtent la soirée.",
         "Changer d'avis sans le vivre comme un aveu : ajuster un choix parce qu'il ne convient pas est un signe de bon sens."
       ],
       "principe": "Un choix parental se juge à ce qu'il donne chez toi, pas à sa ressemblance avec celui des autres. Comparer des choix revient à comparer des contraintes qu'on ne connaît pas.",
@@ -145,15 +142,15 @@
       "categorie": "parent",
       "situation": "L'aide que je refuse / Je n'ose pas, je dis que ça va",
       "titre": "Dire oui une fois, pour voir",
-      "explication": "« Ça va, merci. » Ta mère a proposé de le prendre samedi, la phrase est sortie toute seule, et tu as raccroché en te demandant pourquoi tu avais dit ça. Ce réflexe a des raisons solides : la peur de déranger, l'idée qu'accepter reviendrait à reconnaître qu'on n'y arrive pas, la crainte d'avoir une dette, ou simplement le fait qu'on ne sait pas quoi demander sur le moment. Le problème est ce qu'il produit : une aide refusée deux fois ne se propose pas une troisième, et l'entourage conclut que tout va bien. La sortie n'est pas de changer de caractère. C'est d'accepter une seule fois, sur une chose précise, et de regarder ce que cela fait.",
+      "explication": "« Ça va, merci. » Ta mère a proposé de le prendre samedi, la phrase est sortie toute seule, et tu as raccroché en te demandant pourquoi. Ce réflexe a des raisons solides : la peur de déranger, l'idée qu'accepter reviendrait à reconnaître qu'on n'y arrive pas, la crainte d'avoir une dette, ou simplement ne pas savoir quoi demander sur le moment. Le problème est ce qu'il produit : **une aide refusée deux fois ne se propose pas une troisième**, et l'entourage conclut que tout va bien. La sortie n'est pas de changer de caractère, c'est **d'accepter une seule fois, sur une chose précise**, et de regarder ce que cela fait.",
       "ancrage": "Dire oui n'est pas un aveu. C'est ce qui permet à quelqu'un de faire pour toi ce qu'il avait envie de faire, et qu'il ne savait pas comment proposer.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
         "couleur_texte": "#72243E",
         "titre": "Action immédiate : accepter une proposition cette semaine",
         "etapes": [
-          "Préparer trois réponses d'avance : une course, un plat, une heure de garde. Elles se disent sans réfléchir.",
-          "Dire oui à la prochaine proposition, quelle qu'elle soit : sans négocier, sans réduire la demande.",
+          "Préparer trois réponses d'avance : une course, un plat, une heure de garde, elles se disent sans réfléchir.",
+          "Dire oui à la prochaine proposition : sans négocier, sans réduire la demande.",
           "Dire le quoi et le quand : « jeudi vers 16h, une heure » se réalise, « quand tu veux » non.",
           "Ne pas compenser derrière : ni cadeau, ni excuse, ni ménage avant l'arrivée.",
           "Regarder l'effet le soir même : c'est cette observation qui rend le deuxième oui plus facile."
@@ -167,15 +164,14 @@
           "Attendre 2 secondes avant de répondre : le réflexe part plus vite que la pensée.",
           "Répondre par une question : « qu'est-ce que tu proposais ? » laisse le temps de réfléchir.",
           "Dire ce qui est vrai, même petit : « je suis à bout » suffit, sans détailler.",
-          "Souffler une fois avant d'accepter : la gêne est physique avant d'être une idée.",
-          "Se rappeler la dernière fois où tu as aidé quelqu'un : cela n'avait rien pesé."
+          "Souffler une fois avant d'accepter : la gêne est physique avant d'être une idée."
         ]
       },
       "pour_aller_plus_loin": [
         "Faire la liste de qui a déjà proposé : ces gens-là existent, et on les oublie très vite.",
         "Proposer une aide qui les arrange : certaines personnes sont plus à l'aise pour cuisiner que pour garder.",
-        "Installer une régularité plutôt qu'un service exceptionnel : le même créneau chaque semaine se demande une seule fois.",
-        "Utiliser aussi les relais qui ne créent aucune dette : PMI, lieux d'accueil enfants-parents, sage-femme. Ils sont là pour ça."
+        "Installer une régularité : le même créneau chaque semaine se demande une seule fois.",
+        "Utiliser aussi les relais qui ne créent aucune dette : PMI, lieux d'accueil enfants-parents, sage-femme."
       ],
       "principe": "L'aide qui n'est pas acceptée cesse d'être proposée. Accepter une seule proposition, précise et limitée, est ce qui rouvre durablement la porte.",
       "erreurs_a_eviter": [
@@ -183,7 +179,7 @@
         "Accepter puis tout reprendre en main : cela annule l'aide et décourage la prochaine.",
         "Attendre d'être au bout pour dire oui : la proposition n'est plus là à ce moment-là."
       ],
-      "consulter_si": "Consulter si : l'épuisement s'accompagne d'une tristesse qui s'installe, d'un isolement qui s'installe ou d'une perte d'intérêt pour tout → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : l'épuisement s'accompagne d'une tristesse qui s'installe, d'un isolement ou d'une perte d'intérêt pour tout → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
     }
   ]
 }

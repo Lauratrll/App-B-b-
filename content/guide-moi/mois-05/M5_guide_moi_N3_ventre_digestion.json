@@ -12,104 +12,47 @@
       "categorie": "digestion",
       "situation": "Le ventre dur / Ses selles s'espacent déjà",
       "titre": "La constipation avant la diversification",
-      "explication": "Il pousse, il gémit, et ce qui sort est sec et compact. À cinq mois, tu es dans le dernier mois d'une alimentation entièrement liquide, et c'est précisément ce qui rend la période inconfortable : il n'y a encore aucune fibre dans ce qu'il reçoit, et son intestin travaille avec très peu de matière. La diversification changera cela, souvent nettement, et elle approche. En attendant, un repère : ce qui définit la constipation, c'est la dureté et la peine, pas l'attente. Un bébé qui va tous les cinq jours sans forcer n'est pas constipé.",
-      "ancrage": "C'est fréquent à ce mois-ci, et cela s'arrange souvent tout seul en quelques jours. Tu as le droit d'accompagner d'abord, et d'appeler si rien ne bouge.",
+      "explication": "Il pousse, il gémit, et ce qui sort est sec et compact. Ce qui définit la constipation, c'est **la dureté** et **la peine** que cela lui coûte, pas le nombre de jours. Des selles dures, en petites billes, avec un ventre tendu et des pleurs au moment de les évacuer, l'évoquent¹. À l'inverse, un bébé qui va moins souvent à la selle sans forcer n'est pas constipé, certains vont plus rarement, jusqu'à 2 fois par semaine¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : soulager, puis se donner un délai",
+        "titre": "Action immédiate : observer, puis aider",
         "etapes": [
-          "Regarder la peine plus que le délai : une selle sèche qui lui coûte un effort, voilà le vrai signe.",
+          "Regarder la consistance plus que le délai : une selle sèche qui lui coûte un effort, voilà le vrai signe.",
           "Palper son ventre au calme : tendu en permanence, ou souple entre deux selles ?",
-          "Repérer ce qui accompagne : pleurs en poussant, refus de boire, vomissements, traces de sang.",
-          "Servir le lait à température du corps : il passe mieux tiède. Au bain-marie, jamais au micro-ondes.",
-          "Se donner trois ou quatre jours : si rien ne change malgré les gestes de confort, on appelle."
+          "Repérer ce qui accompagne : pleurs en poussant, refus de boire, vomissements, sang dans les selles.",
+          "Multiplier les temps au sol : sur le dos et sur le ventre éveillé, jambes libres, il bouge et son ventre aussi.",
+          "Plier doucement ses jambes : les genoux vers le ventre, tu tiens quelques secondes puis tu relâches, sans forcer."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Bouger pour aider le transit",
-        "etapes": [
-          "Beaucoup de temps au sol : sur le dos, sur le ventre éveillé, jambes libres, plusieurs fois par jour.",
-          "Fléchir ses jambes en douceur : les genoux vers le ventre, on tient, on relâche, sans jamais forcer.",
-          "Poser ta paume tiède sur son ventre : immobile, sans appuyer, quelques respirations.",
-          "L'accompagner dans ses retournements : chaque roulade mobilise le ventre mieux qu'un geste appliqué.",
-          "Renoncer s'il se crispe : sa réaction passe avant le geste, toujours."
-        ],
+        "titre": "Réflexologie : accompagner le transit",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "constipation",
           "titre": "Constipation"
         }
       },
       "pour_aller_plus_loin": [
-        "Décrire précisément au téléphone : la consistance, depuis quand, ce qu'il fait quand il pousse, et comment il boit.",
-        "Vérifier le dosage : une mesure rase pour 30 ml, jamais tassée. L'eau froide du robinet convient, comme une eau pour nourrissons.",
-        "Ne rien modifier du lait seule : la dose, la dilution et la marque se décident avec un médecin.",
-        "Attendre la diversification sans la précipiter : elle apportera les premières fibres, celles qui nourrissent la flore de son intestin, et le transit s'en trouve souvent changé."
+        "Décrire précisément à ton médecin : la consistance, depuis quand, ce qu'il fait quand il pousse, comment il boit.",
+        "Vérifier le dosage du lait infantile : respecter la mesure indiquée sur la boîte, sans la tasser.",
+        "Se rappeler que le lait suffit à ses besoins en eau : pas d'eau supplémentaire sauf forte chaleur, pas de jus de fruits², et la diversification se décide selon les signes de maturité, jamais pour débloquer le transit."
       ],
-      "principe": "Un intestin qui n'a encore reçu que du lait travaille avec peu de matière, et ce temps-là fait partie du chemin. Ce qui se surveille n'est pas le nombre de jours, c'est l'effort que cela lui demande, et le fait qu'il diminue ou non.",
+      "principe": "Observe d'abord l'effort et la dureté, et leur évolution : cela t'évite de t'inquiéter pour rien.",
       "erreurs_a_eviter": [
-        "Chercher à déclencher la selle en introduisant quelque chose dans son siège : un suppositoire ne fait qu'avancer une selle qui serait venue, et le reste peut ulcérer l'anus.",
-        "Donner de l'eau, un jus de fruit ou une tisane à un bébé de moins de six mois : le lait couvre tous ses besoins, y compris en eau.",
-        "Changer de lait, sa dose ou sa dilution de sa propre initiative : cela se décide avec un médecin, jamais devant un rayon.",
-        "Commencer la diversification pour débloquer le transit : son moment se décide avec le professionnel."
+        "Chercher à déclencher la selle avec un suppositoire ou un objet : cela irrite et ne règle pas la cause³.",
+        "Changer le lait, sa dose ou sa dilution de ta propre initiative : cela se décide avec un médecin."
       ],
-      "consulter_si": "Consulter si : son ventre est dur, il vomit, et plus rien ne passe, ni selle ni gaz → appeler immédiatement le 15. Consulter si, par ailleurs : ce qui sort est dur et sec, s'il pleure en poussant, si tu vois du sang, si son ventre reste tendu même au calme, s'il vomit, s'il refuse de boire, s'il ne prend pas de poids, ou s'il mouille très peu ses couches → pédiatre, sage-femme ou PMI. Consulter aussi si : des selles dures persistent au-delà de trois à quatre jours malgré les gestes de confort, ou si elles reviennent régulièrement → sans urgence, mais on en parle.",
-      "source": "Source : ameli.fr (Assurance Maladie), constipation de l'enfant : que faire et quand consulter ; facteurs de constitution de la flore intestinale du nourrisson, Anses, rapport du groupe de travail « Alimentation infantile et modification de la flore intestinale »."
-    },
-    {
-      "categorie": "digestion",
-      "situation": "La diarrhée / Ses selles sont liquides depuis hier",
-      "titre": "Deux diarrhées, une seule urgence",
-      "explication": "Depuis hier, les couches sont pleines, liquides, et elles se succèdent. Deux situations se ressemblent et ne s'annoncent pas de la même façon. La première : un intestin bousculé par un changement récent, un nouveau lait, un premier aliment, un traitement. Les selles se ramollissent, elles restent peu nombreuses, et ton bébé boit, joue, sans fièvre ni vomissement. Celle-là se surveille. La seconde démarre brutalement : des selles nombreuses et franchement liquides, souvent des vomissements, parfois de la fièvre, parfois quelqu'un de malade à la maison. Ces diarrhées-là sont le plus souvent virales, et celle-là s'annonce au médecin. Dans les deux cas, ce qu'on surveille n'est pas le nombre de couches : c'est ce qu'il perd, et ce qu'il reprend.",
-      "ancrage": "Tu n'as pas à trancher entre les deux. Tu as à le faire boire, à regarder ses couches, et à dire au médecin ce qui accompagne la diarrhée.",
-      "action_immediate": {
-        "couleur_fond": "#FCEBEB",
-        "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : remplacer ce qu'il perd",
-        "etapes": [
-          "Donner une solution de réhydratation orale : elle s'achète en pharmacie, sans ordonnance, et se prépare en suivant sa notice.",
-          "Proposer par petites quantités, très souvent : quelques gorgées répétées passent mieux qu'un biberon entier.",
-          "Poursuivre son lait habituel : sein ou biberon, sans le diluer ni le changer. La solution vient en plus, pas à la place.",
-          "Regarder ce qui l'accompagne : fièvre, vomissements, sang ou glaires dans la couche.",
-          "Compter les couches mouillées : c'est le signe le plus simple pour savoir s'il boit assez."
-        ]
-      },
-      "geste_doux": {
-        "couleur_fond": "#E1F5EE",
-        "couleur_texte": "#085041",
-        "titre": "Protéger la peau du siège",
-        "etapes": [
-          "Changer très souvent : une selle liquide laissée en place brûle la peau en quelques heures.",
-          "Nettoyer à l'eau tiède : sans savon parfumé et sans lingette, en tamponnant plutôt qu'en frottant.",
-          "Sécher complètement : surtout dans les plis, avant de refermer la couche.",
-          "Laisser à l'air quelques minutes : à chaque change, sur une serviette.",
-          "Protéger la peau : une crème pour le siège des bébés, sans parfum, sur une peau bien sèche."
-        ]
-      },
-      "pour_aller_plus_loin": [
-        "Reconnaître une vraie diarrhée : le nombre, la quantité et la liquidité augmentent d'un coup. Des selles molles habituelles n'en sont pas une.",
-        "Se laver les mains à chaque change : c'est ce qui protège le reste de la maison, et cela vaut aussi pour les visiteurs.",
-        "Ne rien donner de soi-même : ni médicament contre la diarrhée, ni celui d'un autre enfant, ni eau sucrée, soda ou jus de fruits.",
-        "Prendre sa température par voie rectale : c'est la mesure la plus juste avant deux ans, à condition d'être délicat. L'oreille est déconseillée à cet âge, et le front est encore moins fiable."
-      ],
-      "principe": "Ce n'est pas la diarrhée qui est dangereuse à cinq mois, c'est la déshydratation. Et ce n'est pas la cause qui décide de ta conduite, ce sont les signes qui l'accompagnent.",
-      "erreurs_a_eviter": [
-        "Arrêter ou diluer son lait habituel : il se poursuit, la solution de réhydratation vient en plus.",
-        "Remplacer la solution de réhydratation par de l'eau, un soda ou un bouillon maison.",
-        "Mettre la diarrhée sur le compte des dents : une dent qui perce n'explique ni une diarrhée ni une fièvre.",
-        "Attendre le lendemain quand il boit peu : à cet âge, la déshydratation va vite."
-      ],
-      "consulter_si": "Consulter si : il devient anormalement mou, s'il dort beaucoup et se réveille difficilement, s'il gémit sans arrêt, s'il est pâle avec les yeux cernés, s'il respire vite, s'il n'urine presque plus dans ses couches, s'il pleure sans larmes, si sa fontanelle est creuse, ou s'il continue de vomir malgré la solution de réhydratation → appeler immédiatement le 15. Au téléphone, décris le plus précisément possible ce qui t'alerte, et ne raccroche pas avant qu'on te le demande. Consulter si, par ailleurs : il a moins de six mois, si tu vois du sang dans ses selles, s'il a de la fièvre, s'il vomit à répétition, ou si les selles se succèdent à plus d'une par heure → pédiatre ou médecin traitant le jour même.",
-      "source": "Source : signes de déshydratation du nourrisson, apathie et réveil difficile, pâleur et yeux cernés, respiration rapide, couches presque sèches, fontanelle creuse et vomissements persistants malgré la réhydratation, avec appel du 15, Assurance Maladie, ameli.fr, déshydratation ; poursuite du lait habituel en complément de la solution de réhydratation et absence de régime particulier, origine le plus souvent virale, et absence de lien entre poussée dentaire et diarrhée, mpedia.fr (Association Française de Pédiatrie Ambulatoire) ; voie rectale en premier choix de la naissance à 2 ans et voie tympanique déconseillée avant 2 ans, Assurance Maladie, ameli.fr, comment bien prendre la température."
+      "consulter_si": "Consulter si : son ventre est dur, il vomit et plus rien ne passe, ni selle ni gaz → appeler immédiatement le 15. Consulter aussi s'il y a du sang dans les selles, s'il pleure en poussant, si son ventre reste tendu même au calme, s'il vomit sans cesse, refuse de boire, ne prend pas de poids ou mouille très peu ses couches → pédiatre, sage-femme ou PMI. Des selles dures qui persistent ou reviennent régulièrement se montrent aussi, sans urgence.",
+      "source": "Source : ¹ selles dures en billes et ventre tendu évoquent une constipation, fréquence des selles du nourrisson, sante.fr, « Constipation de bébé et de l'enfant » ; ² lait seul, pas d'eau sauf forte chaleur, pas de jus de fruits, sante.fr, « Commencer la diversification » ; ³ constipation traitée sans suppositoire, mpedia.fr (AFPA), « Constipation du bébé allaité »."
     },
     {
       "categorie": "digestion",
       "situation": "Les régurgitations / Il rend encore, même assis",
       "titre": "Ce que le redressement change",
-      "explication": "Voilà enfin un mois où le temps joue pour toi. À cinq mois, ton bébé passe l'essentiel de ses journées redressé, et la gravité, qui travaillait contre lui depuis la naissance, se met de son côté. Les chiffres disent la même chose : les régurgitations concernent encore près de deux tiers des bébés de quatre à cinq mois, et il n'en reste plus que cinq pour cent entre dix et douze mois, *d'après l'Assurance Maladie*. Tu es donc dans la grande majorité, et la sortie est engagée : elle s'accélère quand il tient assis seul, puis quand il se met debout et se déplace.",
-      "ancrage": "Le temps travaille enfin dans le bon sens. Ce qui te reste à faire tient en une chose : arriver au rendez-vous avec des observations, et non avec une impression.",
+      "explication": "À 5 mois, ton bébé passe l'essentiel de ses journées redressé, et la gravité, qui jouait contre lui depuis la naissance, passe de son côté. Les régurgitations concernent encore près de deux tiers des bébés de 4 à 5 mois, et il n'en reste plus que 5 % entre 10 et 12 mois¹. **Le temps joue pour toi** : elles reculent surtout quand il tient assis seul, puis quand il se met debout.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -118,91 +61,75 @@
           "Relever son poids sur le carnet : deux points espacés valent mieux qu'une impression.",
           "Compter les épisodes douloureux : ceux où il pleure ou se cambre, pas ceux où il tache seulement.",
           "Noter ses nuits : combien de réveils, et s'ils suivent les prises.",
-          "Écouter sa respiration pendant qu'il boit : une toux qui revient à chaque prise se raconte au médecin.",
-          "Écrire quatre lignes : le médecin les lira en 10 secondes, et cela change la consultation."
+          "Écouter sa respiration pendant qu'il boit : une toux qui revient à chaque prise se raconte au médecin, une courte vidéo aide."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Profiter du redressement",
-        "etapes": [
-          "Le laisser assis contre toi après la prise : calé dans tes bras, pas dans des coussins.",
-          "Multiplier les temps verticaux : portage, jeu redressé, appuis sur les avant-bras au tapis.",
-          "Alléger les prises : un peu moins à la fois, un peu plus souvent, si les grosses tétées ressortent.",
-          "Vérifier ce qui serre : sangle de siège, élastique de body, couche trop ajustée sur le ventre.",
-          "Le coucher à plat, sur le dos : cette règle ne change pas, même chez un bébé qui régurgite beaucoup."
-        ],
+        "titre": "Réflexologie : soutenir la digestion",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "reflux",
           "titre": "Reflux"
         }
       },
       "pour_aller_plus_loin": [
-        "Le laisser trouver l'assise seul : une position atteinte sans aide est une position dont il peut sortir.",
-        "Faire peser entre deux rendez-vous : la consultation de PMI est gratuite et ouverte à tous, et deux points sur la courbe tranchent ce qu'un ressenti ne tranche pas.",
-        "Ne rien épaissir ni traiter sans avis : un reflux simple ne demande aucun médicament, c'est la position de la Haute Autorité de Santé, et l'épaississement se décide avec le médecin.",
-        "Compter sur le mouvement : chaque nouvelle acquisition motrice fait reculer les remontées un peu plus."
+        "Le laisser assis contre toi après la prise : calé dans tes bras, et multiplier les temps verticaux, portage, jeu redressé, appui sur les avant-bras.",
+        "Alléger les prises : un peu moins à la fois, un peu plus souvent, si les grosses tétées ressortent.",
+        "Vérifier ce qui serre : sangle de siège, élastique de body, couche trop ajustée sur le ventre.",
+        "Le coucher sur le dos, à plat : la règle ne change pas, même chez un bébé qui régurgite beaucoup.",
+        "En parler au médecin si les remontées persistent : pleurs persistants inhabituels, refus de s'alimenter, irritabilité pendant les repas, troubles du sommeil, courbe de poids qui ralentit. Ces signes peuvent évoquer un reflux devenu gênant, ou une allergie aux protéines du lait de vache, surtout avec un eczéma ou des allergies dans la famille. Seul le médecin fait la différence².",
+        "Avoir en tête que ce n'est pas toujours une allergie : un reflux simple n'en est pas une, et les remontées qui accompagnent une bonne prise de poids se surveillent sans traitement²."
       ],
-      "principe": "Ce qui s'améliore avec la posture n'a jamais été une maladie. Et ce qui ne s'améliore pas avec la posture mérite d'être regardé par quelqu'un dont c'est le métier.",
+      "principe": "Un reflux simple ne demande pas de médicament². Ce qui s'améliore avec la posture n'est pas une maladie, et ce qui ne s'améliore pas mérite le regard d'un professionnel.",
       "erreurs_a_eviter": [
-        "Le caler assis dans des coussins pour limiter les remontées : dangereux, et contraire au mouvement libre.",
-        "Surélever la tête du lit, incliner son matelas ou glisser une cale dessous : ces montages augmentent le risque d'étouffement.",
-        "Épaissir le lait ou donner un médicament de sa propre initiative.",
-        "Mesurer les progrès au linge sale : c'est son poids et son confort qui disent si cela recule, pas le nombre de bavoirs."
+        "Le caler assis dans des coussins pour limiter les remontées : c'est dangereux.",
+        "Surélever la tête du lit ou incliner son matelas : ces montages augmentent le risque d'étouffement.",
+        "Mesurer les progrès au linge sale : c'est son poids et son confort qui disent si cela recule."
       ],
-      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, ou si ce qui remonte est verdâtre ou contient du sang → appeler immédiatement le 15. Consulter si, par ailleurs : il pleure fort pendant ou après les tétées, s'il refuse de boire, si sa courbe de poids casse, s'il vomit en jet, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
-      "source": "Source : régurgitations chez près de deux tiers des enfants de 4 à 5 mois et chez 5 % des enfants de 10 à 12 mois, avec la verticalisation puis la marche, Assurance Maladie, ameli.fr, définition et causes du reflux gastro-œsophagien du nourrisson ; un reflux simple ne demande pas de médicament, Haute Autorité de Santé, « Reflux du nourrisson : un médicament est-il nécessaire ? »."
+      "consulter_si": "Consulter si : ton bébé fait un malaise, devient tout mou, bleuit autour des lèvres ou peine à respirer pendant une remontée, si ce qui remonte est verdâtre ou contient du sang, ou s'il vomit en jet avant 6 mois → appeler immédiatement le 15. Consulter aussi s'il pleure fort pendant ou après les tétées, refuse de boire, si sa courbe de poids casse, ou si une toux ou une gêne respiratoire reviennent → pédiatre ou médecin traitant sans attendre.",
+      "source": "Source : ¹ régurgitations chez près de deux tiers des enfants de 4 à 5 mois et 5 % de 10 à 12 mois, ameli.fr, « Reflux gastro-œsophagien du nourrisson » ; ² reflux simple sans médicament, signes évocateurs d'un reflux pathologique, allergie aux protéines du lait de vache à évoquer devant des régurgitations persistantes avec eczéma ou terrain atopique, Haute Autorité de Santé, « Reflux gastro-œsophagien chez l'enfant de moins d'un an » (2024)."
     },
     {
       "categorie": "digestion",
       "situation": "Les gargouillis de nuit / Son ventre le réveille",
       "titre": "Ventre ou simple fin de cycle",
-      "explication": "3h du matin, ça gargouille dans son lit, les jambes remuent, et te voilà debout avec un biberon ou un sein. Il y a une bonne chance qu'il n'ait jamais ouvert les yeux. Un intestin de cinq mois travaille beaucoup, et il travaille aussi la nuit : ces bruits-là sont le signe d'une digestion qui fonctionne, pas d'une douleur. Le vrai problème n'est pas le son, c'est ce que ton intervention en fait. Une tétée donnée à un bébé qui n'avait pas faim ajoute du travail à un système déjà occupé, et transforme un passage silencieux en réveil complet.",
-      "ancrage": "Ça gargouille fort, et lui dort. C'est déroutant, mais c'est le cas le plus fréquent à cet âge.",
+      "explication": "3h du matin, ça gargouille dans son lit, les jambes remuent, et te voilà debout avec un biberon ou le sein. Il y a de bonnes chances qu'il n'ait jamais ouvert les yeux. La nuit, son sommeil comprend des phases de **sommeil agité**, où il bouge, fait du bruit et son cerveau travaille¹. À 5 mois, les cycles durent environ 60 minutes, avec **un court passage d'éveil entre deux**¹. Un ventre bruyant pendant ces passages ne dit pas qu'il a faim ni mal.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : avant de proposer un repas",
         "etapes": [
-          "Regarder l'heure de la dernière prise : moins de 3 heures, la faim n'est pas l'explication.",
           "Attendre 2 minutes sans bouger : un ventre bruyant s'accompagne rarement d'un vrai réveil.",
           "Écouter ce que devient le son : il retombe seul, ou il monte en pleurs francs qui ne redescendent pas.",
           "Poser la main sur son ventre s'il continue : souple et bruyant, c'est une digestion qui travaille.",
-          "Le laisser repartir : s'il se rendort, l'épisode est clos et il n'a besoin de rien."
+          "Le laisser repartir : s'il se rendort, l'épisode est clos et il n'a besoin de rien²."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Préparer la nuit dès le soir",
-        "etapes": [
-          "Avancer un peu la dernière tétée : lui laisser le temps de digérer avant le coucher.",
-          "Le garder redressé après : 20 minutes contre toi, sans jeu ni stimulation.",
-          "Fléchir ses jambes au change du soir : les genoux vers le ventre quelques secondes, puis relâcher.",
-          "Vérifier ce qui serre pour la nuit : gigoteuse à sa taille, couche pas trop ajustée sur le ventre.",
-          "Le coucher à plat, sur le dos : cette règle ne change pas, même quand son ventre est bruyant."
-        ],
+        "titre": "Réflexologie : apaiser le ventre",
+        "etapes": [],
         "lien_reflexologie": {
           "id": "inconfort-digestif",
           "titre": "Inconfort digestif"
         }
       },
       "pour_aller_plus_loin": [
-        "Ne pas répondre par une tétée : chaque prise nocturne inutile ajoute de la digestion à la nuit, et s'installe en habitude.",
-        "Agir sur la journée : des fenêtres d'éveil trop longues hachent la nuit bien plus que le transit.",
-        "Se partager la nuit : chacun son bloc, pour que chaque parent récupère un vrai cycle.",
+        "Avancer un peu la dernière tétée du soir : lui laisser le temps de digérer avant le coucher, et le garder redressé quelques minutes après.",
+        "Vérifier ce qui serre pour la nuit : gigoteuse à sa taille, couche pas trop ajustée sur le ventre.",
+        "Le coucher sur le dos, à plat : la règle ne change pas, même quand son ventre est bruyant.",
         "Observer sur plusieurs nuits : un schéma qui se répète est une information utile pour le professionnel."
       ],
-      "principe": "Une prise de nuit qui ne répond pas à une faim installe une habitude et un inconfort d'un seul coup. C'est le seul cas où ne rien faire est plus efficace que faire.",
+      "principe": "Un bébé qui n'appelle pas ne demande rien : moins tu interviens pendant ces phases agitées, moins tu le réveilles². Ne rien faire est parfois le geste le plus efficace.",
       "erreurs_a_eviter": [
-        "Se lever au premier bruit de ventre, avant d'avoir écouté ce que le son devient.",
-        "Proposer une tétée ou un biberon à chaque agitation nocturne.",
-        "Allumer la lumière et parler d'une voix normale au milieu de la nuit.",
-        "Conclure à la douleur parce que le ventre fait du bruit : un intestin qui travaille s'entend."
+        "Allumer la lumière et parler d'une voix normale au milieu de la nuit : cela transforme un passage silencieux en réveil complet.",
+        "Proposer une tétée ou un biberon à chaque agitation nocturne : cela s'installe en habitude."
       ],
-      "consulter_si": "Consulter si : sa respiration s'interrompt, siffle ou devient difficile, ou s'il devient tout mou → appeler immédiatement le 15. Consulter si, par ailleurs : il se réveille en hurlant sans se laisser consoler, s'il a de la fièvre, s'il vomit, si son ventre est dur et tendu, s'il refuse de boire, ou s'il ne prend plus de poids → pédiatre ou médecin traitant sans délai.",
-      "source": "Source : mpedia.fr (Association Française de Pédiatrie Ambulatoire), le sommeil et la digestion du nourrisson."
+      "consulter_si": "Consulter si : sa respiration s'interrompt, siffle ou devient difficile, ou s'il devient tout mou → appeler immédiatement le 15. Consulter aussi s'il se réveille en hurlant sans se laisser consoler, a de la fièvre, vomit, a le ventre dur et tendu, refuse de boire ou ne prend plus de poids → pédiatre ou médecin traitant sans délai.",
+      "source": "Source : ¹ sommeil agité, cycles d'environ 60 minutes de 2 à 6 mois, mpedia.fr (AFPA), « Quel est le rythme de sommeil de mon bébé ? » ; ² laisser le bébé se rendormir s'il n'appelle pas, mpedia.fr (AFPA), « Bébé allaité agité la nuit, que faire ? »."
     }
   ]
 }

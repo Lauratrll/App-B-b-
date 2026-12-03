@@ -12,7 +12,7 @@
       "categorie": "parent",
       "situation": "L'angoisse de la reprise / J'ai la boule au ventre",
       "titre": "Sortir la reprise du flou",
-      "explication": "Il est 2h20 et tu es en train de calculer, pour la troisième nuit d'affilée, le temps de trajet entre la crèche et le bureau. Tu ne reprends pas avant des semaines. Ça ne change rien : la boucle tourne quand même. À deux mois, la reprise est encore loin et déjà partout, et l'angoisse qu'elle provoque se nourrit surtout d'inconnu. On ne sait pas encore qui gardera, à quelle heure, comment se passeront les trajets, ce que deviendront les tétées. Tant que ces questions restent des points d'interrogation, la tête les repasse en boucle, souvent la nuit, et chacune revient avec la même intensité qu'au premier tour. Une question qui reçoit une réponse cesse de tourner. C'est pour cela que ce qui aide vraiment à ce stade n'est pas de se rassurer, mais de décider : chaque décision prise enlève une boucle.",
+      "explication": "Il est 2h20 et tu calcules, pour la troisième nuit d'affilée, le temps de trajet entre la crèche et le bureau. La reprise est encore loin et déjà partout, et l'angoisse se nourrit surtout d'inconnu : qui gardera, à quelle heure, que deviendront les tétées. Tant que ces questions restent ouvertes, la tête les repasse en boucle, souvent la nuit. Une question qui reçoit une réponse cesse de tourner : à ce stade, mieux vaut décider que se rassurer.",
       "ancrage": "L'angoisse que tu ressens n'est pas un mauvais présage sur ta reprise. C'est ce que fait une tête à qui on donne dix questions ouvertes et aucune réponse : elle ne panique pas, elle cherche.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -22,7 +22,7 @@
           "Écrire les questions qui reviennent la nuit : les sortir de la tête réduit déjà leur taille.",
           "Trancher le mode de garde : crèche, assistante maternelle, garde à domicile, famille. Contacter dès maintenant.",
           "Poser les horaires réels : heure de dépôt, heure de reprise, temps de trajet, qui fait quoi les jours de retard.",
-          "Décider pour le lait : allaitement poursuivi, tirage, biberons, sevrage progressif. Le choix se change ensuite.",
+          "Décider pour le lait : allaitement poursuivi, tirage, biberons : c'est ton choix, et il peut changer ensuite.",
           "Fixer la date de l'adaptation : quelques jours avant la reprise, jamais la veille."
         ]
       },
@@ -31,7 +31,7 @@
         "couleur_texte": "#085041",
         "titre": "Quand la boule remonte le soir",
         "etapes": [
-          "Poser une main sur le ventre : sentir le souffle la soulever, quinze fois de suite.",
+          "Poser une main sur le ventre : sentir le souffle la soulever, plusieurs fois de suite.",
           "Nommer précisément ce qui inquiète : une peur nommée occupe moins d'espace qu'une peur diffuse.",
           "Écrire la question sur un papier posé sur la table : elle attendra demain, elle ne s'échappera pas.",
           "Bouger 10 minutes : marcher, ranger, s'étirer. L'angoisse redescend par le corps avant la tête.",
@@ -39,26 +39,26 @@
         ]
       },
       "pour_aller_plus_loin": [
-        "Appeler le relais petite enfance de ta commune : ce service public informe gratuitement sur tous les modes d'accueil du secteur et leurs coûts, et accompagne les démarches quand on emploie une assistante maternelle. Il se trouve sur monenfant.fr.",
-        "Se renseigner sur les droits qui existent : congé parental, temps partiel, jours pour enfant malade. Cela se demande à l'employeur et se vérifie sur service-public.fr.",
-        "Si tu allaites, le dire avant de reprendre : des temps de pause pour allaiter sont prévus par le droit du travail. Cela se demande à l'employeur, se vérifie sur service-public.fr, et s'organise beaucoup mieux à l'avance qu'au retour.",
-        "Visiter les lieux avant de choisir : une visite change souvent complètement l'idée qu'on s'en faisait.",
+        "Appeler le relais petite enfance de ta commune : ce service public informe gratuitement sur les modes d'accueil et leurs coûts¹.",
+        "Se renseigner sur les droits : congé parental, temps partiel, jours pour enfant malade, à vérifier sur service-public.fr².",
+        "Si tu allaites, le dire avant de reprendre : le droit du travail prévoit des temps de pause pour allaiter, à organiser à l'avance avec l'employeur².",
         "Parler des retards et des jours de maladie maintenant : cette répartition-là se décide au calme, pas un mardi à 18h avec de la fièvre."
       ],
-      "principe": "Une angoisse d'anticipation se nourrit de l'inconnu bien plus que du danger. Chaque question transformée en décision lui retire une part de son carburant.",
+      "principe": "Une angoisse d'anticipation se nourrit de l'inconnu : chaque question transformée en décision lui retire du carburant.",
       "erreurs_a_eviter": [
         "Tout décider d'un coup un soir de fatigue : trois décisions par semaine suffisent largement.",
         "Se raconter la reprise comme un abandon : ce sont deux choses différentes, et ton bébé ne les confond pas.",
         "Chercher des témoignages en boucle : ils décrivent d'autres situations, et la boucle repart."
       ],
-      "consulter_si": "Consulter si : l'angoisse devient envahissante, elle s'accompagne d'attaques de panique ou d'insomnies même quand bébé dort → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : l'angoisse devient envahissante, s'accompagne d'attaques de panique ou d'insomnies même quand bébé dort → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit³.",
+      "source": "Source : ¹ monenfant.fr, relais petite enfance (service public) ; ² service-public.fr, droits liés à la reprise du travail et à l'allaitement ; ³ sante.fr, Santé publique France – 1000 Premiers Jours, « Le baby blues et la dépression post-partum » (2025)."
     },
     {
       "categorie": "parent",
       "situation": "La préparation de la garde / Je dois le confier bientôt",
       "titre": "Une adaptation progressive, et des mots clairs",
-      "explication": "La date est posée sur le frigo. Tu as visité, tu as signé, tout est en ordre, et chaque fois que ton regard passe dessus, quelque chose se serre. Confier son bébé pour la première fois se prépare, et la préparation vaut autant pour lui que pour toi. De son côté, ce qui l'aide n'est pas une explication mais une progression : des temps très courts d'abord, en ta présence, puis des absences qui s'allongent doucement. C'est exactement ce que propose l'adaptation, et c'est pour cela qu'elle ne se compresse pas en une journée. De ton côté, ce qui aide est autre : savoir précisément ce qui va se passer, et avoir une manière de partir qui se répète à l'identique. Les départs se passent beaucoup mieux quand ils sont brefs, annoncés et toujours pareils que quand ils sont longs, hésitants et improvisés.",
-      "ancrage": "Le confier n'est pas le perdre. Et ta place, pendant ces premiers jours, n'est pas une tolérance : la charte nationale pour l'accueil du jeune enfant, le texte de référence des lieux d'accueil en France, le dit ainsi : « je me sens bien accueilli quand ma famille est bien accueillie ».",
+      "explication": "La date est posée sur le frigo. Tu as visité, tu as signé, tout est en ordre, et chaque fois que ton regard passe dessus, quelque chose se serre. Confier son bébé se prépare, pour lui comme pour toi. Ce qui l'aide, c'est une progression : des temps courts d'abord, en ta présence, puis des absences qui s'allongent doucement. Côté parent, ce qui aide, c'est de savoir ce qui va se passer et de partir de la même manière chaque fois. Bébé forme son attachement avec un ou plusieurs adultes qui s'occupent de lui au quotidien¹ : la personne qui le garde peut en faire partie.",
+      "ancrage": "Le confier n'est pas le perdre. Et ta place, pendant ces premiers jours, n'est pas une tolérance : la charte nationale pour l'accueil du jeune enfant, le texte de référence des lieux d'accueil en France, le dit ainsi² : « je me sens bien accueilli quand ma famille est bien accueillie ».",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
         "couleur_texte": "#72243E",
@@ -86,23 +86,23 @@
       "pour_aller_plus_loin": [
         "Rencontrer la personne qui gardera avant le premier jour : un visage connu change tout, pour lui comme pour toi.",
         "Demander comment se passent les journées : rythme, repas, sommeil, ce qui se dit à l'arrivée et au départ.",
-        "Poser tes questions en t'appuyant sur la charte nationale : elle est affichée dans les lieux d'accueil, elle prévoit ta place, et elle rend les questions beaucoup plus faciles à poser.",
-        "Anticiper les premières semaines de rhumes : l'entrée en collectivité s'accompagne souvent d'infections répétées, c'est fréquent et attendu.",
+        "Anticiper les premières semaines de rhumes : l'entrée en collectivité s'accompagne souvent d'infections répétées.",
         "Se préparer aux retrouvailles agitées : beaucoup de bébés relâchent la tension le soir, avec la personne en qui ils ont le plus confiance."
       ],
-      "principe": "Ce qui sécurise un bébé au moment de la séparation, c'est la répétition et la prévisibilité, pas la longueur des explications. Un départ court, annoncé et identique chaque jour vaut mieux qu'un départ long et négocié.",
+      "principe": "Ce qui sécurise un bébé au moment de la séparation, c'est la répétition : un départ court, annoncé et identique chaque jour.",
       "erreurs_a_eviter": [
-        "Partir en cachette pour éviter les pleurs : disparaître sans prévenir augmente l'inquiétude des fois suivantes.",
+        "Partir en cachette pour éviter les pleurs : disparaître sans prévenir inquiète davantage.",
         "Prolonger les au revoir : plus le départ dure, plus il devient difficile.",
-        "Compresser l'adaptation en une journée pour gagner du temps : c'est le moment le plus rentable de tout le processus."
+        "Compresser l'adaptation en une journée pour gagner du temps."
       ],
-      "consulter_si": "Consulter si : bébé refuse durablement de s'alimenter chez la personne qui le garde, s'il ne dort plus du tout sur place au bout de plusieurs semaines ou tu ressens une angoisse qui t'empêche de fonctionner → en parler au médecin, à la PMI ou au lieu de garde. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : bébé refuse durablement de s'alimenter chez la personne qui le garde, s'il ne dort plus du tout sur place au bout de plusieurs semaines ou tu ressens une angoisse qui t'empêche de fonctionner → en parler au médecin, à la PMI ou au lieu de garde. Allo Parents Bébé, 0 800 00 34 56, gratuit.",
+      "source": "Source : ¹ sante.fr, Santé publique France – 1000 Premiers Jours, « Le lien d'attachement parents-enfant » (2024) ; ² Charte nationale pour l'accueil du jeune enfant (2021)."
     },
     {
       "categorie": "parent",
       "situation": "La charge mentale / Tout repose sur moi, tout le temps",
       "titre": "Rendre visible ce que personne ne voit",
-      "explication": "Tu es sous la douche. Tu penses au rappel du vaccin, à la taille des couches qu'il faudra changer bientôt, au cadeau d'anniversaire à prévoir. C'est ton seul moment à toi de la journée, et il est déjà occupé. Ce que tu portes là a un nom depuis 1984, quand la sociologue Monique Haicault l'a décrit : la charge mentale. Ce n'est pas la somme des tâches, c'est le fait d'être la personne qui y pense. Ce travail-là ne se voit pas, il ne s'arrête jamais, et il reste invisible même pour quelqu'un de bonne volonté qui vit dans la même maison. C'est ce qui rend la conversation si difficile : l'autre entend un reproche, alors qu'il ne dispose tout simplement pas de la liste. Avant de répartir quoi que ce soit, cette liste doit donc exister ailleurs que dans une seule tête.",
+      "explication": "Tu es sous la douche. Tu penses au rappel du vaccin, à la taille des couches à venir, au cadeau d'anniversaire. C'est ton seul moment à toi de la journée, et il est déjà occupé. Ce que tu portes a un nom : la charge mentale, décrite par la sociologue Monique Haicault dès 1984. Ce n'est pas la somme des tâches, c'est le fait d'être la personne qui y pense. Ce travail ne se voit pas, et l'autre n'a souvent tout simplement pas la liste : elle doit d'abord exister ailleurs que dans une seule tête.",
       "ancrage": "Ce n'est pas seulement ce que tu fais qui te fatigue, c'est tout ce que tu portes en tête pendant que tu le fais. Et si personne autour de toi ne le voit, ce n'est pas parce que tu en fais trop peu de bruit. C'est parce que ce travail-là est fait pour être invisible.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -124,7 +124,7 @@
           "Vider la tête sur le papier avant de se coucher : ce qui est écrit cesse de tourner.",
           "Poser le téléphone hors de portée : les rappels et les listes relancent la boucle à chaque coup d'œil.",
           "Défaire la mâchoire et les épaules : la charge mentale se loge là avant de se loger ailleurs.",
-          "Souffler en comptant : quatre temps d'inspiration, six d'expiration, dix cycles.",
+          "Souffler en comptant : inspirer sur quatre temps, expirer sur six, quelques cycles.",
           "Se dire que demain rattrapera : rien de ce qui est sur la liste ne se joue cette nuit."
         ]
       },
@@ -136,17 +136,18 @@
       ],
       "principe": "On ne partage pas une charge qu'on ne voit pas. La rendre visible, par écrit, est le premier geste ; répartir des domaines entiers, et non des gestes isolés, est le second.",
       "erreurs_a_eviter": [
-        "Demander « aide-moi » : cela laisse à celui qui demande la charge de dire quoi, quand et comment.",
+        "Demander « aide-moi » : c'est à celui qui demande de dire quoi, quand et comment.",
         "Faire la liste un soir de dispute : elle devient une preuve à charge au lieu d'un outil.",
         "Répartir sans écrire : ce qui n'est pas noté redevient flou en une semaine."
       ],
-      "consulter_si": "Consulter si : la charge s'accompagne d'une irritabilité permanente, d'insomnies même quand bébé dort ou d'une perte d'intérêt pour tout → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : la charge s'accompagne d'une irritabilité permanente, d'insomnies même quand bébé dort ou d'une perte d'intérêt pour tout → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit.",
+      "source": "Source : Haicault M., « La gestion ordinaire de la vie en deux », Sociologie du travail, 1984."
     },
     {
       "categorie": "parent",
       "situation": "La comparaison / Je me compare et je culpabilise",
       "titre": "Ce que la cousine ne raconte pas",
-      "explication": "« Il fait ses nuits depuis trois semaines. » Ta cousine l'a dit en riant, sans y penser, entre deux plats. Et toi tu es rentrée avec cette phrase qui tourne. La comparaison à deux mois se joue toujours avec des gens précis : une cousine dont le bébé dort, une amie qui a repris le sport, une collègue qui semble tout gérer. Le mécanisme, lui, est toujours le même : on compare ce que les autres montrent à ce que soi on vit de l'intérieur. D'un côté un résumé de quelques phrases, choisi, arrondi, raconté au meilleur moment de la semaine. De l'autre, la totalité de tes nuits, de tes doutes et de tes matins difficiles. La comparaison est faussée avant même de commencer, et elle ne débouche sur rien d'utilisable : elle ne t'apprend rien sur ce dont ton bébé, lui, a besoin.",
+      "explication": "« Il fait ses nuits depuis trois semaines. » Ta cousine l'a dit en riant, entre deux plats, et tu es rentrée avec cette phrase qui tourne. Le mécanisme est toujours le même : on compare ce que les autres montrent à ce que soi on vit de l'intérieur, un résumé choisi contre la totalité de tes nuits et de tes doutes. La comparaison est faussée d'avance, et elle ne t'apprend rien sur ce dont ton bébé a besoin. Chaque bébé a son propre rythme de sommeil¹.",
       "ancrage": "Se comparer ne rend pas meilleur, cela rend seulement plus dur avec soi. Et le bébé d'à côté n'est pas un objectif à rattraper, c'est un autre enfant, avec un autre tempérament et d'autres nuits.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -174,7 +175,7 @@
       },
       "pour_aller_plus_loin": [
         "Choisir un seul repère de suivi : le carnet de santé et le médecin, plutôt que les récits de l'entourage.",
-        "Prendre au sérieux les écarts entre bébés : deux enfants du même âge peuvent avoir plusieurs semaines de décalage sur presque tout, sans que rien n'aille mal.",
+        "Se rappeler les écarts entre bébés : deux enfants du même âge peuvent avoir des rythmes très différents, sans que rien n'aille mal¹.",
         "Dire à tes proches ce qui aide : « raconte-moi plutôt ce qui a été dur chez toi » change complètement les conversations.",
         "Poser la question qui inquiète à un professionnel : une réponse vérifiée coupe la comparaison mieux que n'importe quel raisonnement."
       ],
@@ -184,7 +185,8 @@
         "Prendre l'avance d'un autre bébé pour une note attribuée à son parent.",
         "Se comparer à une amie qui va bien ce jour-là : la même personne raconterait autre chose la semaine suivante."
       ],
-      "consulter_si": "Consulter si : la comparaison s'accompagne d'une honte envahissante, d'un sentiment de nullité ou de troubles du sommeil même quand bébé dort → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
+      "consulter_si": "Consulter si : la comparaison s'accompagne d'une honte envahissante, d'un sentiment de nullité ou de troubles du sommeil même quand bébé dort → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit.",
+      "source": "Source : ¹ sante.fr, Santé publique France – 1000 Premiers Jours, « Le sommeil de bébé » (2024) : inutile d'imposer des horaires, chaque bébé a son rythme."
     },
     {
       "categorie": "parent",

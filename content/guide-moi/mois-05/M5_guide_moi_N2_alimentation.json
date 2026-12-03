@@ -11,108 +11,95 @@
     {
       "categorie": "alim",
       "situation": "L'intérêt pour nos assiettes / Il regarde nos repas",
-      "titre": "Les vrais signes d'être prêt",
-      "explication": "Il fixe ta fourchette, il ouvre la bouche quand tu manges, il suit ton assiette des yeux. Tout le monde autour de toi y verra la preuve qu'il est prêt. Il imite, c'est tout, exactement comme il imite tes grimaces et le son de ta voix : c'est une compétence sociale, elle n'a rien à voir avec son estomac. Ce qui renseigne vraiment se lit dans son corps : une tête qui tient droite sans aide, un tronc qui tient assis avec un appui, une main qui porte les objets à la bouche toute seule. Ces trois signes se voient à l'œil nu, et ils se vérifient au rendez-vous des 5 mois.",
-      "ancrage": "Regarder ton assiette est de l'imitation, pas une demande. Les signes de maturité sont ailleurs, et le moment se décide avec ton pédiatre, pas avec l'entourage.",
+      "titre": "Les signes d'être prêt",
+      "explication": "Il fixe ta fourchette, ouvre la bouche quand tu manges, suit ton assiette des yeux. L'entourage y voit la preuve qu'il est prêt, et ce n'est pas faux : **l'intérêt pour la nourriture** est un des signes. Il ne suffit pourtant pas seul. Les autres signes se lisent dans son corps : **il tient bien sa tête** et **il tient assis avec un bon maintien**¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : vérifier les vrais signes",
+        "titre": "Action immédiate : repérer les signes",
         "etapes": [
-          "Tenue de tête : il tient sa tête droite et stable, sans soutien.",
-          "Position assise avec appui : il tient assis calé, le tronc suffisamment redressé.",
-          "Main à la bouche : il porte volontairement les objets à sa bouche.",
-          "Intérêt actif : il tend la main vers la nourriture, pas seulement les yeux.",
-          "En parler au professionnel : c'est lui qui pose le moment et la façon, pas l'entourage."
+          "Regarder sa tête : il la tient droite et stable, sans soutien.",
+          "Regarder sa position : il reste semi-assis, calé, le tronc bien maintenu.",
+          "Regarder ses mains : il porte les objets à sa bouche et tente d'attraper ce qui est dans ton assiette.",
+          "En parler au professionnel qui le suit : la diversification démarre entre 4 et 6 mois révolus, après son avis¹."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "L'associer au repas, sans le nourrir",
+        "titre": "L'associer au repas",
         "etapes": [
-          "L'installer avec vous : à table, dans ses conditions de sécurité, pendant que vous mangez.",
-          "Le laisser observer : c'est déjà un apprentissage, sans qu'il ait besoin de goûter.",
-          "Nommer ce qu'il voit : « je mange, tu regardes, bientôt ce sera ton tour ».",
-          "Ne rien lui donner à goûter : ni bout de pain, ni compote, ni eau sucrée, avant l'accord du professionnel."
+          "Installer bébé avec vous : il observe pendant que tu manges, c'est déjà un apprentissage.",
+          "Nommer ce qu'il voit : « je mange, tu regardes, bientôt ce sera ton tour »."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir la fenêtre officielle : la diversification débute entre quatre et 6 mois, jamais avant 4 mois révolus.",
-        "Se rappeler les textures : les premiers mois de diversification se font en préparations lisses, les morceaux viennent bien plus tard.",
-        "Se rappeler que rien ne presse : commencer plus tôt n'apporte aucun bénéfice, et le lait reste l'aliment principal jusqu'à un an."
+        "Choisir le jour : le début se fait quand tu peux y consacrer toute ton attention, par exemple un week-end¹.",
+        "Se souvenir que le lait reste l'aliment de base : les premières cuillères sont un goût à découvrir, pas un repas à finir¹."
       ],
-      "principe": "Un bébé imite bien avant d'être prêt, et c'est précisément ce qui trompe l'entourage. La maturité pour manger se lit dans le corps, jamais dans le regard.",
+      "principe": "Le bon moment se lit dans plusieurs signes réunis plus que dans un seul regard. Quand il est prêt, tu le verras dans son corps, et ton professionnel de santé t'aidera à choisir la date¹.",
       "erreurs_a_eviter": [
-        "Donner un aliment « pour goûter » avant que le professionnel ait posé le départ : l'intestin n'est pas prêt.",
-        "Ajouter des céréales dans le biberon pour « le caler » : cela ne le fait pas dormir plus longtemps.",
-        "Donner du miel : interdit avant un an, risque de botulisme infantile."
+        "Donner un aliment pour goûter avant 4 mois révolus : c'est trop tôt, même si l'entourage insiste.",
+        "Donner du miel avant 1 an : il expose au botulisme infantile²."
       ],
-      "consulter_si": "Consulter si : bébé ne tient pas sa tête droite, ne porte jamais les objets à sa bouche, ne prend pas de poids, si sa courbe casse, ou s'il refuse ses prises de lait → pédiatre, médecin traitant ou PMI. En cas d'étouffement : appeler le 15.",
-      "source": "Source : Santé publique France et ANSES, recommandations sur la diversification alimentaire des enfants de moins de 3 ans (« Le petit guide de la diversification alimentaire »)."
+      "consulter_si": "Consulter si : bébé ne tient pas sa tête droite, ne porte jamais les objets à sa bouche, ne prend pas de poids, si sa courbe casse ou s'il refuse ses prises de lait → pédiatre, médecin traitant ou PMI. En cas d'étouffement : appeler le 15.",
+      "source": "Source : ¹ signes de disponibilité, début entre 4 et 6 mois, lait aliment de base, sante.fr, « Commencer la diversification » et mpedia (AFPA) ; ² pas de miel avant 1 an, Anses et ameli.fr, « La diversification alimentaire »."
     },
     {
       "categorie": "alim",
       "situation": "La première cuillère / J'ai peur qu'il s'étouffe",
       "titre": "Ce qui rend la première cuillère sûre",
-      "explication": "La cuillère est prête, il est installé, et tu as le numéro du 15 en tête avant même d'avoir commencé. Avaler est un apprentissage tout neuf. La langue de bébé pousse encore vers l'avant, et le réflexe qui protège ses voies respiratoires se déclenche très en avant sur la langue : il est fréquent, bruyant et impressionnant, mais c'est lui qui le protège. Les tout premiers repas sont lisses pour cette raison précise : une texture parfaitement lisse réduit beaucoup le risque, sans jamais le faire disparaître. Ce qui protège vraiment tient en trois choses : la position, la texture, et un adulte assis à côté de lui du début à la fin.",
-      "ancrage": "Ta peur est le bon réflexe, c'est elle qui te rend vigilant.e. Elle n'a pas à t'empêcher de commencer : elle a à décider comment tu installes le repas.",
+      "explication": "La cuillère est prête, il est installé, et tu as le 15 en tête avant d'avoir commencé. C'est normal : **avaler à la cuillère est un apprentissage tout neuf**. Les premiers repas sont lisses pour cette raison. Ce qui protège vraiment tient en trois choses : **la position**, **la texture** et **un adulte assis à côté de lui** pendant tout le repas. Ta peur te rend vigilante, elle n'a pas à t'empêcher de commencer.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : avant de donner la première cuillère",
+        "titre": "Action immédiate : avant la première cuillère",
         "etapes": [
           "L'installer bien droit : assis, dos soutenu, tête dans l'axe, jamais allongé ni à demi-couché.",
-          "Rester assis à côté : un bébé ne mange jamais seul, et l'adulte ne quitte pas la pièce.",
-          "Une texture lisse et homogène : ni grumeau, ni fibre, ni petit bout perdu dans la purée.",
-          "Une cuillère peu remplie : la pointe seulement, posée sur ses lèvres, jamais poussée au fond.",
-          "Un repas sans agitation : pas de jeu, pas de chatouilles, pas d'écran, et jamais en voiture."
+          "Rester assise à côté de lui du début à la fin : un bébé ne mange jamais seul.",
+          "Choisir une texture lisse et homogène : ni grumeau, ni fibre, ni petit morceau perdu dans la purée.",
+          "Remplir peu la cuillère : la pointe seulement, posée sur ses lèvres, sans l'enfoncer au fond de la bouche.",
+          "Garder un repas calme : sans jeu, sans chatouilles, sans écran, et jamais en voiture."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Si ça arrive : le geste qui débloque",
+        "titre": "Pendant le repas : rester attentive",
         "etapes": [
-          "S'il tousse, ne rien faire : le bruit prouve qu'il respire, on ne tape pas et on ne met aucun doigt dans sa bouche.",
-          "Le signe d'alerte : plus aucun son, pas de toux, la respiration qui s'arrête, la couleur qui change.",
-          "Appeler le 15 ou le 112 : tout de suite, téléphone en haut-parleur, et commencer sans attendre.",
-          "Cinq claques dans le dos : à plat ventre sur ton avant-bras, tête plus basse que le corps, entre les omoplates.",
-          "Puis cinq pressions : retourné sur le dos, tête basse, deux doigts au milieu du sternum, et on alterne."
+          "Attendre qu'il ait avalé : pas de cuillère suivante tant que la bouche n'est pas vide.",
+          "Surveiller son visage : sa couleur, sa respiration, son regard, tu le vois avant qu'il ne tousse.",
+          "S'il tousse : laisse-le tousser, car s'il tousse, il respire. Ne mets pas les doigts dans sa bouche et ne tape pas dans son dos¹.",
+          "S'il devient silencieux, ne respire plus ou change de couleur : appelle tout de suite le 15 ou le 112¹."
         ]
       },
       "pour_aller_plus_loin": [
-        "Réviser le geste à froid : le relire une fois posément vaut mieux que de le chercher dans la panique.",
-        "Écarter les morceaux tant qu'il ne tient pas assis seul : c'est la condition de la diversification autonome, et elle n'est pas remplie à cet âge.",
-        "Connaître les aliments à écarter : rien de rond, de dur, de glissant, aucun fruit à coque, aucun grain entier.",
-        "Prévenir qui le garde : la position, les textures et les numéros se transmettent à toute personne qui le nourrit."
+        "Te former aux gestes de premiers secours du nourrisson, avec l'autre parent : cela s'apprend à froid, avec un professionnel.",
+        "Attendre qu'il tienne assis seul avant de lui proposer des morceaux à saisir : à 5 mois, il n'en est pas là².",
+        "Prévenir toute personne qui le nourrit : position, texture et numéros d'urgence se transmettent."
       ],
-      "principe": "Le risque ne se supprime pas, il se réduit, et il se réduit par ce qu'on installe autour de l'enfant bien plus que par ce qu'on lui demande de faire. Un tout-petit ne peut pas apprendre à se protéger tout seul : c'est l'adulte qui met les conditions en place.",
+      "principe": "Le risque ne disparaît pas, il se réduit par ce que tu installes autour de lui, la position, la texture, ta présence. Un tout-petit ne peut pas se protéger seul : c'est l'adulte qui met les conditions en place.",
       "erreurs_a_eviter": [
-        "Se lancer dans la diversification menée par l'enfant avant qu'il tienne assis seul et attrape sa nourriture : les pédiatres français ne la recommandent pas en remplacement de la diversification classique.",
-        "Donner la cuillère en le tenant à demi-couché : c'est la position couchée qui rend la fausse route possible.",
-        "Tapoter le dos d'un bébé qui tousse : le geste peut enfoncer l'aliment au lieu de le faire sortir.",
-        "Repousser la diversification par peur : l'attente seule ne rend pas le repas plus sûr, et le retard se paie ensuite sur l'acceptation des textures."
+        "Donner la cuillère à un bébé à demi-couché : la position droite protège ses voies respiratoires.",
+        "Taper dans le dos d'un bébé qui tousse : tant qu'il tousse, on le laisse tousser et on surveille¹."
       ],
-      "consulter_si": "Consulter si : ton enfant devient silencieux et que sa respiration s'arrête, c'est un étouffement → appeler immédiatement le 15 ou le 112. Consulter si, par ailleurs : il tousse à chaque prise, s'il régurgite par le nez, s'il a une respiration bruyante après les repas, ou si tu as un doute sur le moment de commencer → pédiatre, médecin traitant ou PMI.",
-      "source": "Source : conduite à tenir en cas d'inhalation de corps étranger chez le nourrisson, Assurance Maladie, ameli.fr ; début de la diversification entre 4 et 6 mois, Santé publique France et ANSES ; diversification menée par l'enfant et position des pédiatres, mpedia.fr (AFPA)."
+      "consulter_si": "Consulter si : ton enfant devient silencieux et que sa respiration s'arrête, c'est un étouffement → appeler immédiatement le 15 ou le 112. Consulter aussi s'il tousse à chaque prise, s'il régurgite par le nez, s'il respire bruyamment après les repas ou si tu hésites sur le moment de commencer → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : ¹ si le bébé tousse, ne rien faire ; si le bébé étouffe, appeler le 15 ou le 112, ameli.fr, « Corps étranger inhalé par fausse route » ; ² diversification menée par l'enfant possible quand l'enfant tient seul assis, mpedia.fr (AFPA)."
     },
     {
       "categorie": "alim",
       "situation": "Le haut-le-cœur à la cuillère / Il l'a avant de goûter",
       "titre": "Une protection, pas un refus",
-      "explication": "Dès qu'une cuillère approche, il tousse, il a un haut-le-cœur, parfois il vomit un peu. Ce n'est ni un dégoût, ni un refus, ni le signe qu'il n'est pas prêt : c'est un réflexe nauséeux, un mécanisme de protection qui empêche les corps étrangers d'aller trop loin dans la gorge. Chez le nourrisson, il se déclenche très en avant sur la langue, et il recule progressivement avec l'âge. Le confondre avec un refus conduit à abandonner ou à forcer, deux erreurs. La bonne réponse est technique : cuillère souple, petites quantités, position bien redressée, et surtout jamais de pression.",
-      "ancrage": "Un haut-le-cœur n'est pas un refus : c'est une protection. Ce n'est pas son goût qui doit être convaincu, c'est ta technique qui s'ajuste.",
+      "explication": "Dès que la cuillère approche, il tousse, a un haut-le-cœur, parfois vomit un peu. C'est **fréquent** à la découverte des textures, et **bruyant**, ce qui impressionne. Son corps apprend à gérer quelque chose de plus épais que le lait. Un haut-le-cœur isolé ne dit rien de ses goûts : c'est un essai raté, pas un refus.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : ajuster la technique",
         "etapes": [
-          "Position bien redressée : bébé assis, tronc droit, jamais allongé ni à demi-couché.",
-          "Une cuillère souple et petite : qu'il puisse téter, pas une cuillère rigide qu'on enfonce.",
-          "Déposer sur le bout de la langue : ne jamais pousser la cuillère au fond de la bouche.",
-          "De très petites quantités : quelques millimètres de préparation, pas une cuillerée pleine.",
-          "S'arrêter au premier haut-le-cœur : on retire, on attend, on repropose plus tard."
+          "Le redresser : assis, tronc droit, jamais allongé ni à demi-couché.",
+          "Choisir une petite cuillère souple : de très petites quantités, déposées sur le bout de la langue, sans la pousser au fond.",
+          "S'arrêter au premier haut-le-cœur : retire la cuillère, attends qu'il retrouve son calme, puis réessaie.",
+          "Réessayer quelques jours plus tard : s'il refuse, ce n'est pas définitif¹."
         ]
       },
       "geste_doux": {
@@ -120,159 +107,139 @@
         "couleur_texte": "#085041",
         "titre": "Apprivoiser la cuillère",
         "etapes": [
-          "Lui laisser toucher la cuillère : la tenir, l'explorer, la porter seul à la bouche.",
-          "Le laisser fixer le rythme : il ouvre la bouche, on avance ; il détourne, on arrête.",
-          "Un environnement calme : pas d'écran, pas d'agitation, pas de public."
+          "Lui laisser toucher la cuillère : la tenir, l'explorer, la porter seul à sa bouche.",
+          "Suivre son rythme : il ouvre la bouche, tu avances, il détourne la tête, tu arrêtes.",
+          "Garder un cadre calme : sans écran, sans agitation, sans public."
         ]
       },
       "pour_aller_plus_loin": [
-        "Respecter les textures : les débuts de diversification se font en préparations lisses ; les morceaux viennent bien plus tard.",
-        "S'arrêter à son rythme : la pression au repas est le facteur qui installe durablement les difficultés alimentaires.",
-        "Distinguer haut-le-cœur et étouffement : un bébé qui tousse et émet du bruit dégage ses voies ; un bébé silencieux, qui ne respire plus et change de couleur, est en train de s'étouffer, c'est une urgence.",
-        "Se former aux gestes d'urgence : les gestes qui sauvent en cas d'étouffement s'apprennent, et cela vaut la peine."
+        "Tenir les premières textures lisses : à la cuillère, purées et compotes bien lisses¹.",
+        "Distinguer le haut-le-cœur de l'étouffement : s'il tousse et fait du bruit, il se protège ; s'il devient silencieux, ne respire plus ou change de couleur, c'est une urgence.",
+        "Si les hauts-le-cœur reviennent à chaque cuillère, en parler au professionnel qui le suit : le moment n'est peut-être pas venu."
       ],
-      "principe": "Un réflexe n'est ni un goût ni une opinion, et il ne s'éduque pas. Il recule tout seul avec l'âge, à condition qu'on ne l'ait pas transformé entre-temps en mauvais souvenir.",
+      "principe": "Un haut-le-cœur est une étape d'apprentissage, pas un jugement sur la nourriture. Le repas reste un bon souvenir quand on s'arrête à son rythme.",
       "erreurs_a_eviter": [
-        "Conclure qu'il n'aime pas parce qu'il a eu un haut-le-cœur la première fois : on abandonne un aliment pour un réflexe.",
-        "Insister alors qu'il détourne la tête ou serre les lèvres, ou le distraire pour « faire passer » une cuillerée : le repas devient un mauvais souvenir.",
-        "Reculer le début de la diversification à cause d'un haut-le-cœur : le réflexe recule avec l'entraînement, pas avec l'attente."
+        "Insister quand il refuse : le repas devient un mauvais souvenir.",
+        "Conclure qu'il n'aime pas un aliment après un seul haut-le-cœur : on abandonne un aliment pour un réflexe."
       ],
-      "consulter_si": "Consulter si : bébé s'étouffe, silence, absence de toux, changement de couleur, difficulté à respirer → appeler le 15 immédiatement. Consulter si les hauts-le-cœur sont systématiques, s'il refuse toute prise, s'il vomit de façon répétée, ne prend pas de poids, ou si tu as un doute sur le démarrage de la diversification → pédiatre, médecin traitant ou PMI.",
-      "source": "Source : Santé publique France et ANSES, recommandations sur la diversification alimentaire des enfants de moins de 3 ans."
+      "consulter_si": "Consulter si : bébé s'étouffe (silence, absence de toux, changement de couleur, difficulté à respirer) → appeler le 15 immédiatement. Consulter si les hauts-le-cœur sont systématiques, s'il refuse toute prise, vomit de façon répétée, ne prend pas de poids ou si tu doutes du démarrage → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : ¹ textures de départ lisses, réessayer quelques jours plus tard, sante.fr, « Commencer la diversification »."
     },
     {
       "categorie": "alim",
       "situation": "La pression de l'entourage / On me presse de commencer",
       "titre": "Le cadre, et quoi répondre",
-      "explication": "« De mon temps, on donnait de la purée à 3 mois. » La pression sur la diversification est l'une des plus fortes que tu subiras, et elle vient souvent des personnes qui t'aident le plus. Deux choses ont changé depuis la génération de tes parents, et c'est de là que viennent la plupart des tensions. La première : on ne commence plus avant 4 mois révolus, et la fenêtre va jusqu'à 6 mois. La seconde : on n'attend plus pour les aliments allergènes, on les propose dès le début, alors qu'on conseillait exactement l'inverse il y a trente ans. Le jour du démarrage, lui, se fixe au rendez-vous des 5 mois.",
-      "ancrage": "Tu n'as pas à convaincre ton entourage. Tu as à connaître le cadre, et à disposer d'une phrase courte qui clôt la discussion.",
+      "explication": "« De mon temps, on donnait de la purée à 3 mois. » Cette pression vient souvent des personnes qui t'aident le plus. Les repères ont changé : **on ne commence pas avant 4 mois révolus**, et la fenêtre va jusqu'à 6 mois¹. **Les aliments allergènes** s'introduisent sans attendre, une fois la diversification commencée².",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : tenir face à la pression",
         "etapes": [
-          "Une phrase prête : « on suit les recommandations et notre pédiatre », c'est une phrase complète.",
-          "Sortir du débat : la discussion scientifique avec un proche ne se gagne pas et t'épuise.",
-          "Poser une limite claire : personne ne donne à goûter quoi que ce soit sans ton accord.",
-          "Prévenir la personne qui garde : par écrit, pour éviter tout malentendu.",
-          "Demander l'avis du professionnel : et t'appuyer dessus, c'est ce qui coupe court."
+          "Préparer une phrase courte : « on suit les recommandations et notre pédiatre », puis passer à autre chose.",
+          "Éviter le débat : la discussion avec un proche ne se gagne pas, et elle t'épuise.",
+          "Poser une règle simple : personne ne donne à goûter quoi que ce soit sans ton accord.",
+          "Prévenir par écrit la personne qui le garde : pour éviter tout malentendu."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Se protéger de la pression",
+        "titre": "Te protéger de la pression",
         "etapes": [
-          "Choisir ses conversations : ne pas ouvrir le sujet quand tu es fatiguée.",
-          "Nommer ce qui se joue : la pression vient souvent d'un désir d'aider, pas d'un jugement.",
-          "Se donner le droit de ne pas répondre : « on verra avec le médecin » suffit.",
-          "Trouver un appui : l'autre parent tient la même ligne, dite d'une même voix.",
-          "Rester sur les faits : les recommandations ont changé, et c'est normal que les générations précédentes ne le sachent pas."
+          "Choisir tes conversations : n'ouvre pas le sujet quand tu es fatiguée.",
+          "Appeler l'autre parent en renfort : une ligne commune, dite d'une même voix.",
+          "Répondre « on verra avec le médecin » : cela suffit."
         ]
       },
       "pour_aller_plus_loin": [
-        "Retenir le cadre : diversification entre quatre et 6 mois ; jamais avant 4 mois ; le lait reste l'aliment principal jusqu'à un an.",
-        "Retenir la nouveauté : tous les groupes d'aliments, y compris les allergènes, s'introduisent dès le début de la diversification, retarder ne protège pas de l'allergie.",
-        "Se rappeler les interdits : pas de miel avant un an, pas de lait cru ni de fromages au lait cru chez le jeune enfant.",
-        "Poser tes questions au bon endroit : pédiatre, médecin traitant ou PMI."
+        "Retenir le cadre : début entre 4 et 6 mois révolus, après l'avis d'un professionnel, et le lait reste l'aliment de base¹.",
+        "Savoir ce qui est écarté : pas de miel avant 1 an, pas de lait cru ni de fromages au lait cru, sauf emmental et comté³."
       ],
-      "principe": "Sur la diversification, les recommandations ont beaucoup changé en une génération, et c'est là que naissent la plupart des conflits familiaux. Connaître le cadre actuel évite d'avoir à débattre.",
+      "principe": "Les recommandations ont changé en une génération, et c'est là que naissent la plupart des tensions. Connaître le cadre évite d'avoir à débattre.",
       "erreurs_a_eviter": [
-        "Avancer la date pour avoir la paix, puis s'en vouloir ensuite : la décision a été prise pour les autres.",
-        "Prendre les recommandations d'à l'époque pour des règles toujours valables : elles ont changé, notamment sur les allergènes.",
-        "Se justifier longuement au lieu de clore la discussion : chaque argument en appelle un autre."
+        "Avancer la date pour avoir la paix : la décision revient à toi et à ton enfant, pas à l'entourage.",
+        "Se justifier longuement : chaque argument en appelle un autre."
       ],
-      "consulter_si": "Consulter si : tu as un doute sur le moment de commencer, si bébé ne prend pas de poids, si sa courbe casse, ou si un aliment a été donné et qu'une réaction apparaît, plaques, gonflement du visage, vomissements, difficulté à respirer → appeler le 15 en cas de difficulté à respirer ou de gonflement du visage ; sinon, pédiatre ou médecin traitant.",
-      "source": "Source : ameli.fr (Assurance Maladie), la diversification alimentaire : quand et comment commencer."
-    },
-    {
-      "categorie": "alim",
-      "situation": "La morsure du sein / Il mord et ses gencives le gênent",
-      "titre": "Réagir sans crier",
-      "explication": "La première morsure est une surprise douloureuse, et la réaction naturelle, crier, est exactement celle qui pose problème. Un cri fort effraie le bébé, et peut déclencher chez certains un refus du sein pendant plusieurs jours. À 5 mois, il ne mord pas pour te faire mal : ses gencives le gênent, il teste ses nouvelles sensations, ou il n'a plus faim et il joue. La réponse est technique, pas éducative : décrocher, poser calmement, proposer autre chose à mordiller, et soulager la gencive avant la prise.",
-      "ancrage": "Une morsure, c'est une gencive qui cherche un appui : ce n'est pas dirigé contre toi. Avoir crié, ou avoir eu envie de le repousser d'un coup, arrive à presque toutes les mères et ne met pas ton allaitement en danger.",
-      "action_immediate": {
-        "couleur_fond": "#FCEBEB",
-        "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : au moment de la morsure",
-        "etapes": [
-          "Rompre la succion : glisser un doigt propre dans le coin de sa bouche, sans tirer.",
-          "Garder une voix basse : c'est la réaction la plus difficile et la plus utile des 2 secondes qui suivent.",
-          "Dire simplement non : « on ne mord pas, ça fait mal », d'un ton posé, une fois.",
-          "Interrompre brièvement la tétée : le reposer quelques secondes, puis reproposer.",
-          "Repérer le moment : c'est presque toujours à la fin, quand la tétée est devenue un jeu. On arrête avant."
-        ]
-      },
-      "geste_doux": {
-        "couleur_fond": "#E1F5EE",
-        "couleur_texte": "#085041",
-        "titre": "Soulager la gencive autrement",
-        "etapes": [
-          "Un anneau de dentition réfrigéré : sorti du réfrigérateur, jamais du congélateur.",
-          "Un linge propre et frais : humidifié, à mordiller sous surveillance.",
-          "Une pression du doigt propre sur la gencive : quelques secondes, sans forcer.",
-          "Proposer avant la tétée : une gencive soulagée mord moins."
-        ]
-      },
-      "pour_aller_plus_loin": [
-        "Vérifier ta peau : une crevasse causée par une morsure se soigne, et elle se montre à une consultante en lactation (IBCLC), une sage-femme ou la PMI.",
-        "Repérer les jours de gencive : quand il bave beaucoup et mordille tout ce qu'il attrape, la morsure au sein revient souvent le même jour.",
-        "Reposer bébé plutôt que le repousser : si l'énervement monte, l'allonger en sécurité quelques secondes vaut mieux que n'importe quel geste réflexe."
-      ],
-      "principe": "Un bébé de 5 mois n'a aucune intention de faire mal, mais il apprend très vite de ta réaction. Un cri fort peut suffire à lui faire craindre le sein.",
-      "erreurs_a_eviter": [
-        "Crier ou repousser brusquement bébé : risque de refus durable du sein.",
-        "Reprendre la tétée aussitôt après la morsure : la pause de quelques secondes fait partie de la réponse.",
-        "Appliquer un produit sur sa gencive de ta propre initiative : demande d'abord au pharmacien.",
-        "Mettre un anneau au congélateur : le froid extrême peut brûler la gencive."
-      ],
-      "consulter_si": "Consulter si : une crevasse ou une plaie apparaît et ne cicatrise pas, si un sein devient rouge, dur et douloureux avec de la fièvre, si bébé refuse le sein plusieurs jours, s'il a de la fièvre, ou si ses gencives saignent abondamment → sage-femme, consultante en lactation (IBCLC), PMI ou pédiatre.",
-      "source": "Source : Haute Autorité de Santé, « Allaitement maternel : mise en œuvre et poursuite dans les 6 premiers mois de vie de l'enfant »."
+      "consulter_si": "Consulter si : tu as un doute sur le moment de commencer, si bébé ne prend pas de poids, si sa courbe casse, ou si une réaction apparaît après un aliment, plaques, gonflement du visage, vomissements, difficulté à respirer → appeler le 15 en cas de difficulté à respirer ou de gonflement du visage ; sinon, pédiatre ou médecin traitant.",
+      "source": "Source : ¹ début entre 4 et 6 mois révolus après avis d'un professionnel, sante.fr, « Commencer la diversification », mpedia (AFPA) ; ² introduction sans tarder des allergènes majeurs, ameli.fr, « La diversification alimentaire » ; ³ aliments à écarter, ameli.fr, carnet de santé 2025."
     },
     {
       "categorie": "alim",
       "situation": "Les demandes qui augmentent / Il réclame plus qu'avant",
       "titre": "Réclamer n'est pas un signal de solides",
-      "explication": "À 5 mois, une chose nouvelle s'est installée : il est distrait. Le moindre bruit, un visage, la lumière, tout l'intéresse plus que la tétée, alors il boit vite et se détache. Ce qu'il n'a pas pris dans la journée, il vient le chercher en fin de journée et parfois la nuit. On lit alors une faim qui augmente, et l'entourage a sa conclusion toute prête : il est temps de le nourrir autrement. Sauf que la fréquence des demandes n'a jamais été un critère pour commencer les solides.",
-      "ancrage": "Ce n'est pas plus de faim, c'est une journée qui s'est dispersée. Tu peux regarder où sont passées ses prises avant de conclure quoi que ce soit.",
+      "explication": "À 5 mois, il est distrait : un bruit, un visage, la lumière, tout l'intéresse plus que la tétée. Il boit vite, se détache, puis réclame plus tard, parfois la nuit. On lit **une faim qui augmente**, et l'entourage en conclut qu'il est temps de passer aux solides. Pourtant **les signes de disponibilité** sont d'un autre ordre : la tenue de tête, la position assise soutenue, l'intérêt pour la nourriture¹.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : à la prochaine prise",
         "etapes": [
-          "L'isoler pour boire : pièce calme, lumière basse, dos tourné à ce qui bouge dans la maison.",
+          "Isoler pour boire : une pièce calme, une lumière basse, dos tourné à ce qui bouge dans la maison.",
           "Proposer avant qu'il ait très faim : un bébé énervé se détache encore plus vite.",
-          "Le laisser finir ce qu'il a commencé : s'il se détache pour regarder, on attend, on ne range pas tout de suite.",
-          "Compter les prises de la journée entière : celles du soir et de la nuit en font partie.",
-          "Ne rien commencer cette semaine : la demande accrue n'est pas ce qui déclenche la diversification."
+          "Le laisser finir : s'il s'arrête pour regarder, attends un instant avant de ranger.",
+          "Compter les prises de la journée entière : celles du soir et de la nuit en font partie."
         ]
       },
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Observer bébé : ce qui a changé dans sa journée",
+        "titre": "Observer sa journée",
         "etapes": [
-          "Où il boit le mieux : presque toujours au réveil et dans le calme, rarement en milieu d'après-midi.",
-          "Ce qui le fait décrocher : un bruit, une voix, un frère, la télévision, la cause est souvent identifiable.",
-          "Ses nuits depuis quinze jours : un réveil qui revient dit souvent qu'il rattrape la nuit ce que la journée a dispersé.",
-          "Ses couches et son entrain : ils restent bons pendant une phase de demande accrue.",
-          "La date de début : ces épisodes se comptent en jours, et l'écrire suffit souvent à les relativiser."
+          "Où il boit le mieux : souvent au réveil et dans le calme, plus rarement en milieu d'après-midi.",
+          "Ce qui le fait décrocher : un bruit, une voix, un frère ou une sœur, la cause est souvent identifiable.",
+          "Ses couches et son entrain : ils restent bons pendant une phase de demande accrue."
         ]
       },
       "pour_aller_plus_loin": [
-        "Protéger deux prises calmes par jour : le réveil et le coucher sont celles qui passent le mieux à cet âge.",
-        "Se rappeler que les solides ne calent pas : commencer plus tôt ne fait ni dormir ni diminuer les demandes.",
-        "Laisser le professionnel trancher le moment : le pédiatre, le médecin traitant ou la PMI valident le démarrage.",
-        "Tenir quelques jours avant de changer : la plupart de ces phases se referment d'elles-mêmes."
+        "Protéger deux prises calmes par jour : le réveil et le coucher sont celles qui passent le mieux.",
+        "Demander l'avis du professionnel qui le suit pour décider du moment : la diversification débute entre 4 et 6 mois révolus¹."
       ],
-      "principe": "À 5 mois, ce qui augmente n'est pas la faim, c'est la distraction. Une demande qui monte se lit dans l'organisation de la journée, jamais comme un feu vert pour l'assiette.",
+      "principe": "Une demande qui monte se lit dans l'organisation de la journée avant de se lire dans l'assiette : le lait reste l'aliment de base¹.",
       "erreurs_a_eviter": [
-        "Diversifier parce qu'il réclame : la demande n'est pas un critère, et personne ne l'a jamais retenue comme tel.",
-        "Ajouter des céréales dans un biberon pour le caler : cela ne se fait jamais sans avis médical, et ne le fait pas dormir plus longtemps.",
-        "Donner la tétée devant la télévision : c'est exactement ce qui fait décrocher un bébé de cet âge."
+        "Diversifier parce qu'il réclame plus : la fréquence des tétées n'est pas un signe de disponibilité¹."
       ],
-      "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, s'il mouille très peu ses couches, s'il paraît insatisfait après chaque prise depuis plus d'une semaine, si les tétées sont douloureuses, ou si tu as un doute sur le moment de commencer la diversification → sage-femme, consultante en lactation IBCLC, PMI ou pédiatre.",
-      "source": "Source : la diversification débute entre 4 et 6 mois et se décide sur des repères de maturité, Santé publique France et ANSES ; allaitement maternel, mise en œuvre et poursuite, Haute Autorité de Santé."
+      "consulter_si": "Consulter si : bébé ne prend pas de poids ou en perd, mouille très peu ses couches, paraît insatisfait après chaque prise depuis plus d'une semaine, si les tétées sont douloureuses, ou si tu doutes du moment de commencer → sage-femme, consultante en lactation (IBCLC), PMI ou pédiatre.",
+      "source": "Source : ¹ signes de disponibilité, début entre 4 et 6 mois révolus, lait aliment de base, sante.fr, « Commencer la diversification »."
+    },
+    {
+      "categorie": "alim",
+      "situation": "Allaiter et reprendre le travail / Je reprends bientôt",
+      "titre": "Organiser la reprise à ton rythme",
+      "explication": "Le congé touche à sa fin, le tire-lait attend dans son carton, et tu te demandes si tout va s'arrêter. **Allaiter et travailler peuvent aller ensemble**, sous des formes très différentes d'une maman à l'autre. Le droit du travail permet d'allaiter **pendant un an après la naissance, sur le temps de travail**¹. Même quand la reprise est très contraignante, **quelques mois d'allaitement exclusif restent très bénéfiques**¹. Ce que tu gardes dépend de ton emploi, de ton bébé et de ton envie.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : préparer la reprise",
+        "etapes": [
+          "Choisir ce que tu veux garder : toutes les tétées, quelques-unes, celles du matin et du soir, ou aucune. Il n'y a pas de bonne formule.",
+          "Demander tes droits à l'employeur : jusqu'à 2 pauses de 30 minutes par jour, ramenées à 20 minutes si un local est mis à disposition. Les modalités se voient avec les ressources humaines¹.",
+          "Regarder le télétravail : même quelques jours par semaine, il simplifie l'organisation¹.",
+          "Commencer 3 semaines avant la reprise : remplacer progressivement certaines tétées, de jour comme de nuit, en tout ou en partie¹.",
+          "Introduire le biberon quelques jours avant : il s'habitue à la tétine, et tes seins à être moins vidés¹."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Garder tes retrouvailles",
+        "etapes": [
+          "Prendre un temps à ton retour : t'asseoir, le prendre contre toi, respirer avant de reprendre le fil de la maison.",
+          "Lui proposer le sein ou le biberon dans le calme : pas de téléphone, il retrouve ta voix et ton odeur."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Choisir ton matériel : un tire-lait électrique à double pompage est conseillé. Sa location est prise en charge à 100 % par la Sécurité sociale, sur ordonnance¹.",
+        "Tirer ton lait : en simple pompage pendant une tétée, en double pompage après. Si le lait ne coule plus au bout de 10 minutes, relance l'éjection à la main ou passe en mode stimulation¹.",
+        "Conserver ton lait : jusqu'à 48 heures au réfrigérateur ou en glacière, sous 15 °C pendant le transport. Un lait décongelé ne se recongèle jamais¹.",
+        "Constituer de petites réserves dès que possible, de 60 ou 90 ml, à congeler¹.",
+        "Transmettre tes consignes à la personne qui le garde : réchauffer au bain-marie à 37 °C environ, sans micro-ondes, jeter le lait non bu après 1 heure, et ne jamais le forcer à finir son biberon¹."
+      ],
+      "principe": "Tu peux composer ton allaitement avec ta reprise : tout garder, en garder une partie, ou passer au biberon. Ce qui compte, c'est que la formule soit tenable pour toi comme pour lui.",
+      "erreurs_a_eviter": [
+        "Tout changer la veille de la reprise : sans transition, ni lui ni tes seins n'ont le temps de s'adapter¹.",
+        "Forcer le biberon : un bébé qui n'a pas faim le refuse, et un repas contraint se vit mal. Il en laisse ce qu'il veut¹."
+      ],
+      "consulter_si": "Consulter si : un sein devient dur, rouge et douloureux, avec de la fièvre ou des frissons, ou si ton bébé refuse tout biberon, boit peu et prend peu de poids → sage-femme, médecin traitant ou PMI.",
+      "source": "Source : ¹ droit d'allaiter pendant un an sur le temps de travail, pauses, tire-lait, conservation du lait, préparation de la reprise et consignes pour la personne qui garde, sante.fr, « Allaiter et travailler : quelle organisation ? » (contenu mpedia)."
     }
   ]
 }
