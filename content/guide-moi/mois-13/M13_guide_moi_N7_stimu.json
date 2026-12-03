@@ -1,0 +1,194 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "stimu",
+    "nom": "Sur-stimulation",
+    "sous_titre": "Après-parc, téléphone, fin de journée, supermarché",
+    "icone": "✨"
+  },
+  "protocoles": [
+    {
+      "categorie": "stimu",
+      "situation": "L'après-parc ingérable / Plus il joue, plus il s'excite",
+      "titre": "Redescendre avant de reprendre le rythme",
+      "explication": "Il a couru, grimpé, croisé des enfants, et dans la voiture il hurle, se cambre, rit puis pleure. À 13 mois, **le parc donne trop d'informations** : bruits, mouvements, visages, sensations, et **son système nerveux reste en alerte** après la sortie. Il est fatigué mais ne sait pas s'arrêter : l'excitation et l'épuisement se mélangent. Il ne cherche pas à t'embêter, **il a besoin d'aide pour redescendre**.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : le calme avant le reste",
+        "etapes": [
+          "Réduire les stimulations : voiture sans musique, lumière douce, voix basse.",
+          "Le prendre contre toi : un contact ferme et lent aide son corps à ralentir.",
+          "Proposer de l'eau : boire ralentit le souffle.",
+          "Reporter bain, repas et coucher de 10 minutes : le temps de redescendre.",
+          "Rester brève : quelques mots, toujours les mêmes.",
+          "Observer ses signaux : yeux qui se frottent, cris, agitation, ce sont des demandes de calme."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Redescendre ensemble",
+        "etapes": [
+          "Le bercer contre toi : balancement lent, joue contre ta poitrine.",
+          "Respirer profondément : il cale son souffle sur le tien.",
+          "Passer la main dans son dos : va-et-vient lent, sans parler.",
+          "Chanter une comptine : toujours la même, à voix basse."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Terminer la sortie plus tôt : avant la fatigue, pas après.",
+        "Prévoir un temps calme après : 15 minutes, lumière douce, sans écran.",
+        "Réduire la durée ou la fréquence : une sortie plus courte, plus souvent.",
+        "Choisir des lieux moins fréquentés : le calme du matin plutôt que l'après-midi.",
+        "Choisir des sorties plus calmes de temps en temps : forêt, jardin, petit parc, sans foule.",
+        "Garder des repères après la sortie : même ordre, même ambiance, mêmes mots."
+      ],
+      "principe": "Après trop de stimulation, un enfant n'a pas besoin de plus d'activité mais d'un contact calme et d'un temps pour redescendre.",
+      "erreurs_a_eviter": [
+        "Enchaîner avec le bain et le repas : la surcharge se transforme en crise.",
+        "Lui proposer un nouveau jeu pour le calmer : il reçoit encore plus d'informations.",
+        "Lui mettre un écran : il s'apaise un instant, puis la tension revient.",
+        "Le gronder pour ses cris : il ne sait pas encore se calmer seul."
+      ],
+      "consulter_si": "Consulter si : il pleure ou crie de façon inconsolable après toutes les sorties, évite le regard des autres enfants de façon marquée, ou si sa surexcitation s'accompagne d'une perte d'attention ou d'un retard de langage → pédiatre ou médecin traitant.",
+      "source": null
+    },
+    {
+      "categorie": "stimu",
+      "situation": "Le téléphone réclamé / Il le veut dès qu'il le voit",
+      "titre": "Remplacer l'écran par un autre intérêt",
+      "explication": "Il attrape ton téléphone, tu le reprends, il hurle, s'agrippe, pleure. À 13 mois, **ce qui brille et bouge capte son attention de façon très forte**, et **il imite ce qu'il te voit faire** : ton téléphone est l'objet que tu regardes le plus. Il ne mesure pas le lien entre l'écran et la frustration d'une reprise : **l'objet disparaît, la sensation s'arrête d'un coup**. Les écrans captent l'attention sans l'entraîner, et la frustration est souvent plus forte après qu'avant.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : reprendre sans bras de fer",
+        "etapes": [
+          "Annoncer avant de prendre : « c'est fini, on le range ».",
+          "Proposer un objet qui bouge : une cuillère, un tissu, une clé en plastique.",
+          "Ranger le téléphone hors de vue : le désir diminue quand l'objet n'est plus là.",
+          "Accueillir sa colère : à sa hauteur, une phrase simple.",
+          "Lui offrir de la compagnie : un jeu avec toi, un livre, une chanson."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Un autre contact",
+        "etapes": [
+          "Le prendre sur tes genoux : un livre cartonné, un doigt qui montre les images.",
+          "Lui chanter une comptine avec gestes : mains, doigts, visages.",
+          "Jouer à cache-cache avec un tissu : surprise, rire, regard.",
+          "Le porter vers la fenêtre : regarder dehors ensemble."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Poser les téléphones hors de portée : dans un sac ou un tiroir pendant les repas.",
+        "Éviter les écrans avant 3 ans : les sorties se vivent mieux avec des jeux simples.",
+        "Montrer l'exemple : poser ton téléphone quand tu joues avec lui.",
+        "Prévoir un objet pour les attentes : petit livre, jouet, tissu."
+      ],
+      "principe": "Un enfant réclame l'écran parce qu'il te voit y regarder : lui offrir ta présence vaut mieux que de lui offrir un objet de remplacement.",
+      "erreurs_a_eviter": [
+        "Lui donner le téléphone pour qu'il se calme : l'écran devient la solution à chaque émotion.",
+        "Le laisser regarder une vidéo pendant le repas : il mange sans y prêter attention.",
+        "Le reprendre brusquement : la frustration double.",
+        "Te culpabiliser : tu peux changer sans te juger."
+      ],
+      "consulter_si": "Consulter si : ton enfant ne regarde plus les personnes, ne répond plus à son prénom, ne sourit plus, ou si son attention reste fixée sur les écrans de façon durable → pédiatre ou médecin traitant.",
+      "source": "Source : pas d'écran avant 3 ans, même en bruit de fond, et aucun écran pour calmer un enfant, solidarites.gouv.fr, « Écrans : des risques pour la santé physique et mentale des enfants, un accompagnement nécessaire » (2025)."
+    },
+    {
+      "categorie": "stimu",
+      "situation": "Les pleurs bain-repas / Il craque à heure fixe",
+      "titre": "Ralentir avant que la tension monte",
+      "explication": "Il a eu un bon après-midi, puis, vers 18h, il s'effondre pour un rien : il se frotte les yeux, il tire sur tes vêtements, il pleure sans raison. À 13 mois, **la fin de journée cumule fatigue, faim et bruit ambiant** : le retour des adultes, les voix, la cuisine, la télé. Il a épuisé ses ressources et **chaque stimulation en trop fait déborder**. Ce moment est connu des familles et se traverse mieux avec un cadre prévisible.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : alléger l'ambiance",
+        "etapes": [
+          "Baisser les bruits : télévision éteinte, voix basses, une seule personne près de lui.",
+          "Le prendre contre toi : un contact ferme et lent aide son corps à ralentir.",
+          "Proposer une petite collation : une compote ou un morceau de fruit, assis.",
+          "Reporter ce qui peut l'être : bain, repas ou appel, de 10 minutes.",
+          "Rester près de lui : sa présence compte plus que la solution."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Se poser ensemble",
+        "etapes": [
+          "S'asseoir au sol avec lui : un livre, un jeu calme, sans demande.",
+          "Le bercer contre ton épaule : balancement lent, voix basse.",
+          "Passer la main sur son dos : va-et-vient lent, appui doux.",
+          "Chanter une comptine : toujours la même, avec le même rythme."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Prévoir un goûter plus tardif : la faim aggrave la tension.",
+        "Organiser un temps calme à 17h30 : jeux au sol, lumière douce, pas d'écran.",
+        "Préparer le repas avant : moins d'agitation autour de lui.",
+        "Garder l'heure du bain stable : le corps anticipe."
+      ],
+      "principe": "La fin de journée est un moment fragile : on ne lui demande pas d'être calme, on rend le moment plus calme autour de lui.",
+      "erreurs_a_eviter": [
+        "Lui proposer plus d'activités pour le distraire : il s'excite et s'épuise davantage.",
+        "Lui mettre un écran pour faire la cuisine : il se calme, puis la crise revient plus forte.",
+        "Le gronder pour ses pleurs : il ne peut pas se calmer seul.",
+        "Se précipiter sur le repas : la hâte le crispe."
+      ],
+      "consulter_si": "Consulter si : il pleure plus de 3 heures par jour, 3 jours par semaine, refuse de manger, vomit, a de la fièvre, ou si les pleurs semblent de douleur → pédiatre ou médecin traitant.",
+      "source": null
+    },
+    {
+      "categorie": "stimu",
+      "situation": "Le craquage au supermarché / Il craque dans les rayons",
+      "titre": "Réduire ce qui l'accable, pas lui demander plus",
+      "explication": "Lumières, musique, rayons colorés, bruits de caddies : au milieu des allées, il se cambre, hurle et jette tout ce qu'il attrape. À 13 mois, **un supermarché cumule des centaines de stimulations** que son cerveau ne sait pas encore filtrer. Il est assis, immobile, **sans pouvoir bouger ni choisir**, alors que son corps réclame du mouvement. Il ne réclame rien, **il est submergé**, et la crise est une décharge.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : sortir de la surcharge",
+        "etapes": [
+          "Le sortir du caddie : le porter contre toi, tête sur ton épaule.",
+          "Quitter le rayon : un coin calme, un parking, un banc dehors.",
+          "Parler peu : quelques mots, voix basse.",
+          "Lui offrir de l'eau : boire ralentit le souffle.",
+          "Reprendre les courses plus tard : quand il a retrouvé son calme.",
+          "Nommer ce qui l'accable : « il y a beaucoup de bruit, c'est trop »."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Redescendre dehors",
+        "etapes": [
+          "Respirer lentement avec lui : 3 grandes respirations, bouche entrouverte.",
+          "Le bercer contre toi : balancement lent, joue contre ta poitrine.",
+          "Lui montrer un détail : un oiseau, une voiture, un nuage.",
+          "Le laisser marcher quelques pas : bouger fait redescendre la tension."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Choisir un moment calme : début de matinée, après la sieste, pas à jeun.",
+        "Utiliser le porte-bébé : il se sent contenu et rassuré.",
+        "Réduire la liste : 10 minutes, 5 articles, ou courses en ligne.",
+        "Lui donner un rôle : tenir un produit, choisir une banane.",
+        "Prévoir une pause après les courses : 10 minutes au calme, sans écran, avant de repartir.",
+        "Sortir avec un second adulte : l'un reste avec lui, l'autre fait les achats."
+      ],
+      "principe": "Un enfant submergé n'a pas besoin de leçon mais d'une sortie : on réduit la quantité de stimulations avant de lui demander de se tenir.",
+      "erreurs_a_eviter": [
+        "Finir les courses en le laissant crier : la surcharge dure et ta tension monte.",
+        "Lui donner un biscuit ou un jouet à chaque crise : l'association s'installe.",
+        "Le gronder devant tout le monde : sa détresse double.",
+        "Revenir au même rayon pour insister : la surcharge reprend."
+      ],
+      "consulter_si": "Consulter si : il pleure ou se bouche les oreilles dans tous les lieux bruyants, évite les contacts, ou si sa surcharge s'accompagne d'un retard de langage ou d'un retrait → pédiatre ou médecin traitant.",
+      "source": null
+    }
+  ]
+}

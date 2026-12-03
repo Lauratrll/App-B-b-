@@ -1,0 +1,187 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "sommeil",
+    "nom": "Sommeil",
+    "sous_titre": "Rituel, retours, biberon de nuit, siestes courtes",
+    "icone": "😴"
+  },
+  "protocoles": [
+    {
+      "categorie": "sommeil",
+      "situation": "Le rituel refusé / Il refuse le pyjama, le lit, tout",
+      "titre": "Garder le rituel, alléger ce qui se tend",
+      "explication": "Le bain est fini, le pyjama enfilé, et il se débat, hurle, se raidit dans ton bras. À 13 mois, **il comprend ce que le rituel annonce** : la fin de la journée et ta séparation. Il commence aussi à **vouloir décider**, et le non qu'il apprend à dire s'applique au coucher. Un rituel trop long ou une fatigue dépassée tendent encore le moment : **un enfant surfatigué résiste davantage**. Le refus dit rarement « je n'ai pas sommeil », plutôt « je ne veux pas que ça s'arrête ».",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : tenir le cadre avec douceur",
+        "etapes": [
+          "Annoncer chaque étape : « maintenant, le pyjama », avant de le faire.",
+          "Offrir un choix par étape : quel pyjama, quel livre, quelle peluche, avec 2 options seulement.",
+          "Le laisser faire un geste : tirer la manche, éteindre la lampe, poser son doudou.",
+          "Rester calme et lente : ton corps lui montre que rien ne presse.",
+          "Continuer jusqu'au lit : le rituel se termine, même avec des pleurs."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Réflexologie : préparer le coucher",
+        "etapes": [],
+        "lien_reflexologie": {
+          "id": "sommeil",
+          "titre": "Sommeil paisible"
+        }
+      },
+      "pour_aller_plus_loin": [
+        "Fixer un rituel court : 3 ou 4 étapes, toujours dans le même ordre.",
+        "Avancer le coucher si c'est tendu chaque soir : la fatigue dépassée aggrave le refus.",
+        "Alterner les adultes : celui qui couche reste le même plusieurs jours.",
+        "Éteindre les écrans 1 heure avant : la lumière retarde l'endormissement."
+      ],
+      "principe": "Un enfant qui refuse le rituel ne refuse pas le sommeil : il refuse la séparation, et un cadre doux et constant l'aide à la traverser.",
+      "erreurs_a_eviter": [
+        "Raccourcir ou rallonger sans prévenir : il perd le repère qui l'apaise.",
+        "Négocier longuement : il apprend que la discussion repousse le coucher.",
+        "Le coucher énervé : il sent ta tension et se raidit davantage.",
+        "Le laisser pleurer seul sans présence : le refus se transforme en peur du coucher."
+      ],
+      "consulter_si": "Consulter si : l'endormissement dure plus d'1 heure presque chaque soir pendant plusieurs semaines, s'il pleure ou se débat d'une façon inhabituelle, ronfle fort, fait des pauses respiratoires ou si tu es épuisée → pédiatre ou médecin traitant.",
+      "source": "Source : rituel de coucher, horaires réguliers, signaux de sommeil, sante.fr, « Le sommeil du bébé de 6 mois à 1 an » (Réseau Morphée)."
+    },
+    {
+      "categorie": "sommeil",
+      "situation": "Les vingt retours / Il se relève dès que je sors",
+      "titre": "Dire oui une fois, puis tenir le soir",
+      "explication": "Tu es sortie de la chambre, il pleure, tu reviens, il sourit, tu repars, il appelle encore. À 13 mois, **il a compris que ton retour est possible**, et chaque « encore » est une vraie tentative de prolonger le lien. Il ne cherche pas à te piéger : **il a du mal à lâcher le moment le plus doux de la journée**. Et plus le coucher s'allonge, plus **la fatigue accumulée rend l'endormissement difficile**. Il lui faut une fin claire, répétée à l'identique chaque soir.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : une fin claire, toujours la même",
+        "etapes": [
+          "Dire la fin du rituel : « le dernier câlin, puis dodo », en le regardant.",
+          "Faire le dernier geste : un câlin, un baiser, une phrase, toujours le même.",
+          "Revenir sans lui parler : une main posée, un regard, puis tu ressors.",
+          "Rester sans jouer : le retour est calme, bref, sans nouveauté.",
+          "Diminuer ta présence : d'abord près du lit, puis à la porte, au fil des soirs."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Rester présente sans relancer",
+        "etapes": [
+          "Poser une main sur son dos : appui lent, sans parler.",
+          "S'asseoir près du lit : sans jouer ni lui répondre longuement.",
+          "Chanter à voix basse : une comptine, puis te taire.",
+          "Laisser un objet qui porte ton odeur : un foulard ou un doudou à côté de lui."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Prévoir un câlin de qualité avant le lit : 10 minutes complètes, sans écran.",
+        "Garder une heure de coucher fixe : le corps anticipe la fatigue.",
+        "Éviter les stimulations après le bain : jeux calmes, lumière douce.",
+        "Coucher plus tôt si les retours durent : la fatigue accroît l'excitation."
+      ],
+      "principe": "Un enfant qui rappelle cherche le lien : lui offrir une fin prévisible vaut mieux que lui offrir un soir de plus.",
+      "erreurs_a_eviter": [
+        "Revenir avec un nouveau jeu ou une récompense : le coucher devient un rendez-vous.",
+        "Menacer de partir : il retient la peur, pas la règle.",
+        "Fermer la porte à clé ou la tenir fermée : il panique sans pouvoir te retrouver.",
+        "Le laisser pleurer seul sans présence : le refus se transforme en peur du coucher."
+      ],
+      "consulter_si": "Consulter si : il pleure de panique et ne se calme plus malgré ta présence, s'il refuse de se coucher depuis plusieurs semaines malgré un cadre constant, ou si tu es à bout → pédiatre, médecin traitant ou PMI.",
+      "source": "Source : au moment des éveils, laisser le temps de retrouver le sommeil ; rituel et horaires réguliers, sante.fr, « Le sommeil du bébé de 6 mois à 1 an » (Réseau Morphée)."
+    },
+    {
+      "categorie": "sommeil",
+      "situation": "Le biberon de la nuit / Il réclame à boire souvent",
+      "titre": "Rassurer sans repasser par la table",
+      "explication": "Il se réveille à 3h et demande son biberon avec insistance, il boit quelques gorgées, puis se rendort. À 13 mois, **la plupart des enfants n'ont plus besoin de manger la nuit**, mais **le réveil et le biberon se sont liés** : il s'endort avec la succion et le lait chaud, et ne sait plus se rendormir sans. Ce n'est pas toujours la faim : il peut s'agir de **conditions d'endormissement** ou d'une vraie soif. Ce lien peut se défaire, doucement, avec constance.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : consoler sans relancer la boucle",
+        "etapes": [
+          "Aller le voir vite : voix basse, lumière faible, main posée.",
+          "Repérer la soif : s'il a chaud, a mangé peu ou est malade, de l'eau suffit.",
+          "Proposer d'abord le réconfort : câlin, doudou, comptine, bras ouverts.",
+          "Réduire peu à peu la quantité : en accord avec le médecin, sur plusieurs nuits.",
+          "Le recoucher éveillé si possible : il s'endort sans biberon."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Un repère sans lait",
+        "etapes": [
+          "Se placer près du lit : main sur le dos, respiration lente.",
+          "Offrir un doudou proche de ton odeur : à tenir contre lui.",
+          "Chanter la même comptine : très bas, toujours identique.",
+          "Rester jusqu'à l'endormissement : puis sortir doucement."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Donner le dernier biberon avant le coucher, hors du lit : 45 minutes avant.",
+        "Coucher éveillé : l'endormissement sans biberon est le vrai changement.",
+        "Prévenir les adultes : mêmes gestes la nuit, mêmes réponses.",
+        "En parler au suivi médical : le médecin dit si une prise nocturne reste utile."
+      ],
+      "principe": "Un biberon de nuit lié à l'endormissement n'est plus une faim : on change les conditions d'endormissement avant de toucher aux quantités.",
+      "erreurs_a_eviter": [
+        "Augmenter le biberon du soir en pensant qu'il tiendra : le réveil reste lié à la succion.",
+        "Le donner au lit pour qu'il se rendorme : il s'endort lait en bouche, ce qui abîme les dents.",
+        "Couper d'un coup sans présence : il pleure de faim apparente et de peur.",
+        "Proposer à boire à chaque réveil : le geste devient le rituel."
+      ],
+      "consulter_si": "Consulter si : il boit des quantités importantes la nuit et ne mange presque rien le jour, perd du poids ou stagne, ou si les réveils s'accompagnent de vomissements, de toux ou de douleurs → pédiatre ou médecin traitant.",
+      "source": null
+    },
+    {
+      "categorie": "sommeil",
+      "situation": "La micro-sieste de 30 minutes / Il se réveille grognon",
+      "titre": "Aider à enchaîner les cycles, sans forcer",
+      "explication": "Il s'endort, tu souffles, et 30 minutes plus tard il est debout dans son lit, grognon ou furieux. À 13 mois, **un cycle de sommeil dure environ 1 heure**, avec un court éveil entre deux cycles. Au milieu, **le sommeil devient plus léger** : bruits, lumière, faim ou excitation peuvent le réveiller. Il n'a pas encore l'automatisme de **relier les cycles** seul. La fatigue accumulée donne ensuite des siestes encore plus courtes.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : lui laisser une chance de reprendre",
+        "etapes": [
+          "Attendre 5 à 10 minutes : il peut se rendormir seul.",
+          "Intervenir peu : main sur le dos, voix basse, sans le sortir du lit.",
+          "Garder la pièce sombre : volets fermés, même s'il est debout.",
+          "Ajouter un bruit blanc doux : il couvre les bruits de la maison.",
+          "Le sortir si l'éveil dure : repos au calme, jeu tranquille."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Prolonger le sommeil",
+        "etapes": [
+          "Rester près du lit : main posée, respiration lente et régulière.",
+          "Poser une couverture légère : le frais fait mieux dormir que le chaud.",
+          "Utiliser un bruit blanc doux : il couvre les bruits de la maison.",
+          "Le bercer un instant à l'éveil : puis le recoucher éveillé."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Garder l'heure de la sieste stable : le corps l'anticipe.",
+        "Régler la fenêtre d'éveil : un temps d'éveil régulier entre le lever et la sieste.",
+        "Sortir dehors le matin : la lumière du jour cale l'horloge.",
+        "Coucher dans son lit : le changement de cycle y est plus facile que dans les bras."
+      ],
+      "principe": "Une sieste courte n'est pas un échec : un enfant qui enchaîne les cycles y arrive avec du temps, du calme et un cadre régulier.",
+      "erreurs_a_eviter": [
+        "Le réveiller dès qu'il bouge : il n'apprend pas à enchaîner.",
+        "Allonger la sieste en le berçant à chaque éveil : il dépend du geste.",
+        "Supprimer la sieste pour qu'il dorme mieux la nuit : la fatigue aggrave les nuits.",
+        "Comparer à une autre famille : les durées de siestes varient beaucoup."
+      ],
+      "consulter_si": "Consulter si : il dort moins de 10 heures par 24 heures de façon durable, ronfle fort, fait des pauses respiratoires, ou si les réveils s'accompagnent de pleurs de douleur → pédiatre ou médecin traitant.",
+      "source": "Source : cycles de sommeil et courts éveils entre deux cycles, sante.fr, « Quel est le rythme de sommeil de mon bébé ? » (mpedia, AFPA)."
+    }
+  ]
+}

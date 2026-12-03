@@ -12,8 +12,7 @@
       "categorie": "dents",
       "situation": "Les 4 dents ensemble / Il a mal et ne dort plus",
       "titre": "Tenir bon, sans rien ajouter",
-      "explication": "Plusieurs dents bougent en même temps, et la gêne déborde : nuits hachées, humeur difficile, refus de manger, joues rouges. Ce qui soulage reste inchangé : le froid, la pression douce, le confort, la présence et la stabilité des repères. La règle sur les produits ne change pas non plus : tout ce qui s'applique dans la bouche d'un enfant de cet âge se demande d'abord au pharmacien.",
-      "ancrage": "Le froid, la pression et la stabilité des repères sont ce qui aide réellement.",
+      "explication": "Plusieurs dents bougent en même temps, et **la gêne déborde** : nuits hachées, humeur difficile, refus de manger, joues rouges. Ce qui soulage reste inchangé : le froid, la pression douce, le confort, la présence et la stabilité des repères. La règle sur les produits ne change pas non plus : **tout ce qui s'applique dans la bouche d'un enfant de cet âge se demande d'abord au pharmacien**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -38,8 +37,7 @@
       },
       "pour_aller_plus_loin": [
         "Demander au pharmacien avant tout produit : gels, granules ou sirops se choisissent avec lui.",
-        "Renouveler les anneaux abîmés : un anneau fendu ou percé se remplace tout de suite.",
-        "Garder les nouveautés pour plus tard : mieux vaut conserver les repères tels qu'ils sont pendant la poussée."
+        "Renouveler les anneaux abîmés : un anneau fendu ou percé se remplace tout de suite."
       ],
       "principe": "Pendant une poussée groupée, le froid, la pression et la stabilité aident ; pour tout produit, l'avis se demande avant d'appliquer.",
       "erreurs_a_eviter": [
@@ -54,8 +52,7 @@
       "categorie": "dents",
       "situation": "La morsure de colère / Il mord quand il est énervé",
       "titre": "Une décharge, pas une méchanceté",
-      "explication": "Il mord : toi, un autre enfant, un adulte. C'est violent à recevoir, et cela inquiète. Mais à onze mois, mordre n'est pas une agression : c'est une décharge. La mâchoire est un exutoire puissant, et quand la tension monte (frustration, excitation, fatigue) elle sort par là. Il n'a ni les mots, ni le contrôle. Trois gestes, dans cet ordre : nommer, proposer un objet à mordre, tenir la limite. Et jamais mordre en retour pour « lui montrer », ce qui n'enseigne rien.",
-      "ancrage": "Mordre est une décharge, pas une méchanceté. Nommer, offrir un exutoire, tenir la limite, jamais mordre en retour.",
+      "explication": "Il mord : toi, un autre enfant, un adulte. C'est violent à recevoir, et cela inquiète. Mais à 11 mois, **mordre n'est pas une agression : c'est une décharge**. La mâchoire est un exutoire puissant, et quand la tension monte (frustration, excitation, fatigue) elle sort par là. **Il n'a ni les mots, ni le contrôle**. Trois gestes, dans cet ordre : nommer, proposer un objet à mordre, tenir la limite.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -71,19 +68,20 @@
       "geste_doux": {
         "couleur_fond": "#E1F5EE",
         "couleur_texte": "#085041",
-        "titre": "Réflexologie : redescendre après la crise",
-        "etapes": [],
-        "lien_reflexologie": {
-          "id": "dents",
-          "titre": "Poussées dentaires"
-        }
+        "titre": "Redescendre ensemble",
+        "etapes": [
+          "Le tenir contre toi quelques minutes : la décharge retombe dans le contact, sans discours.",
+          "Un anneau frais ou un linge à portée : proposé sans commentaire, pour la mâchoire.",
+          "Une voix basse et lente : il règle son rythme sur le tien.",
+          "Reprendre un jeu calme ensuite : un empilage, un livre, pour que la scène se referme."
+        ]
       },
       "pour_aller_plus_loin": [
         "Repérer les déclencheurs : fatigue, faim, sur-stimulation, frustration. C'est là qu'on agit.",
         "Anticiper : réduire les situations qui saturent, avant la morsure.",
         "Prévenir le lieu de garde : pour une réponse cohérente entre les adultes."
       ],
-      "principe": "Mordre est une décharge de tension, pas une intention de faire mal. Nommer, offrir un exutoire, tenir la limite, et jamais mordre en retour.",
+      "principe": "Mordre est une décharge de tension, pas une intention de faire mal. Nommer, offrir un exutoire, tenir la limite, sans mordre en retour.",
       "erreurs_a_eviter": [
         "Mordre en retour pour « lui montrer » : cela n'enseigne rien et légitime le geste.",
         "Crier, punir ou humilier : la tension monte, la morsure aussi.",
@@ -96,8 +94,7 @@
       "categorie": "dents",
       "situation": "Le retour des rougeurs / Sa peau rougit au change",
       "titre": "Reprendre la routine du début",
-      "explication": "Depuis que l'alimentation s'est diversifiée, les selles ont changé (plus acides, plus fréquentes, parfois plus irritantes) et les rougeurs du siège reviennent. Ce n'est pas un défaut de soin : c'est une peau fragile face à des selles nouvelles. La routine reste la même, et elle reste efficace : changer souvent, nettoyer à l'eau, sécher soigneusement, aérer, protéger. Et une rougeur qui résiste plusieurs jours, qui s'étend ou qui suinte, se montre : elle ne se traite pas au hasard.",
-      "ancrage": "Ce n'est pas un défaut de soin : les selles ont changé. La routine reste la même, et une rougeur qui résiste se montre.",
+      "explication": "Depuis que l'alimentation s'est diversifiée, les selles ont changé (plus acides, plus fréquentes, parfois plus irritantes) et les rougeurs du siège reviennent. Ce n'est pas un défaut de soin : c'est **une peau fragile face à des selles nouvelles**. **La routine reste la même**, et elle reste efficace : changer souvent, nettoyer à l'eau, sécher soigneusement, aérer, protéger. Et une rougeur qui résiste plusieurs jours, qui s'étend ou qui suinte, se montre : elle ne se traite pas au hasard.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -130,7 +127,7 @@
       "principe": "Les selles changent avec l'alimentation, et la peau réagit. La routine reste la même, et une rougeur qui résiste ne se traite pas au hasard.",
       "erreurs_a_eviter": [
         "Frotter la peau irritée pour la nettoyer : la peau se lèse davantage.",
-        "Utiliser des lingettes parfumées ou du talc : ils irritent une peau déjà fragile.",
+        "Utiliser des lingettes parfumées : elles irritent une peau déjà fragile.",
         "Laisser une couche souillée plusieurs heures : l'humidité entretient la rougeur."
       ],
       "consulter_si": "Consulter si : la rougeur persiste plusieurs jours malgré la routine, s'étend, suinte, saigne ou se couvre de vésicules ou de pus, si elle touche les plis du cou ou les aisselles, si des lésions blanchâtres ou jaunâtres apparaissent, ou si l'enfant a de la fièvre → pédiatre ou médecin traitant.",

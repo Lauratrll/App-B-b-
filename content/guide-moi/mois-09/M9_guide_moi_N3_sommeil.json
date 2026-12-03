@@ -12,8 +12,7 @@
       "categorie": "sommeil",
       "situation": "Les nuits debout / Il ne sait plus se rasseoir",
       "titre": "Traverser la nuit au plus court",
-      "explication": "Il se hisse aux barreaux dans son sommeil, se retrouve debout, et se réveille pour de bon parce qu'il ne sait pas redescendre. Chez beaucoup de bébés, cela se produit plusieurs fois dans la même nuit pendant quelques semaines. La raison est simple : le mouvement qu'il travaille toute la journée continue de se rejouer la nuit, y compris pendant le sommeil léger de fin de cycle. Ce qui se passe à minuit n'est donc pas un problème de sommeil, c'est un mouvement qui déborde sur la nuit.",
-      "ancrage": "Se relever cinq fois pour rasseoir un bébé debout, nuit après nuit, épuise vraiment. La nuit n'est pas le moment où il apprendra quoi que ce soit : elle se traverse le plus brièvement possible.",
+      "explication": "Il se hisse aux barreaux dans son sommeil, se retrouve debout, et se réveille pour de bon parce qu'il ne sait pas redescendre. Chez beaucoup de bébés, cela se produit plusieurs fois dans la même nuit pendant quelques semaines. La raison est simple : **le mouvement qu'il travaille toute la journée continue de se rejouer la nuit**, y compris pendant le sommeil léger de fin de cycle. Ce qui se passe à minuit n'est donc pas un problème de sommeil, c'est **un mouvement qui déborde sur la nuit**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -56,8 +55,7 @@
       "categorie": "sommeil",
       "situation": "Le réveil de l'aube / Il est réveillé à 4h, pour de bon",
       "titre": "Ce qui se règle la veille au soir",
-      "explication": "À 4h, il est réveillé et ne se rendort pas. Ce n'est pas un hasard d'horaire : la fin de nuit est faite presque uniquement de sommeil léger, celui d'où l'on émerge au moindre signal. Un rai de lumière, un bruit de chauffage, une couche pleine ou une faim naissante suffisent à transformer un micro-réveil ordinaire en réveil complet. Et une fois éveillé à cette heure-là, un bébé de 9 mois n'a plus assez de pression de sommeil pour repartir facilement.",
-      "ancrage": "Commencer sa journée à 4h, plusieurs jours d'affilée, casse tout le reste. Ce qui se joue à cette heure-là s'est décidé bien avant, et c'est plutôt une bonne nouvelle : cela se règle ailleurs qu'au milieu de la nuit.",
+      "explication": "À 4h, il est réveillé et ne se rendort pas. Ce n'est pas un hasard d'horaire : **la fin de nuit est faite presque uniquement de sommeil léger**, celui d'où l'on émerge au moindre signal. Un rai de lumière, un bruit de chauffage, une couche pleine ou une faim naissante suffisent à transformer un micro-réveil ordinaire en réveil complet. Et une fois éveillé à cette heure-là, un bébé de 9 mois **n'a plus assez de pression de sommeil** pour repartir facilement.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -75,9 +73,8 @@
         "couleur_texte": "#085041",
         "titre": "Accompagner la fin de nuit",
         "etapes": [
-          "Entrer sans allumer et sans le prendre : une main posée sur son dos suffit à signaler ta présence.",
-          "Une pression constante plutôt qu'un bercement : le mouvement réveille, le poids apaise.",
-          "Respirer lentement à côté de lui : à cet âge, il cale souvent son rythme sur celui de l'adulte proche.",
+          "Entrer sans allumer et sans le prendre : une voix basse, une seule phrase, toujours la même.",
+          "Une main posée à plat sur son dos, sans bercer : le mouvement réveille, le poids apaise.",
           "Retirer ta main par étapes : moins de poids, puis les doigts, puis plus rien.",
           "Ressortir avant qu'il soit tout à fait endormi : il termine seul, dans le décor qu'il retrouvera."
         ]
@@ -88,11 +85,11 @@
         "Regarder le sommeil sur 24 heures : siestes comprises, c'est le total qui compte.",
         "Se relayer sur les levers : un matin sur deux chacun change la semaine entière."
       ],
-      "principe": "La fin de nuit ne se rattrape pas au moment où elle a lieu. Ce qui la protège, c'est ce qui a été réglé la veille : la lumière, l'heure du coucher, et la quantité de sommeil de la journée.",
+      "principe": "Une heure de réveil se fabrique avec ce qui l'entoure : la lumière qui entre, l'heure du dernier coucher et le total de sommeil sur 24 heures.",
       "erreurs_a_eviter": [
         "Ouvrir les volets et démarrer la journée : son horloge enregistre cette heure comme l'heure du réveil.",
         "Le prendre dans le lit parental pour gagner une heure : la solution du jour devient l'attente de tous les matins suivants.",
-        "Le nourrir automatiquement à cette heure : la faim se déplace et finit par le réveiller vraiment.",
+        "Le nourrir automatiquement à ce réveil : la faim se déplace et finit par le réveiller vraiment.",
         "Changer d'approche chaque matin : sans régularité, aucun réglage n'a le temps de produire un effet."
       ],
       "consulter_si": "Consulter si : bébé dort très peu sur l'ensemble des 24 heures et ne prend pas de poids, s'il est agité et inconsolable, difficile à réveiller, ou s'il présente des pauses respiratoires, une respiration bruyante ou un ronflement important → pédiatre ; appeler le 15 en cas de trouble respiratoire.",
@@ -102,8 +99,7 @@
       "categorie": "sommeil",
       "situation": "La sieste du matin refusée / Il l'a arrêtée d'un coup",
       "titre": "Décaler l'horaire, pas supprimer la sieste",
-      "explication": "Depuis quelques jours, il ne s'endort plus le matin : il joue, il babille, il se met debout. La conclusion qui vient à l'esprit est qu'il n'en a plus besoin. C'est presque toujours trop tôt : la sieste du matin disparaît en général bien plus tard, autour de 15 à 18 mois. Ce qui change à 9 mois, c'est le temps qu'il tient éveillé au réveil, qui s'allonge de quelques dizaines de minutes. Proposée à l'ancien horaire, la sieste tombe alors trop tôt, et un bébé qui n'a pas encore assez de fatigue ne s'endort pas.",
-      "ancrage": "Un matin sans sieste transforme la journée entière, et il est tentant d'en tirer une conclusion définitive. Quelques jours de refus ne disent rien encore : c'est l'horaire qui se déplace, pas le besoin qui disparaît.",
+      "explication": "Depuis quelques jours, il ne s'endort plus le matin : il joue, il babille, il se met debout. La conclusion qui vient à l'esprit est qu'il n'en a plus besoin. C'est presque toujours trop tôt : la sieste du matin disparaît en général bien plus tard, **autour de 15 à 18 mois**. Ce qui change à 9 mois, c'est **le temps qu'il tient éveillé au réveil, qui s'allonge** de quelques dizaines de minutes. Proposée à l'ancien horaire, la sieste tombe alors trop tôt, et un bébé qui n'a pas encore assez de fatigue ne s'endort pas.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -145,8 +141,7 @@
       "categorie": "sommeil",
       "situation": "Les appels de la nuit / Il ne pleure plus, il m'appelle",
       "titre": "Répondre par la voix avant d'entrer",
-      "explication": "Ses réveils ont changé de son. Il ne pleure plus vraiment : il lance un son, une syllabe, un appel bref, puis il écoute. C'est le babillage de la journée qui arrive dans la nuit, et cela change ce qu'il attend. Un pleur demandait qu'on vienne. Un appel demande d'abord une réponse, et une réponse peut être vocale. Beaucoup de bébés de cet âge se rendorment dès qu'ils ont obtenu la preuve sonore que quelqu'un est là.",
-      "ancrage": "Entendre son prénom appelé à 2h du matin ne laisse personne indifférent, et l'on se lève souvent avant même d'avoir réfléchi. Tu peux essayer une réponse plus légère avant de te lever.",
+      "explication": "Ses réveils ont changé de son. Il ne pleure plus vraiment : il lance un son, une syllabe, un appel bref, puis il écoute. C'est **le babillage de la journée qui arrive dans la nuit**, et cela change ce qu'il attend. Un pleur demandait qu'on vienne. Un appel demande d'abord une réponse, et **une réponse peut être vocale**. Beaucoup de bébés de cet âge se rendorment dès qu'ils ont obtenu la preuve sonore que quelqu'un est là.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -190,8 +185,7 @@
       "categorie": "sommeil",
       "situation": "Les journées trop calmes / Il bouge peu, nuits hachées",
       "titre": "Plus de sol, moins de siège",
-      "explication": "Il bouge peu dans la journée, et la nuit se fait par petits bouts. Les deux peuvent aller ensemble, mais le mouvement n'est qu'une piste parmi d'autres, et rien ne promet que les nuits changeront. Ce qui est sûr, c'est qu'il en a besoin : au moins 30 minutes sur le ventre réparties dans la journée tant qu'il se déplace peu, et pas plus d'une heure d'affilée assis ou allongé en dehors du sommeil¹. Les temps calmes restent indispensables aussi², il ne s'agit pas d'ajouter un programme.",
-      "ancrage": "Ce n'est pas un défaut de ta journée : c'est une piste de plus, sans obligation. Il s'agit seulement de lui rendre du sol.",
+      "explication": "Il bouge peu dans la journée, et la nuit se fait par petits bouts. Les deux peuvent aller ensemble, mais le mouvement n'est qu'une piste parmi d'autres, et rien ne promet que les nuits changeront. Ce qui est sûr, c'est qu'il en a besoin : **au moins 30 minutes sur le ventre** réparties dans la journée tant qu'il se déplace peu, et pas plus d'une heure d'affilée assis ou allongé en dehors du sommeil¹. **Les temps calmes restent indispensables** aussi², il ne s'agit pas d'ajouter un programme.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -220,7 +214,7 @@
         "Préparer un coin de sol permanent : tapis ferme et jouets à portée dans la pièce où tu vis.",
         "Limiter transat, siège et poussette hors trajets : ils maintiennent des postures qui limitent ses mouvements³.",
         "Garder un temps calme avant le coucher : éviter les activités trop excitantes le soir².",
-        "Regarder ce qui s'est passé avant les nuits hachées : une acquisition, un changement, une dent, le mouvement n'est qu'une des pistes."
+        "Regarder ce qui s'est passé avant les nuits hachées : une acquisition motrice, un changement de rythme, une dent."
       ],
       "principe": "Le mouvement fait partie de la journée d'un bébé : du sol, du portage, des changements de position. Sans promesse sur la nuit, c'est un cadeau simple à lui offrir.",
       "erreurs_a_eviter": [
@@ -229,7 +223,7 @@
         "Compter sur le mouvement comme seule solution : les nuits hachées ont plusieurs causes, et tu t'épuises à chercher la seule."
       ],
       "consulter_si": "Consulter si : bébé présente des pauses respiratoires, une respiration bruyante, un ronflement important, paraît anormalement mou ou raide, ou perd une compétence qu'il avait acquise → pédiatre ; appeler le 15 en cas de trouble respiratoire.",
-      "source": "Source : ¹ au moins 30 minutes sur le ventre réparties dans la journée, pas plus d'une heure d'affilée assis ou allongé hors sommeil, sante.fr (Santé publique France, Manger Bouger), octobre 2023 ; ² temps calmes indispensables, éviter les activités trop excitantes le soir, sante.fr (Santé publique France, 1000 premiers jours, Les activités avec bébé), 2025 ; ³ limiter cosy, transat et poussette, motricité libre, Motricité de l'enfant, Département de Loire-Atlantique (PMI) avec l'IFM3R, 2019."
+      "source": "Source : ¹ au moins 30 minutes sur le ventre réparties dans la journée, pas plus d'une heure d'affilée assis ou allongé hors sommeil, sante.fr (Santé publique France, Manger Bouger), octobre 2023 ; ² temps calmes indispensables, éviter les activités trop excitantes le soir, sante.fr (Santé publique France, 1000 premiers jours, Les activités avec bébé), 2025 ; ³ limiter siège-coque, transat et poussette, motricité libre, Motricité de l'enfant, Département de Loire-Atlantique (PMI) avec l'IFM3R, 2019."
     }
   ]
 }

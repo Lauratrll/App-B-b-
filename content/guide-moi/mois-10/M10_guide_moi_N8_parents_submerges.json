@@ -12,8 +12,8 @@
       "categorie": "parent",
       "situation": "L'identité absorbée / Je ne sais plus qui je suis",
       "titre": "Retrouver ce qui n'est pas parental",
-      "explication": "« Et toi, tu fais quoi en ce moment ? » Tu as répondu qu'il commençait à marcher. La question portait sur toi. Au bout de dix mois, beaucoup de parents constatent qu'ils ont disparu derrière une fonction : on les appelle « la maman de », les conversations tournent autour de l'enfant, et quand on leur demande ce qui leur plaît, la réponse ne vient pas tout de suite. Ce n'est pas de la modestie, c'est un effacement réel. Les goûts, les avis, les conversations sans rapport avec les repas et le sommeil ont cessé d'être entretenus, et ce qui ne s'entretient pas s'estompe. La sortie ne passe ni par un grand projet ni par du temps que tu n'as pas. Elle passe par des choses très petites qui n'ont rien à voir avec le rôle : un sujet, un avis, une phrase qui commence par « moi, je ».",
-      "ancrage": "Tu n'as pas disparu. Ce qui te définissait est simplement resté sans usage pendant dix mois, et cela se réveille beaucoup plus vite qu'on ne croit.",
+      "explication": "« Et toi, tu fais quoi en ce moment ? » Tu as répondu qu'il commençait à marcher. La question portait sur toi. Au bout de 10 mois, beaucoup de parents ont disparu derrière une fonction : on les appelle « la maman de », les conversations tournent autour de l'enfant, et quand on leur demande ce qui leur plaît, la réponse ne vient pas tout de suite. C'est un **effacement réel** : les goûts, les avis, les conversations sans rapport avec les repas et le sommeil ne sont plus entretenus, et ce qui ne s'entretient pas s'estompe. La sortie passe par **des choses très petites** qui n'ont rien à voir avec le rôle : un sujet, un avis, une phrase qui commence par « moi, je ».",
+      "ancrage": "Tu n'as pas disparu. Ce qui te définissait est simplement resté sans usage pendant 10 mois, et cela se réveille beaucoup plus vite qu'on ne croit.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
         "couleur_texte": "#72243E",
@@ -42,12 +42,12 @@
         "Prévoir une sortie sans lui une fois par mois : quelques heures suffisent, et elles se planifient à l'avance.",
         "Reprendre un lien d'avant : une personne qui te connaissait avant remet en mémoire ce qui a été mis de côté.",
         "Parler de ce sujet avec l'autre parent : l'absorption touche souvent l'un plus que l'autre, et cela se dit.",
-        "Se donner un an de patience : cette période est intense, elle n'est pas définitive, et l'espace revient progressivement."
+        "Se laisser du temps : cette période est intense, elle n'est pas définitive, et l'espace revient progressivement."
       ],
       "principe": "Un parent qui garde un espace à lui n'en donne pas moins à son enfant : il lui montre une personne entière plutôt qu'une fonction. Ce qui restaure cet espace, ce sont de petites choses régulières, pas un grand projet.",
       "erreurs_a_eviter": [
-        "Attendre d'avoir du temps : ce temps-là n'arrive jamais, il se prend en petites quantités.",
-        "Utiliser le créneau libre pour ranger : c'est la meilleure façon de ne jamais rien récupérer.",
+        "Attendre d'avoir du temps : ce temps-là n'arrive pas tout seul, il se prend en petites quantités.",
+        "Utiliser le créneau libre pour ranger : c'est la meilleure façon de ne rien récupérer.",
         "Considérer cela comme de l'égoïsme : ce n'est pas pris à l'enfant, c'est pris à la fatigue."
       ],
       "consulter_si": "Consulter si : la perte de repères s'accompagne d'une tristesse qui s'installe, d'une perte d'intérêt pour tout ou d'insomnies même quand ton enfant dort → médecin, sage-femme ou PMI. Allo Parents Bébé, 0 800 00 34 56, gratuit."
@@ -56,7 +56,7 @@
       "categorie": "parent",
       "situation": "La saturation auditive / Je ne supporte plus le bruit",
       "titre": "Baisser le niveau sonore de la maison",
-      "explication": "Il a fait tomber une cuillère et tu as sursauté comme si on avait crié. Puis tu t'en es voulu. À dix mois, la maison est bruyante en permanence : cris de joie, jouets sonores, pleurs, télévision de fond, cuisine, tout se superpose. Un adulte exposé toute la journée à ce niveau finit par sursauter au moindre bruit, s'irriter très vite, et avoir envie de silence au point de fuir la pièce. Ce n'est pas une intolérance à ton enfant, c'est une saturation sensorielle, et elle a une caractéristique très utile : elle est directement liée à la quantité de bruit, donc elle baisse dès que le bruit baisse. Or une bonne partie de ce bruit n'est pas produite par lui. Elle vient du fond sonore, des objets, et d'habitudes dont on ne se rend plus compte.",
+      "explication": "Il a fait tomber une cuillère et tu as sursauté comme si on avait crié. Puis tu t'en es voulu. À 10 mois, la maison est bruyante en permanence : cris de joie, jouets sonores, pleurs, télévision de fond, cuisine, tout se superpose. Ce n'est pas une intolérance à ton enfant, c'est une **saturation sensorielle**, et elle est directement liée à la quantité de bruit : elle baisse dès que le bruit baisse. Or une bonne partie de ce bruit **ne vient pas de lui** : fond sonore, objets, habitudes dont on ne se rend plus compte.",
       "ancrage": "Sursauter et s'agacer au moindre bruit n'est pas de l'impatience. C'est ce que fait un système auditif sollicité sans interruption depuis des mois.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -100,7 +100,7 @@
       "categorie": "parent",
       "situation": "L'interface avec la garde / La crèche ne parle qu'à moi",
       "titre": "Changer l'interlocuteur, pas la liste",
-      "explication": "Le téléphone sonne pendant ta réunion. C'est la crèche : il a 38 de fièvre. L'autre parent est à 20 minutes de là, disponible, et personne ne l'a appelé. Dans presque toutes les familles, un seul parent est appelé, informé, prévenu. C'est lui qui reçoit les messages, qui apprend qu'on doit apporter des vêtements, qui est joint en cas de fièvre. Cela s'est installé au premier jour, souvent parce que c'est ce numéro-là qui a été inscrit, et cela n'a plus jamais bougé. Le poids n'est pas dans les tâches elles-mêmes : il est dans le fait d'être le point de passage obligé de toutes les informations. Chacune arrive, doit être traitée, transmise, et rien ne se fait sans passer par là. La correction est étonnamment simple, et elle ne se joue pas dans le couple : elle se joue dans les papiers du lieu de garde.",
+      "explication": "Le téléphone sonne pendant ta réunion. C'est la crèche : il a 38 de fièvre. L'autre parent est à 20 minutes de là, disponible, et personne ne l'a appelé. Dans presque toutes les familles, un seul parent est appelé, informé, prévenu, souvent parce que c'est son numéro qui a été inscrit en premier. Le poids n'est pas dans les tâches elles-mêmes : il est dans le fait d'être **le point de passage obligé** de toutes les informations. La correction ne se joue pas dans le couple, elle se joue dans **les papiers du lieu de garde**.",
       "ancrage": "Le déséquilibre ne vient pas forcément d'un manque de bonne volonté. Il vient d'un numéro inscrit en premier il y a des mois, et que personne n'a pensé à changer depuis.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",
@@ -144,7 +144,7 @@
       "categorie": "parent",
       "situation": "L'après-dérapage / Je me suis énervé.e et je m'en veux",
       "titre": "Le retour au calme fait le travail",
-      "explication": "Tu as haussé le ton, fort, et il t'a regardé avec des yeux ronds. Maintenant il joue par terre comme si de rien n'était, et toi tu es encore là-dedans. Après s'être emporté, la plupart des parents se demandent ce que l'enfant a compris et ce que cela a abîmé. Voici ce qui se passe réellement à cet âge : il a été surpris, il a senti que quelque chose n'allait pas, et il attend maintenant de savoir si la relation revient. Ce n'est pas l'épisode qui compte le plus, c'est ce qui suit. Le psychologue du développement Edward Tronick, qui a passé sa carrière à filmer des interactions entre parents et tout-petits, a montré une chose contre-intuitive : même dans les relations les plus solides, les échanges se désaccordent très souvent, et ce qui tient le lien n'est pas l'accord parfait, c'est la réparation qui suit la rupture. Ce qui abîmerait, ce serait la répétition, ou un froid qui dure des heures.",
+      "explication": "Tu as haussé le ton, fort, et il t'a regardé avec des yeux ronds. Maintenant il joue par terre comme si de rien n'était, et toi tu es encore là-dedans. À cet âge, il a été surpris, il a senti que quelque chose n'allait pas, et il attend de savoir si la relation revient. Ce n'est pas l'épisode qui compte le plus, c'est ce qui suit : les travaux d'Edward Tronick sur les interactions entre parents et tout-petits montrent que même dans les relations solides les échanges se **désaccordent très souvent**, et que ce qui tient le lien est **la réparation** qui suit la rupture. Ce qui abîmerait, ce serait la répétition, ou un froid qui dure des heures.",
       "ancrage": "Si tu t'en veux, c'est bien que ce n'était pas ce que tu voulais faire. Et ce qui répare est à ta portée : cela prend quelques minutes, et cela lui apprend quelque chose qu'un parent parfait ne pourrait pas lui apprendre.",
       "action_immediate": {
         "couleur_fond": "#FBEAF0",

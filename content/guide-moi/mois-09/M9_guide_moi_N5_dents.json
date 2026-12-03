@@ -12,8 +12,7 @@
       "categorie": "dents",
       "situation": "Plusieurs dents à la fois / Il a mal toute la journée",
       "titre": "Répartir le soulagement sur la journée",
-      "explication": "Après les incisives du centre viennent d'autres dents, et plusieurs peuvent pousser à la suite. La gêne n'est plus un pic du soir : elle peut être là au réveil, au repas, au moment de jouer. Il mange parfois moins parce que mâcher appuie sur la gencive, et il tolère moins bien tout le reste de la journée.",
-      "ancrage": "Accompagner un enfant douloureux du matin au soir, plusieurs jours de suite, est épuisant, et l'agacement qui monte en fin de journée n'enlève rien à ta patience. Le soulagement se répartit sur la journée plutôt que de se concentrer sur le coucher.",
+      "explication": "Après les incisives du centre viennent d'autres dents, et **plusieurs peuvent pousser à la suite**. La gêne n'est plus un pic du soir : elle peut être là au réveil, au repas, au moment de jouer. Il mange parfois moins parce que **mâcher appuie sur la gencive**, et il tolère moins bien tout le reste de la journée.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -37,11 +36,13 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Répartir les moments de soulagement comme des rendez-vous : au réveil, avant chaque repas, en milieu d'après-midi.",
+        "Fixer des rendez-vous de soulagement : au réveil, avant chaque repas, en milieu d'après-midi.",
         "Garder deux anneaux en rotation au réfrigérateur : il y en a toujours un de frais quand l'autre sert.",
-        "Faire baisser les exigences de la journée : moins de sorties, un coucher un peu plus tôt, plus de contact."
+        "Faire baisser les exigences de la journée : moins de sorties, un coucher un peu plus tôt, plus de contact.",
+        "Garder le rituel du soir identique : un repère stable tient mieux face à une douleur qui change d'un jour à l'autre.",
+        "Repérer les signes de la poussée : salive abondante, besoin de mordre, gencive tendue ou bombée, joue plus chaude d'un côté, cela aide à la distinguer d'une autre cause."
       ],
-      "principe": "Une douleur qui dure toute la journée demande des gestes répartis sur toute la journée. Concentrer le soulagement au coucher laisse les heures précédentes sans réponse.",
+      "principe": "Un inconfort continu se soulage par petites touches régulières, pas par un seul grand moment au coucher.",
       "erreurs_a_eviter": [
         "Sortir l'anneau du congélateur : à cette température il blesse la muqueuse.",
         "Faire porter aux dents une diarrhée, une éruption ou une fièvre : une autre cause reste à chercher.",
@@ -54,8 +55,7 @@
       "categorie": "dents",
       "situation": "Le besoin de mordre / Il mordille tout, me mord",
       "titre": "Répondre sans en faire un jeu",
-      "explication": "Il mordille les barreaux jusqu'à y laisser des traces, et il se met à mordre les épaules, les doigts, le sein. Deux choses se croisent. Le besoin d'appuyer sur une gencive douloureuse est réel, et à neuf mois il a de quoi appuyer fort. Et la morsure d'une personne est encore un geste d'exploration, pas une agression : il ne mesure pas encore ce qu'elle provoque, et il découvre que son geste entraîne une réaction. Cette réaction peut l'intéresser dès la deuxième fois.",
-      "ancrage": "Se faire mordre par son bébé surprend, fait mal, et met souvent mal à l'aise à raconter. Il n'y a rien à corriger dans son caractère : il y a une réaction à rendre ennuyeuse et un objet à lui mettre à la place.",
+      "explication": "Il mordille les barreaux jusqu'à y laisser des traces, et il se met à mordre les épaules, les doigts, le sein. Deux choses se croisent. **Le besoin d'appuyer sur une gencive douloureuse** est réel, et à neuf mois il a de quoi appuyer fort. Et la morsure d'une personne est encore **un geste d'exploration, pas une agression** : il ne mesure pas encore ce qu'elle provoque, et il découvre que son geste entraîne une réaction. Cette réaction peut l'intéresser dès la deuxième fois.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -76,13 +76,12 @@
           "Varier les résistances : souple, ferme, strié, chaque texture répond à un besoin différent.",
           "Proposer avant qu'il cherche : l'objet arrive avant l'épaule, pas après.",
           "Appuyer toi-même sur sa gencive : un doigt propre, quelques secondes, s'il l'accepte.",
-          "Vérifier ce qu'il mordille : rien de détachable, aucune ficelle, aucune pièce qui se dévisse.",
+          "Vérifier ce qu'il mordille : rien de détachable, aucune ficelle, aucune pièce qui se dévisse, ni anneau fendu ni peinture qui s'écaille.",
           "Retirer l'objet au moment du coucher : rien de tout cela ne reste dans le lit."
         ]
       },
       "pour_aller_plus_loin": [
         "Prévenir les autres adultes de la réponse choisie : une réaction amusée d'un côté annule tout le reste.",
-        "Vérifier les objets qu'il mordille : anneau fendu, peinture qui s'écaille, jouet abîmé, tout cela se retire.",
         "Vérifier les barreaux mordillés : une protection adaptée existe, à condition qu'elle soit bien fixée."
       ],
       "principe": "Un geste qui produit une grande réaction se répète. Ce qui le fait disparaître, c'est une réponse identique, brève et sans intérêt, associée à une solution de remplacement.",
@@ -98,8 +97,7 @@
       "categorie": "dents",
       "situation": "Les réveils et les dents / Il se réveille sans cesse",
       "titre": "Distinguer la dent de la séparation",
-      "explication": "Les réveils reviennent, et la dent est la première explication qui vient. À neuf mois, une autre cause occupe pourtant le même terrain : l'angoisse de séparation, qui réveille aussi. Une douleur dentaire s'accompagne de signes visibles dans la journée : gencive tendue, salive abondante, besoin de mordre. Un réveil d'angoisse s'apaise dès que quelqu'un apparaît.",
-      "ancrage": "Se tromper de cause pendant quelques semaines est décourageant, et cela arrive à beaucoup de parents. Observer quelques nuits aide à y voir clair.",
+      "explication": "Les réveils reviennent, et la dent est la première explication qui vient. À neuf mois, une autre cause occupe pourtant le même terrain : **l'angoisse de séparation, qui réveille aussi**. Une douleur dentaire s'accompagne de signes visibles dans la journée : gencive tendue, salive abondante, besoin de mordre. **Un réveil d'angoisse s'apaise dès que quelqu'un apparaît**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -119,15 +117,13 @@
         "etapes": [
           "Si c'est la gencive : une pression du doigt et de la fraîcheur avant le coucher, pas en pleine nuit.",
           "Si c'est l'angoisse : une réponse courte, la même chaque fois, sans le sortir du lit.",
-          "Dans les deux cas, une main posée immobile : la pression constante apaise mieux que le bercement.",
           "Garder le même mot d'endormissement : il sert de repère quelle que soit la cause.",
           "Reprendre l'observation si rien ne change : une cause écartée en laisse une autre à regarder."
         ]
       },
       "pour_aller_plus_loin": [
-        "Regarder aussi ce qui change chez lui la journée : un début de garde, une absence, une personne partie.",
         "Poser les mêmes questions à la personne qui le garde : elle voit des choses que tu ne peux pas voir.",
-        "Noter les heures pendant une semaine : le schéma apparaît sur une semaine, jamais sur une nuit."
+        "Noter les heures pendant une semaine : le schéma apparaît sur une semaine, pas sur une seule nuit."
       ],
       "principe": "Deux causes différentes produisent des réveils qui se ressemblent. Ce qui les sépare, c'est ce qui les accompagne et ce qui les fait cesser.",
       "erreurs_a_eviter": [
@@ -142,8 +138,7 @@
       "categorie": "dents",
       "situation": "Les dents de travers / Je m'inquiète pour la suite",
       "titre": "Regarder la dent, pas la géométrie",
-      "explication": "Une dent sort en biais, une autre laisse un espace visible avec sa voisine. C'est fréquent et cela n'annonce rien pour la suite : les dents de lait poussent dans une mâchoire qui grandit encore, elles se replacent souvent d'elles-mêmes au cours des mois suivants, et les espaces entre elles sont plutôt une bonne chose, puisque les dents définitives seront nettement plus larges. Ce qui compte à cet âge n'est pas l'alignement, ce sont l'aspect de la dent et la santé de la gencive autour.",
-      "ancrage": "Une photo croisée sur un écran suffit à faire naître une inquiétude durable. Ce qui se regarde à neuf mois tient en deux points, et l'alignement n'en fait pas partie.",
+      "explication": "Une dent sort en biais, une autre laisse un espace visible avec sa voisine. C'est fréquent et cela n'annonce rien pour la suite : les dents de lait poussent dans une mâchoire qui grandit encore, **elles se replacent souvent d'elles-mêmes** au cours des mois suivants, et les espaces entre elles sont plutôt une bonne chose, puisque les dents définitives seront nettement plus larges. Ce qui compte à cet âge n'est pas l'alignement, ce sont **l'aspect de la dent et la santé de la gencive autour**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -163,14 +158,13 @@
         "etapes": [
           "Passer un linge doux sur les dents chaque soir : si la brosse est encore refusée.",
           "Une brosse à petite tête et poils très souples : quelques secondes suffisent à cet âge.",
-          "Une trace de dentifrice fluoré : de la largeur de la brosse, pas davantage.",
-          "T'arrêter dès qu'il se braque : on repropose le lendemain, jamais en maintenant la tête."
+          "Une trace de dentifrice fluoré : de la taille d'un grain de riz, deux fois par jour.",
+          "T'arrêter dès qu'il se braque : on repropose le lendemain, sans maintenir la tête."
         ]
       },
       "pour_aller_plus_loin": [
         "Retenir que les espaces sont utiles : les dents définitives sont plus larges et auront besoin de place.",
-        "Attendre plusieurs mois avant de juger d'un alignement : la mâchoire continue de grandir.",
-        "Se méfier des comparaisons entre enfants : l'ordre et la position des premières dents varient beaucoup."
+        "Attendre plusieurs mois avant de juger d'un alignement : la mâchoire continue de grandir."
       ],
       "principe": "Ce qu'on regarde dans une bouche d'un an, c'est l'état de la dent et de la gencive, pas la géométrie. La place se juge bien plus tard, quand la mâchoire a fini de grandir.",
       "erreurs_a_eviter": [
@@ -185,8 +179,7 @@
       "categorie": "dents",
       "situation": "La lutte du lavage de nez / Il se débat, je renonce",
       "titre": "À deux, et bouclé en 10 secondes",
-      "explication": "Le lavage de nez tourne à la bagarre : il se cambre, tourne la tête, repousse ta main, et tu finis par renoncer. Ce qui a changé, ce n'est pas le geste, c'est lui : à neuf mois il est fort, mobile, et il anticipe ce qui arrive dès qu'il voit la dosette. Le nez encombré, lui, reste un vrai sujet à cet âge, surtout en collectivité, parce qu'un tout-petit respire mal par la bouche en dormant et en buvant.",
-      "ancrage": "Maintenir un enfant qui hurle pour un geste d'hygiène met profondément mal à l'aise, et beaucoup de parents finissent par y renoncer. Un lavage à deux, annoncé et bouclé en 10 secondes, change complètement ce moment.",
+      "explication": "Le lavage de nez tourne à la bagarre : il se cambre, tourne la tête, repousse ta main, et tu finis par renoncer. Ce qui a changé, ce n'est pas le geste, c'est lui : à neuf mois il est fort, mobile, et **il anticipe ce qui arrive** dès qu'il voit la dosette. Le nez encombré, lui, reste un vrai sujet à cet âge, surtout en collectivité, parce qu'**un tout-petit respire mal par la bouche** en dormant et en buvant.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",

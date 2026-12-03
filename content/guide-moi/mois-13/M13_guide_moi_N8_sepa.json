@@ -1,0 +1,191 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "sepa",
+    "nom": "Séparation & socialisation",
+    "sous_titre": "Au revoir, soir du parent préféré, nounou, retrait",
+    "icone": "💛"
+  },
+  "protocoles": [
+    {
+      "categorie": "sepa",
+      "situation": "Le au revoir refusé / Il se ferme quand je pars",
+      "titre": "Garder l'au revoir, même sans réponse",
+      "explication": "Tu te penches pour dire au revoir, il détourne la tête, ne te regarde pas, ou se fige. À 13 mois, **il vit ton départ comme une vraie séparation** : il sait que tu pars, pas encore que tu reviens. Se fermer est sa façon de **se protéger d'une émotion trop forte**, pas de l'indifférence. Ce qui l'aide n'est pas sa réaction visible mais **la prévisibilité de ton rituel** : le même geste, les mêmes mots, chaque fois.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : dire au revoir, quoi qu'il fasse",
+        "etapes": [
+          "Dire au revoir en face : accroupie, à sa hauteur, quelques secondes.",
+          "Utiliser les mêmes mots : « je pars travailler, je reviens après la sieste ».",
+          "Faire le même geste : un baiser, un câlin, un signe, toujours identique.",
+          "Ne pas exiger de réponse : ton au revoir compte, même sans le sien.",
+          "Partir sans t'éterniser : un départ net rassure plus qu'un départ qui traîne."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Réflexologie : préparer la séparation",
+        "etapes": [],
+        "lien_reflexologie": {
+          "id": "separation",
+          "titre": "Angoisse de séparation"
+        }
+      },
+      "pour_aller_plus_loin": [
+        "Nommer ton retour avec un repère de sa journée : après la sieste, après le goûter.",
+        "Lui laisser un objet : doudou, foulard ou écharpe qui sent toi.",
+        "Prévenir la personne qui reste : elle accueille ses émotions et le distrait en douceur.",
+        "Raconter le soir : « tu étais en colère quand je suis partie, je suis revenue ».",
+        "Éviter les départs en plein repas ou en pleine crise : choisir un moment où il est calme.",
+        "Rester joignable : un appel à la nounou ou à la crèche rassure d'abord le parent."
+      ],
+      "principe": "Pour un enfant de cet âge, un au revoir qui ressemble à celui d'hier compte plus que sa réaction du jour : c'est le rituel qui construit la confiance.",
+      "erreurs_a_eviter": [
+        "Partir en cachette : il apprend que tu disparais sans prévenir.",
+        "Insister pour qu'il réponde : il se ferme davantage.",
+        "Revenir en arrière dix fois : il comprend que le départ peut s'annuler.",
+        "T'excuser longuement : ta culpabilité se transmet à lui."
+      ],
+      "consulter_si": "Consulter si : l'angoisse de séparation reste très intense ou empire depuis plusieurs semaines, empêche de jouer ou de manger en ton absence, ou s'accompagne de pleurs inconsolables à chaque départ → pédiatre, médecin traitant ou PMI.",
+      "source": null
+    },
+    {
+      "categorie": "sepa",
+      "situation": "Le soir réservé à moi / Il repousse l'autre au coucher",
+      "titre": "Passer le relais sans effacer le parent préféré",
+      "explication": "Au moment du coucher, il tend les bras vers toi, repousse l'autre parent, pleure s'il s'approche. À 13 mois, **il a une figure préférée, souvent celle qui a le plus de moments de réconfort avec lui**, et le soir, quand la fatigue monte, il cherche **la personne qui apaise le mieux**. Ce n'est pas un rejet de l'autre, c'est un repère. Avec le temps et des moments partagés, **il construit plusieurs figures**, et la hiérarchie bouge.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : un relais en douceur",
+        "etapes": [
+          "Rester dans la pièce : le parent préféré est là, mais le relais se fait par l'autre.",
+          "Laisser l'autre parent prendre sa place : voix, bras, gestes habituels.",
+          "Rester calme face aux pleurs : sa gêne est normale, sans reproche pour personne.",
+          "Ne pas reprendre dès qu'il pleure : quelques minutes de présence suffisent.",
+          "Remercier l'autre parent : « c'est dur, tu tiens bon, ça compte »."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Un rituel à deux",
+        "etapes": [
+          "Le prendre contre soi : l'autre parent, depuis le début du bain, sans changer de rôle.",
+          "Chanter une comptine : toujours la même, avec le même parent.",
+          "Poser une main sur son dos : appui lent, voix basse.",
+          "Lire un livre ensemble : à trois sur le canapé, puis au lit avec l'autre parent."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Installer un moment à l'autre parent : le bain ou le livre, chaque soir.",
+        "Inverser les rôles de temps en temps : les week-ends, le matin, en douceur.",
+        "Partager les soins de la journée : repas, habillage, balade.",
+        "Ne pas comparer : ni « il est plus calme avec toi », ni « tu l'as gâté »."
+      ],
+      "principe": "Une préférence n'est pas un rejet : elle s'élargit quand l'autre parent a des moments à lui, réguliers, sans que le premier disparaisse.",
+      "erreurs_a_eviter": [
+        "Retirer le parent préféré d'un coup : l'enfant perd son repère et la nuit devient tendue.",
+        "Forcer le contact quand il hurle : il associe l'autre parent à la détresse.",
+        "Se vexer : il ressent la tension, et le coucher devient un enjeu.",
+        "Dire « il est collé à sa mère » : l'enfant entend l'étiquette."
+      ],
+      "consulter_si": "Consulter si : le refus d'un parent devient total et durable, s'accompagne de peur intense, de repli ou d'un changement brutal de comportement → pédiatre ou médecin traitant ; si l'ambiance familiale devient tendue, PMI ou Allo Parents Bébé au 0 800 00 34 56.",
+      "source": null
+    },
+    {
+      "categorie": "sepa",
+      "situation": "Le changement de nounou / Tout est à recommencer",
+      "titre": "Une transition douce, avec un fil conducteur",
+      "explication": "La nounou qu'il connaissait ne le gardera plus, une nouvelle arrive, et il pleure de nouveau à chaque départ, il se réveille la nuit, il s'agrippe. À 13 mois, **le lien avec sa personne de confiance est un repère central**, et **perdre ce repère réveille l'angoisse de séparation**. Il n'a pas de mots pour le comprendre, **mais il comprend ce que tu fais et ce que tu dis**. Une transition progressive et prévisible l'aide à reconstruire un lien, sans repartir de zéro.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : relier l'ancien et le nouveau",
+        "etapes": [
+          "Lui dire ce qui change : « ta nounou ne te garde plus, tu as une nouvelle personne ».",
+          "Présenter la nouvelle personne : chez toi, avec toi, avant le premier jour.",
+          "Passer du temps ensemble : 1 ou 2 heures, tu restes, elle joue avec lui.",
+          "Allonger les séparations : une heure, puis une demi-journée, puis une journée.",
+          "Faire le même au revoir : mêmes mots, même geste, tous les jours."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Le fil du doudou",
+        "etapes": [
+          "Garder son doudou : il suit l'enfant partout, sans lavage au premier jour.",
+          "Laisser un objet qui sent la maison : un foulard, une peluche.",
+          "Regarder une photo de la nounou : « tu t'en souviens, tu l'aimais bien ».",
+          "Raconter la journée le soir : « tu as joué, tu as dormi, je suis revenue »."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Transmettre ses repères à la nouvelle personne : siestes, repas, comptines, mots.",
+        "Garder des liens : un goûter, un appel, une visite pour dire au revoir.",
+        "Tenir ses rythmes à la maison : les repères du soir pèsent plus que d'habitude.",
+        "Réserver du temps après le premier jour : un câlin, pas d'activité."
+      ],
+      "principe": "Un changement de personne ne se vit pas comme une page qui se tourne : on le traverse en reliant l'ancien et le nouveau, avec ses repères.",
+      "erreurs_a_eviter": [
+        "Annoncer la veille : il n'a pas le temps de s'y préparer.",
+        "Partir pendant qu'il joue : il apprend que tu disparais sans prévenir.",
+        "Supprimer le contact avec l'ancienne nounou : la rupture est brutale.",
+        "Attendre que les pleurs cessent : la sécurité se construit avec du temps et de la présence."
+      ],
+      "consulter_si": "Consulter si : les pleurs, les réveils ou le refus de manger durent plusieurs semaines après le changement, s'il perd des acquisitions ou se replie → pédiatre, médecin traitant ou PMI.",
+      "source": null
+    },
+    {
+      "categorie": "sepa",
+      "situation": "Le retrait au milieu des autres / Il regarde sans jouer",
+      "titre": "Observer d'abord, jouer ensuite à son rythme",
+      "explication": "Au milieu d'autres enfants, il reste près de toi, regarde, suit des yeux, et ne s'approche pas. À 13 mois, **regarder est une façon de jouer** : il observe les gestes, les sons, les jouets, et **il apprend en regardant avant de faire**. Le jeu avec d'autres enfants arrive plus tard : d'abord côte à côte, puis ensemble. Un temps d'observation est une étape normale, **surtout dans un groupe nouveau ou bruyant**.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : lui laisser son temps",
+        "etapes": [
+          "Rester près de lui : ta présence est sa base de sécurité.",
+          "Nommer ce qu'il voit : « tu regardes les enfants qui jouent avec les cubes ».",
+          "Jouer à côté : tu prends un jouet, il peut te rejoindre.",
+          "Ne pas le pousser : aucun « va jouer », aucun « dis bonjour ».",
+          "Partir quand il est prêt : il décide du moment de s'éloigner."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Se rapprocher doucement",
+        "etapes": [
+          "S'asseoir à proximité d'un autre enfant : sans les obliger à jouer ensemble.",
+          "Offrir deux jouets semblables : il joue à côté, pas avec.",
+          "Montrer un geste : empiler, rouler, sonner, qu'il imite plus tard.",
+          "Revenir à ce qu'il aime : un livre, une comptine, un doudou."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Choisir de petits groupes : 1 ou 2 enfants, un lieu connu.",
+        "Arriver tôt : le lieu est plus calme et il s'habitue.",
+        "Revenir régulièrement : le même lieu, la même heure.",
+        "Ne pas comparer : certains jouent d'emblée, d'autres observent longtemps.",
+        "Préparer le lieu en amont : lui montrer les jouets, les jeux, les adultes présents.",
+        "Remarquer ses petits pas : un regard plus long, un pas, un sourire à un autre enfant."
+      ],
+      "principe": "Regarder est déjà jouer : un enfant qui observe apprend, et il se lance quand il se sent assez en sécurité.",
+      "erreurs_a_eviter": [
+        "Le pousser vers les enfants : il se raidit et s'accroche davantage.",
+        "L'étiqueter « timide » devant lui : l'étiquette lui colle.",
+        "Le laisser seul dans un groupe : il perd sa base de sécurité.",
+        "T'inquiéter à voix haute : il sent ta tension."
+      ],
+      "consulter_si": "Consulter si : ton enfant ne regarde pas les autres, ne sourit pas, ne répond pas à son prénom, ne pointe pas, n'imite pas, ou a perdu une acquisition → pédiatre ou médecin traitant, qui peut orienter vers un dépistage.",
+      "source": null
+    }
+  ]
+}

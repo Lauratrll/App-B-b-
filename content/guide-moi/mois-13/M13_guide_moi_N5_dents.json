@@ -1,0 +1,57 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "dents",
+    "nom": "Dents & petits inconforts",
+    "sous_titre": "Poussée des grosses dents, nuits mâchonnées",
+    "icone": "🦷"
+  },
+  "protocoles": [
+    {
+      "categorie": "dents",
+      "situation": "Les molaires du bas / Il mâchonne et pleure la nuit",
+      "titre": "Du frais et du calme pour traverser la poussée",
+      "explication": "Il se réveille à 2h, il pleure, il enfonce son poing dans la bouche et il bave sur le drap. À 13 mois, les grosses dents du fond ou les canines peuvent travailler : elles sont plus larges ou plus pointues que les incisives, et **la gencive tendue fait mal**. La nuit, quand le jeu s'arrête, **la douleur se remarque davantage**. Il mâchonne tout ce qu'il trouve : c'est sa façon d'appuyer sur la gencive pour la soulager. La gêne dure souvent quelques jours autour de chaque dent, puis retombe.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : calmer la gencive",
+        "etapes": [
+          "Le prendre contre toi : le contact et la voix basse calment avant tout geste.",
+          "Frotter la gencive : avec un doigt propre ou un linge propre et humide, pression douce sur la zone gonflée.",
+          "Proposer du frais : un anneau de dentition en matière élastique, sorti du réfrigérateur, jamais du congélateur.",
+          "Essuyer la bave : visage et cou, en tamponnant, pour éviter les rougeurs.",
+          "Rester sobre la nuit : lumière faible, peu de mots, puis le recoucher comme pour un réveil ordinaire."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Réflexologie : apaiser la poussée dentaire",
+        "etapes": [],
+        "lien_reflexologie": {
+          "id": "dents",
+          "titre": "Poussées dentaires"
+        }
+      },
+      "pour_aller_plus_loin": [
+        "Garder 2 anneaux au frais : l'un se réchauffe pendant que l'autre sert.",
+        "Repérer la dent qui travaille : gencive gonflée, rouge ou blanchâtre, c'est là qu'il mordille.",
+        "Prévenir ceux qui le gardent : une nuit difficile se retrouve en journée, un rythme plus calme l'aide.",
+        "Demander conseil en pharmacie : si la douleur persiste, un professionnel dit ce qui convient et à quelle dose.",
+        "Garder le brossage du soir : doux et court, sur les dents déjà sorties."
+      ],
+      "principe": "Une poussée dentaire est une douleur de passage : elle se soulage par le frais, la pression douce et la présence, pas par un produit qu'il pourrait avaler.",
+      "erreurs_a_eviter": [
+        "Sortir l'anneau du congélateur : trop dur et trop froid, il agresse la gencive au lieu de la soulager.",
+        "Lui passer un collier autour du cou : le cordon peut l'étrangler, quel que soit l'usage promis.",
+        "Appliquer un produit dans sa bouche sans l'avis du pharmacien : un gel ou de l'alcool peut être avalé.",
+        "Lui donner un fruit ou un légume cru à mâcher : un morceau peut se bloquer dans la gorge.",
+        "Mettre une fièvre sur le compte des dents : une vraie infection passe alors inaperçue."
+      ],
+      "consulter_si": "Consulter si : la fièvre dure sans cause apparente, si une diarrhée persiste, s'il refuse de boire ou de manger depuis plus d'une journée, si une joue ou la gencive gonfle avec du pus, ou si les nuits restent très dures au-delà de quelques jours → pédiatre, médecin traitant ou dentiste, qui regardent la bouche.",
+      "source": "Source : frotter la gencive, anneau réfrigéré, produits à éviter (gels anesthésiants, colliers d'ambre), fièvre et diarrhée à ne pas mettre d'emblée sur les dents, sante.fr, « Poussée dentaire » (Service public d'information en santé)."
+    }
+  ]
+}

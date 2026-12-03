@@ -12,8 +12,7 @@
       "categorie": "sepa",
       "situation": "Les pleurs dès que je sors / Pas 2 minutes seul",
       "titre": "Le jeu de la voix qui répond",
-      "explication": "Tu sors de la pièce, et les pleurs démarrent avant que la porte soit franchie. Ce qui lui manque n'est pas ta présence, c'est le moyen de te faire exister pendant qu'il ne te voit pas. Or il vient d'acquérir quelque chose de très utile pour cela : il babille, il émet des syllabes répétées, et il attend une réponse. Sa voix et la tienne peuvent donc se répondre à travers un mur, et chaque échange lui donne une preuve que tu es toujours là, sans que tu aies besoin de revenir.",
-      "ancrage": "Ne plus pouvoir aller aux toilettes seule finit par peser plus lourd que les nuits. Ce que tu peux lui apprendre en ce moment, ce n'est pas à se passer de toi, c'est à te retrouver autrement que par les yeux.",
+      "explication": "Tu sors de la pièce, et les pleurs démarrent avant que la porte soit franchie. Ce qui lui manque n'est pas ta présence, c'est le moyen de te faire exister pendant qu'il ne te voit pas. Or il vient d'acquérir quelque chose de très utile pour cela : **il babille**, il émet des syllabes répétées, et il attend une réponse. **Sa voix et la tienne peuvent donc se répondre à travers un mur**, et chaque échange lui donne une preuve que tu es toujours là, sans que tu aies besoin de revenir.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -54,12 +53,11 @@
       "categorie": "sepa",
       "situation": "Le refus des grands-parents / Il hurle avec eux",
       "titre": "Les vingt premières minutes de la visite",
-      "explication": "Il les connaît, il les voit régulièrement, et il hurle dès qu'ils s'approchent. Ce qui se joue ici surprend souvent : à cet âge, ce n'est pas la connaissance d'un visage qui rassure, c'est sa fréquence récente. Une personne vue toutes les deux semaines peut redevenir partiellement étrangère entre deux visites. S'y ajoute une différence de rythme : un adulte qui n'a pas vu son petit-enfant depuis quinze jours arrive avec de l'élan, des bras tendus et une voix forte, exactement ce qui déclenche le repli.",
-      "ancrage": "Voir ses parents blessés par la réaction de son enfant met dans une position inconfortable des deux côtés. Personne n'est en cause, et ce qui se déroule dans les vingt premières minutes décide de tout le reste de la visite.",
+      "explication": "Il les connaît, il les voit régulièrement, et il hurle dès qu'ils s'approchent. Ce qui se joue ici surprend souvent : à cet âge, **ce n'est pas la connaissance d'un visage qui rassure, c'est sa fréquence récente**. Une personne vue toutes les deux semaines peut redevenir partiellement étrangère entre deux visites. S'y ajoute une différence de rythme : un adulte qui n'a pas vu son petit-enfant depuis quinze jours arrive avec de l'élan, des bras tendus et une voix forte, **exactement ce qui déclenche le repli**.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
-        "titre": "Action immédiate : les vingt premières minutes",
+        "titre": "Action immédiate : à l'arrivée",
         "etapes": [
           "Demander de ne pas tendre les bras en arrivant : ni tout de suite, ni après 10 minutes.",
           "Faire asseoir la personne au sol : à sa hauteur, de trois quarts plutôt qu'en face.",
@@ -98,8 +96,7 @@
       "categorie": "sepa",
       "situation": "La vérification nocturne / Il me voit, puis se rendort",
       "titre": "Travailler le jour pour alléger la nuit",
-      "explication": "Il se réveille, appelle, se rendort dès qu'il t'a vue ou entendue. Ce type de réveil n'est pas toujours de la faim ou de la douleur : c'est une vérification, et elle se produit dans le sommeil léger de fin de cycle, au moment où un bébé remonte brièvement à la surface. Ce qu'il vérifie la nuit est exactement ce qui l'inquiète le jour. C'est pour cela qu'une nuit travaillée seule change peu de choses, alors qu'une journée mieux entraînée allège souvent les nuits.",
-      "ancrage": "Travailler sur les journées quand on est réveillée toutes les nuits demande une énergie que l'on n'a pas toujours. Il ne s'agit pas d'en faire plus, mais de placer autrement quelques minutes déjà existantes.",
+      "explication": "Il se réveille, appelle, se rendort dès qu'il t'a vue ou entendue. Ce type de réveil n'est pas toujours de la faim ou de la douleur : **c'est une vérification**, et elle se produit dans le **sommeil léger de fin de cycle**, au moment où un bébé remonte brièvement à la surface. Ce qu'il vérifie la nuit est exactement ce qui l'inquiète le jour. C'est pour cela qu'une nuit travaillée seule change peu de choses, alors qu'une journée mieux entraînée allège souvent les nuits.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -117,7 +114,7 @@
         "couleur_texte": "#085041",
         "titre": "Un repère qui traverse la nuit",
         "etapes": [
-          "Choisir un geste précis du coucher : une main posée sur le torse, toujours au même endroit.",
+          "Choisir un geste précis du coucher : toujours le même, au même endroit, que tu referas la nuit.",
           "L'accompagner de la même phrase : celle que tu emploieras aussi la nuit.",
           "Le faire aussi avant la sieste : le repère se renforce deux fois par jour au lieu d'une.",
           "Terminer le rituel hors des bras : couché, éveillé, avec ta voix et ta main.",
@@ -130,7 +127,7 @@
         "Garder le même déroulé chez la personne qui le garde : deux façons de faire ralentissent l'apprentissage.",
         "Noter les nuits sur deux semaines : les progrès sont réels et peu visibles au jour le jour."
       ],
-      "principe": "Un symptôme nocturne renvoie souvent à une question posée dans la journée. On le traite donc à l'heure où l'enfant est disponible pour apprendre, pas à l'heure où il se manifeste.",
+      "principe": "Un symptôme nocturne renvoie souvent à une question posée dans la journée. On y répond donc à l'heure où l'enfant est disponible pour apprendre, pas à l'heure où il se manifeste.",
       "erreurs_a_eviter": [
         "Chercher une solution qui n'agit que sur la nuit : la cause reste entière et la nuit revient.",
         "Supprimer les séparations de la journée pour qu'il dorme mieux : il a alors encore moins de preuves que tu reviens.",
@@ -142,8 +139,7 @@
       "categorie": "sepa",
       "situation": "Le refus soudain de la garde / Il hurle chaque matin",
       "titre": "Chercher ce qui a changé sur place",
-      "explication": "Pendant des mois tout s'est bien passé, et depuis une semaine il hurle chaque matin. Un basculement aussi net a presque toujours une cause identifiable, et elle est rarement chez lui seul : une personne de référence partie ou absente, un changement de groupe ou de salle, un enfant nouveau, une maladie récente qui a coupé le rythme, ou une semaine de vacances qui a suffi à défaire l'habitude. Le pic de l'angoisse de séparation, à cet âge, amplifie tout le reste.",
-      "ancrage": "Un refus qui apparaît d'un coup fait immédiatement douter du lieu et de la décision de le confier. Avant d'en conclure quoi que ce soit, il y a une question simple à poser sur place : qu'est-ce qui a changé.",
+      "explication": "Pendant des mois tout s'est bien passé, et depuis une semaine il hurle chaque matin. Un basculement aussi net a presque toujours **une cause identifiable**, et elle est rarement chez lui seul : une personne de référence partie ou absente, un changement de groupe ou de salle, un enfant nouveau, une maladie récente qui a coupé le rythme, ou une semaine de vacances qui a suffi à défaire l'habitude. **Le pic de l'angoisse de séparation**, à cet âge, amplifie tout le reste.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",

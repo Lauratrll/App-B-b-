@@ -1,0 +1,189 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "langage",
+    "nom": "Langage & communication",
+    "sous_titre": "Mots disparus, jargon, gestes, cris",
+    "icone": "💬"
+  },
+  "protocoles": [
+    {
+      "categorie": "langage",
+      "situation": "Le mot qui a disparu / Il ne dit plus le mot d'avant",
+      "titre": "Un plateau, pas une perte",
+      "explication": "Il disait « ballon » la semaine dernière, et plus rien. Tu tends l'oreille, il pointe, il babille, mais le mot ne vient plus. À 13 mois, **toute son attention est prise par ce qu'il apprend avec son corps** : les premiers pas, l'équilibre, l'exploration. Le langage fait alors une pause, parfois de plusieurs semaines, **sans rien perdre de ce qui est compris** : il reconnaît toujours le mot, il ne le produit simplement plus. Ces plateaux sont fréquents, et la reprise est souvent rapide.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : garder la porte ouverte",
+        "etapes": [
+          "Continuer à nommer : le mot, dit une fois, au moment où il regarde l'objet.",
+          "Accueillir ses essais : répondre chaleureusement, comme à un vrai mot.",
+          "Ne pas réclamer le mot : « dis ballon ! » le crispe et le bloque.",
+          "Vérifier la compréhension : « où est le ballon ? », s'il le regarde ou le montre, tout est là.",
+          "Offrir 10 minutes à deux : jeu au sol, face à face, sans écran."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Jouer avec les sons sans enjeu",
+        "etapes": [
+          "Faire parler les animaux : « ouaf », « miaou », en riant, les sons s'imitent plus facilement que les mots.",
+          "Souffler des bulles ensemble : la bouche s'exerce sans consigne.",
+          "Chanter une comptine à gestes : la mélodie porte les mots avant lui.",
+          "Rire de ses essais : un son maladroit mérite la même fête qu'un mot."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Noter ce qu'il comprend : 5 consignes comprises sans geste d'aide montrent que le langage avance.",
+        "Lire le même livre chaque jour : le mot revient dans un contexte qu'il connaît.",
+        "Éteindre les écrans, même en fond : ils couvrent la voix dont il a besoin.",
+        "Prévoir un mot au prochain suivi : une phrase au médecin suffit à poser la question.",
+        "Laisser le temps à l'autre acquisition : quand les pas sont stables, le langage repart souvent."
+      ],
+      "principe": "Un enfant ne fait pas avancer toutes ses acquisitions en même temps : quand une grande conquête prend la place, une autre se met en pause, puis repart.",
+      "erreurs_a_eviter": [
+        "Lui faire redire le mot à la demande : la pression bloque encore plus.",
+        "S'inquiéter à voix haute devant lui : il sent l'inquiétude et se tait davantage.",
+        "Attendre sans lui parler : la pause se prolonge quand le bain de langage s'arrête.",
+        "Le comparer à un autre enfant du même âge : l'écart est large, et il n'explique rien de la suite."
+      ],
+      "consulter_si": "Consulter si : ton enfant perd plusieurs mots ou d'autres acquisitions (regard, gestes, babillage), ne réagit plus à son prénom, ne comprend plus des consignes simples, ou si le silence complet dure au-delà de quelques semaines → pédiatre ou médecin traitant, qui pourront orienter vers un contrôle de l'audition ou un orthophoniste.",
+      "source": "Source : à 12-18 mois, la compréhension précède la production, les repères de langage et les signes qui font consulter, sante.fr, « Progrès du langage de 1 à 3 ans » (mpedia, AFPA)."
+    },
+    {
+      "categorie": "langage",
+      "situation": "Le jargon / Il fait des phrases sans vrais mots",
+      "titre": "Répondre à ce qu'il raconte",
+      "explication": "Il te raconte quelque chose pendant 1 minute, avec des intonations, des pauses et un regard qui demande « tu vois ? », et tu ne comprends pas un mot. À 13 mois, **le jargon est le brouillon de la phrase** : il a saisi la mélodie, les silences et les questions, et il les utilise avant d'avoir les mots. Les pédiatres parlent d'un « langage crypté » qui lui sert à raconter, refuser ou questionner. **Il attend ta réponse**, pas ta traduction.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : répondre à ce qu'il raconte",
+        "etapes": [
+          "Se tourner vers lui : visage ouvert, regard posé, comme dans une vraie conversation.",
+          "Répondre sur le même ton : « ah oui ? et après ? », avec tes propres intonations.",
+          "Deviner à voix haute : « tu me montres le chat ? », sans exiger qu'il confirme.",
+          "Redire le mot deviné : s'il dit « ba », « oui, le ballon ».",
+          "Montrer que tu écoutes : tu n'as pas à tout comprendre pour que l'échange compte."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Un dialogue sans mots",
+        "etapes": [
+          "Imiter sa mélodie : même rythme, mêmes montées de voix, en riant.",
+          "Laisser des silences : il attend son tour pour reprendre.",
+          "Alterner toi, lui, toi, lui : un ping-pong de sons, de plus en plus long.",
+          "Terminer par un mot net : un seul, le dernier, que tu lui offres."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Nommer le quotidien : donner les vrais mots pendant le bain, le repas, l'habillage.",
+        "Reformuler sans corriger : redonner le mot juste, sans le faire répéter.",
+        "Lire des imagiers en pointant : le mot et l'image arrivent ensemble.",
+        "Se mettre à sa hauteur quand il parle : il voit ta bouche et ton regard."
+      ],
+      "principe": "Une phrase se construit avant ses mots : avec le jargon, l'enfant répète la forme de l'échange avec toi, et c'est cette forme qui portera les mots.",
+      "erreurs_a_eviter": [
+        "Lui faire répéter pour comprendre : il se crispe et perd le plaisir de raconter.",
+        "Le corriger à chaque son : il apprend qu'il vaut mieux se taire.",
+        "Continuer ce que tu fais en l'écoutant d'une oreille : l'échange s'éteint.",
+        "Parler à sa place : il n'a plus de raison de chercher ses mots."
+      ],
+      "consulter_si": "Consulter si : ton enfant ne babille pas, ne réagit pas à son prénom ni aux bruits, ne pointe pas, ou si tu as du mal à le comprendre sans que cela s'améliore au fil des mois → pédiatre ou médecin traitant, qui pourront orienter vers un contrôle de l'audition ou un orthophoniste.",
+      "source": "Source : « langage crypté » improprement appelé jargon à 9-12 mois, sante.fr, « Le développement psychomoteur des enfants de 9 - 12 mois » (mpedia, AFPA) ; reformuler plutôt que faire répéter, sante.fr, « Progrès du langage de 1 à 3 ans » (mpedia, AFPA)."
+    },
+    {
+      "categorie": "langage",
+      "situation": "Les gestes qui tardent / Il ne fait pas au revoir",
+      "titre": "Montrer le geste jusqu'à l'envie de l'imiter",
+      "explication": "On lui dit au revoir de la main, il regarde ta main. À 13 mois, **les gestes sociaux s'apprennent par imitation répétée** : il a besoin de voir le geste souvent, d'avoir envie de le refaire, et que ses mains suivent. Certains enfants le font tôt, d'autres bien après le premier anniversaire, et cet écart est **sans lien avec l'intelligence ou l'affection**. Ce que l'on regarde plutôt, c'est qu'il te regarde, te montre ce qu'il veut et réagit quand tu l'appelles.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : le montrer, le jouer",
+        "etapes": [
+          "Faire le geste devant lui : au revoir, bravo, bisou, avec le mot et le sourire.",
+          "Guider ses mains une fois : doucement, en le regardant, puis le laisser seul.",
+          "Applaudir ses essais : même maladroits, pour qu'il recommence.",
+          "Choisir 3 gestes : bravo, au revoir, bisou, faits pareil par tous les adultes.",
+          "Rejouer à chaque occasion : à chaque départ, à chaque fin de jeu."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Des gestes qui ressemblent à un jeu",
+        "etapes": [
+          "Jouer avec une peluche : sa main bouge, il regarde un autre personnage.",
+          "Chanter une comptine à gestes : taper des mains, faire coucou, toujours dans le même ordre.",
+          "Applaudir ensemble : tes mains sur les siennes, en rythme, 1 minute.",
+          "Rire quand il imite : même un début de mouvement mérite la fête."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Se mettre d'accord avec le lieu de garde : mêmes gestes, mêmes mots aux départs.",
+        "Observer les autres signes : il regarde, montre, tend les bras, imite un son.",
+        "Repérer ses gestes à lui : ce qu'il fait déjà pour dire « encore » ou « non » compte aussi.",
+        "Faire les gestes aux moments forts : l'arrivée, le départ, le repas, le coucher."
+      ],
+      "principe": "Un geste ne s'enseigne pas, il se montre jusqu'à ce que l'enfant ait envie de faire comme toi.",
+      "erreurs_a_eviter": [
+        "Lui prendre la main de force pour dire au revoir : il retient la contrainte, pas le geste.",
+        "Lui demander le geste devant les autres : l'attention le fige.",
+        "Le comparer à un autre enfant : l'écart est large à cet âge, et il pèse sur lui.",
+        "Abandonner le geste faute de réponse : il ne l'a pas encore vu assez."
+      ],
+      "consulter_si": "Consulter si : ton enfant ne te regarde pas quand tu lui parles, ne tourne pas la tête à son prénom, ne pointe pas, n'imite aucun geste ni aucun son, ou perd des acquisitions → pédiatre ou médecin traitant, qui regardent l'ensemble de son développement.",
+      "source": "Source : repères du développement social à 12 mois, sante.fr, « Les étapes du développement de bébé »."
+    },
+    {
+      "categorie": "langage",
+      "situation": "Le cri qui obtient tout / Il hurle et j'ai cédé",
+      "titre": "Offrir au geste ce que le cri obtenait",
+      "explication": "Il a hurlé devant l'étagère, tu lui as donné le biscuit pour avoir la paix, et il s'est arrêté net. À 13 mois, **il ne calcule pas : il retient ce qui fonctionne**, et il recommence plus fort quand cela ne marche plus. Ce n'est ni un défaut de ta part ni un projet de sa part : tu as cédé, comme n'importe quel parent fatigué. **Ce qui peut changer, c'est ce que le cri obtient** : tant que le geste ou le son marche mieux, il abandonne le volume.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : au prochain cri",
+        "etapes": [
+          "Venir près de lui : tu te déplaces, sans répondre au volume.",
+          "Nommer et montrer : « tu veux le biscuit », en pointant l'étagère.",
+          "Répondre au moindre essai : un geste, un son, un regard vers l'objet.",
+          "Tenir le non : « pas maintenant », calme, sans hausser le ton.",
+          "Rester à côté : sans céder, sans disparaître."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Redescendre après le cri",
+        "etapes": [
+          "S'asseoir à sa hauteur : sans le reprendre dans les bras s'il s'écarte.",
+          "Respirer lentement, tout près : il cale son rythme sur le tien.",
+          "Proposer de l'eau : boire ralentit le souffle.",
+          "Reprendre un jeu calme : un empilage, un livre, pour refermer la scène."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Offrir des choix : deux objets, il montre l'un des deux.",
+        "Mettre à sa portée ce qu'il peut prendre seul : moins de demandes, moins de cris.",
+        "Repérer les creux : le cri monte quand il a faim, sommeil ou trop attendu.",
+        "Se mettre d'accord entre adultes : une même réponse chez les grands-parents aussi."
+      ],
+      "principe": "Un cri se calme quand il n'est plus le chemin le plus court : la demande doit marcher mieux par le geste que par le volume.",
+      "erreurs_a_eviter": [
+        "Céder en soupirant pour que cela cesse : il retient que le volume paie.",
+        "Punir le cri : il perd son seul moyen de dire, et la frustration monte.",
+        "Ignorer toute demande jusqu'au silence : la demande légitime reste sans réponse, et le cri dure.",
+        "Te reprocher d'avoir cédé : une fois n'installe rien, ce qui compte est la suite."
+      ],
+      "consulter_si": "Consulter si : ton enfant crie en continu sans aucun autre moyen de se faire comprendre (ni pointage, ni sons, ni gestes), ne réagit pas à son prénom, ou se fait mal pendant les cris → pédiatre ou médecin traitant.",
+      "source": null
+    }
+  ]
+}

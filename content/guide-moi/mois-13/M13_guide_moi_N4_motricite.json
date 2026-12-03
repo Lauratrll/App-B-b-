@@ -1,0 +1,232 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "motricite",
+    "nom": "Motricité & exploration",
+    "sous_titre": "Chutes, marche, route, placards, chocs",
+    "icone": "🤸"
+  },
+  "protocoles": [
+    {
+      "categorie": "motricite",
+      "situation": "Les chutes du marcheur / Il marche et tombe sans arrêt",
+      "titre": "L'équilibre se fabrique en tombant sans danger",
+      "explication": "Il fait cinq pas, il s'assoit lourdement, il se relève, il repart. À 13 mois, **la marche est hésitante et mal assurée** : jambes écartées, bras en l'air, centre de gravité haut. Chaque pas est un rattrapage d'équilibre, et **chaque chute règle un peu mieux le pas suivant**. Les muscles des cuisses, des fesses et du tronc se renforcent surtout à force de se baisser, se relever et changer de direction. La démarche met souvent plusieurs mois à se stabiliser.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : laisser faire, sécuriser",
+        "etapes": [
+          "Dégager le sol : tapis glissants, fils, jouets qui roulent, hors de son parcours.",
+          "Rester à un pas : prête à parer, sans le tenir ni le devancer.",
+          "Laisser tomber, laisser se relever : l'observer 3 secondes avant d'aider.",
+          "Garder les pieds nus : la plante lit le sol et règle l'équilibre.",
+          "Protéger les angles : mousse sur les coins de table à hauteur de tête."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Des jeux qui renforcent l'équilibre",
+        "etapes": [
+          "S'accroupir et se relever : ramasser un jouet, le déposer dans un panier.",
+          "Marcher en portant un objet : une peluche, un petit sac, les bras occupés stabilisent.",
+          "Passer d'un coussin à l'autre : un sol un peu mou, qui oblige à ajuster.",
+          "Descendre une petite pente douce : un coussin incliné, tu restes à côté."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Alterner les sols : herbe, sable, tapis, parquet, chaque surface lui apprend quelque chose.",
+        "Marcher dehors chaque jour : plus il pratique, plus la démarche s'affine.",
+        "Choisir des chaussures souples en extérieur : le pied reste libre à l'intérieur.",
+        "Poser une barrière aux escaliers : haut et bas, avant qu'il y ait besoin."
+      ],
+      "principe": "L'équilibre ne s'enseigne pas, il se fabrique en tombant sans danger : un sol libre lui apprend plus qu'une main tendue.",
+      "erreurs_a_eviter": [
+        "Le tenir par les mains au-dessus de sa tête : il suit ton rythme au lieu de trouver le sien.",
+        "Lui mettre des chaussures rigides pour qu'il tombe moins : le pied perd l'information du sol.",
+        "Utiliser un trotteur : il va plus vite que ses réflexes, et les pédiatres le déconseillent.",
+        "Courir à chaque chute : il apprend à craindre le sol plutôt qu'à s'ajuster."
+      ],
+      "consulter_si": "Consulter si : ton enfant tombe toujours du même côté, boite, traîne une jambe, marche toujours sur la pointe d'un seul pied, ne se rattrape pas avec les mains, ou perd une acquisition motrice → pédiatre ou médecin traitant, qui pourront orienter vers un kinésithérapeute ou un psychomotricien.",
+      "source": "Source : trotteur déconseillé, sante.fr, « Trotteurs bébé : une mauvaise idée pour apprendre à marcher » (mpedia, AFPA)."
+    },
+    {
+      "categorie": "motricite",
+      "situation": "La marche qui tarde / Il se déplace encore à 4 pattes",
+      "titre": "Regarder la progression, pas la date",
+      "explication": "Les enfants de ton entourage marchent, le tien file à quatre pattes. À 13 mois, **une majorité d'enfants marche entre 12 et 15 mois**, et **attendre 18 mois n'est pas rare ni inquiétant**. Certains passent par le quatre pattes, d'autres glissent sur les fesses, d'autres restent longtemps debout aux meubles avant de lâcher. Ce qui compte n'est pas la date mais la progression : appuis plus longs, pas latéraux le long du canapé, envie d'aller plus loin.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : lui laisser temps et place",
+        "etapes": [
+          "Observer les progrès : debout quelques secondes, pas de côté, une main qui lâche.",
+          "Poser au sol de quoi s'appuyer : meuble bas stable, canapé, coussin ferme.",
+          "Placer l'objet envié plus loin : le désir fait plus avancer qu'un encouragement.",
+          "Garder les pieds nus : la plante sent le sol et s'ajuste.",
+          "Fêter le quatre pattes : il renforce les bras, les épaules et la coordination."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Des jeux pour se lever",
+        "etapes": [
+          "S'asseoir en face de lui : un jouet entre vous, à lui de venir le chercher.",
+          "Le suivre à quatre pattes : tu te déplaces comme lui, il rit et accélère.",
+          "Poser un jouet sur un meuble bas : il se hisse pour l'attraper.",
+          "Tendre les mains à sa hauteur : il s'y accroche s'il veut, sans que tu le tires."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Comparer à lui-même : ce qu'il faisait il y a 1 mois, et ce qu'il fait aujourd'hui.",
+        "Limiter les temps d'appareils : transat, parc, siège rehausseur, le sol reste son terrain.",
+        "Noter ses progrès dans le carnet de santé : utile au prochain suivi.",
+        "Poser la question au suivi : le médecin regarde les appuis, la symétrie et la progression."
+      ],
+      "principe": "Une date de marche ne prédit rien : ce qui se regarde, c'est que les appuis, l'équilibre et l'envie progressent d'un mois à l'autre.",
+      "erreurs_a_eviter": [
+        "Le mettre debout et le faire marcher : il n'a pas encore les appuis, et il suit ton rythme.",
+        "Utiliser un trotteur pour accélérer : il n'avance pas la marche et les pédiatres le déconseillent.",
+        "Le comparer à un cousin chaque semaine : l'écart normal dépasse plusieurs mois.",
+        "Se rassurer en n'en parlant à personne : le suivi médical existe pour répondre à ce doute."
+      ],
+      "consulter_si": "Consulter si : ton enfant ne se met pas debout en s'appuyant, n'utilise qu'un côté du corps, a une raideur ou une mollesse inhabituelle, a perdu une acquisition, ou ne marche toujours pas seul à 18 mois → pédiatre ou médecin traitant, qui orientera si besoin vers un kinésithérapeute ou un psychomotricien.",
+      "source": "Source : majorité des enfants qui marchent entre 12 et 15 mois, attendre 18 mois fréquent et non inquiétant, sante.fr, « La marche, un apprentissage qui commence dès la naissance » (mpedia, AFPA)."
+    },
+    {
+      "categorie": "motricite",
+      "situation": "La course vers la route / Il part et ne s'arrête pas",
+      "titre": "À cet âge, c'est ta main qui l'arrête",
+      "explication": "Vous sortez de l'immeuble, il lâche ta main et file vers le trottoir, droit vers la rue. Tu cries son prénom, il rit et accélère. À 13 mois, **il n'a aucune notion du danger de la route** et il ne sait pas s'arrêter sur demande : se retenir demande une maturité qu'il n'a pas. Courir vers l'ouvert est le plaisir de la marche, et **ton cri devient un jeu de poursuite**. Pour l'instant, la sécurité repose sur l'adulte, pas sur sa compréhension.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : le rattraper, poser la règle du corps",
+        "etapes": [
+          "Courir sans crier : le rattraper vite, en silence, car ton cri est un jeu.",
+          "Le saisir fermement : une main sur son bras, accroupie à sa hauteur.",
+          "Dire la règle en 3 mots : « la route, main », puis lui prendre la main.",
+          "Garder la main près de la route : une main pour la chaussée, sans exception.",
+          "Lui offrir un autre élan : « on court jusqu'au banc », là où c'est sûr."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Une règle qui passe par le corps",
+        "etapes": [
+          "Prendre la main avant le seuil : toujours au même endroit, toujours le même geste.",
+          "Jouer à « stop » dans un parc clos : tu dis stop, vous vous arrêtez ensemble, tu le fêtes.",
+          "Tenir la poussette ensemble : sa main sur la barre, vous avancez de concert.",
+          "Marcher 3 pas, s'arrêter, repartir : un jeu qui entraîne le freinage."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Utiliser la poussette ou le porte-bébé près des routes : jusqu'à ce que l'arrêt sur demande soit acquis.",
+        "Courir dans des lieux clos : parc clôturé, jardin, aire de jeux fermée.",
+        "Marcher côté route : l'adulte entre l'enfant et la chaussée.",
+        "Prévoir 5 minutes de plus : un départ pressé fait lâcher la main."
+      ],
+      "principe": "À cet âge, la sécurité routière est une affaire d'adulte : il ne sait pas s'arrêter, donc la main, la poussette ou le lieu clos le font à sa place.",
+      "erreurs_a_eviter": [
+        "Crier son prénom de loin : il l'entend comme un jeu et accélère.",
+        "Compter sur son arrêt à la parole : le freinage n'est pas encore mûr.",
+        "Lui lâcher la main près de la chaussée parce qu'il marche bien : un pas suffit pour tout changer.",
+        "Le gronder fort après coup : il retient ta frayeur, pas la règle."
+      ],
+      "consulter_si": "Consulter si : ton enfant te regarde rarement quand tu l'appelles, ne pointe pas, n'imite pas, ou si tu as d'autres inquiétudes sur son développement → pédiatre ou médecin traitant.",
+      "source": null
+    },
+    {
+      "categorie": "motricite",
+      "situation": "Les placards ouverts / Il ouvre tout, quoi interdire ?",
+      "titre": "Un placard à lui, le reste verrouillé",
+      "explication": "Il ouvre le tiroir des casseroles avec un plaisir immense, puis la porte du dessous, puis celle des produits ménagers. À 13 mois, **ouvrir, vider, remplir est son laboratoire** : il découvre que les portes cachent quelque chose, que les objets entrent et sortent, que le bruit change. Il ne sait pas ce qui est dangereux, et **un « non » répété ne l'arrête pas** : l'envie de vérifier est plus forte que le souvenir de l'interdit. La solution tient dans l'espace, pas dans les interdits.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : un placard à lui, le reste fermé",
+        "etapes": [
+          "Choisir un placard bas : casseroles en plastique, couvercles, boîtes, torchons.",
+          "Placer les produits en hauteur ou sous clé : produits ménagers, médicaments, cosmétiques, sacs plastiques.",
+          "Verrouiller les autres portes : loquets ou bloque-portes, à poser sans tarder.",
+          "Garder chaque produit dans son flacon d'origine : pas dans une bouteille d'eau ou de soda.",
+          "Lui montrer le sien : « celui-là est à toi », en l'y amenant."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Ouvrir sans danger",
+        "etapes": [
+          "Proposer un panier à vider : boîtes avec couvercles, tissus à sortir.",
+          "Jouer à cacher et retrouver : un jouet sous un torchon, sous un couvercle.",
+          "Ranger ensemble : il remet les casseroles dans son placard.",
+          "Changer le contenu de temps en temps : la nouveauté relance son intérêt."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Fixer les meubles au mur : commode, bibliothèque et téléviseur basculent sous un enfant suspendu.",
+        "Se mettre à genoux et regarder la pièce : ce que tu vois à sa hauteur est ce qu'il atteint.",
+        "Vérifier les plantes : certaines sont toxiques, un professionnel conseille avant l'achat.",
+        "Prévenir les autres lieux : grands-parents, nounou, mêmes précautions chez eux."
+      ],
+      "principe": "On n'interdit pas à un enfant d'explorer, on rend l'exploration sûre : ce qu'il peut atteindre ne doit pas pouvoir lui faire du mal.",
+      "erreurs_a_eviter": [
+        "Répéter « non » à chaque placard : il l'entend comme un jeu et recommence.",
+        "Compter sur la mémoire de l'interdit : seul un loquet protège vraiment à cet âge.",
+        "Transvaser un produit dans une bouteille d'eau : il peut le boire sans se méfier.",
+        "Faire vomir ou donner à boire après une ingestion : le produit remonte et brûle une seconde fois."
+      ],
+      "consulter_si": "Consulter si : il a avalé un produit ménager, un médicament ou une plante, même en petite quantité et sans symptôme → appeler immédiatement un centre antipoison ou le 15, ne pas le faire vomir ni boire, garder l'emballage sous la main ; s'il tousse, vomit, a du mal à respirer ou devient somnolent, appeler le 15 ou le 112.",
+      "source": "Source : produits rangés en hauteur ou sous clé, meubles fixés, sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours) ; conduite en cas d'ingestion (15 ou centre antipoison, ni boisson ni vomissement), inc-conso.fr, « Comment protéger mon enfant des intoxications accidentelles à la maison ? » (avec la Direction générale de la Santé)."
+    },
+    {
+      "categorie": "motricite",
+      "situation": "Les chocs à répétition / Il fonce et se cogne partout",
+      "titre": "Réduire le danger du choc, pas l'élan",
+      "explication": "Un coin de table, un montant de porte, la bordure du tapis : il a déjà trois bosses cette semaine et il repart. À 13 mois, **sa vitesse dépasse son contrôle** : il court avant de savoir freiner, tourner ou évaluer la largeur d'un passage. Il regarde devant lui, pas ses pieds, et **il ne mesure pas encore l'espace de son propre corps**. La plupart des bosses sont sans gravité ; ce qui change le nombre de chocs, c'est ce qui se trouve sur son trajet.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : alléger le parcours",
+        "etapes": [
+          "Réduire l'espace de jeu : une pièce dégagée, les meubles repoussés sur les bords.",
+          "Protéger les angles : coins mousse sur les tables et meubles à hauteur de tête.",
+          "Retirer ce qui glisse ou roule : petit tapis, jouets à roulettes, chaussettes lisses.",
+          "Se placer sur son trajet : la parade vaut mieux qu'un « attention ! » crié.",
+          "Consoler puis laisser repartir : une bosse nommée, un câlin, le jeu reprend."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Apprendre à freiner et tourner",
+        "etapes": [
+          "Jouer à « stop » et « go » : marcher, s'arrêter, repartir au signal.",
+          "Faire un slalom lent autour de coussins : le corps apprend à tourner.",
+          "Danser sur une musique lente : ralentir devient un plaisir.",
+          "Courir dehors sur l'herbe : il peut aller vite sans obstacle."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Garder les chaussettes antidérapantes ou les pieds nus : les chaussettes lisses glissent.",
+        "Laisser du sol libre au centre : les meubles en périphérie.",
+        "Sortir chaque jour : un grand espace dégagé réduit les chocs.",
+        "Surveiller les 48 heures après un choc à la tête : voir la rubrique à consulter."
+      ],
+      "principe": "Un enfant qui court va se cogner : on réduit le danger du choc plutôt que l'élan qui le produit.",
+      "erreurs_a_eviter": [
+        "Freiner son élan : il perd le plaisir d'avancer, et le besoin de courir reste.",
+        "Le suivre en criant « attention ! » : le cri le surprend et le déséquilibre.",
+        "Le mettre au parc pour éviter les bosses : l'équilibre se construit en bougeant.",
+        "Banaliser un choc à la tête : la surveillance des 48 heures est nécessaire."
+      ],
+      "consulter_si": "Consulter si : après un choc à la tête, il vomit à répétition, est anormalement somnolent, pleure sans pouvoir être consolé, se comporte de façon inhabituelle, saigne ou a une convulsion → appeler le 15 ; consulter aussi si les bleus se répètent à des endroits inhabituels (dos, ventre, oreilles, cou) → pédiatre ou médecin traitant.",
+      "source": "Source : conduite après un choc à la tête (surveillance 48 heures, signes qui font consulter), ARS Normandie, « Mon enfant s'est cogné la tête ? » (d'après le carnet de santé, Direction générale de la santé, août 2024) ; sante.fr, « Éviter les accidents domestiques des enfants » (Santé publique France, 1000 premiers jours)."
+    }
+  ]
+}

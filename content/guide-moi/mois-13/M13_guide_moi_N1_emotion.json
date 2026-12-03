@@ -1,0 +1,187 @@
+{
+  "mois": 13,
+  "tranche_age": "13 mois",
+  "categorie": {
+    "id": "emotion",
+    "nom": "Colère & émotions",
+    "sous_titre": "Le non, crises pour un rien, magasin, coups",
+    "icone": "🌋"
+  },
+  "protocoles": [
+    {
+      "categorie": "emotion",
+      "situation": "Le non qui arrive / Il dit non même à ce qu'il aime",
+      "titre": "Entendre le non comme un progrès",
+      "explication": "Tu lui proposes son biscuit préféré, il secoue la tête en disant « non », puis il le prend. À 13 mois, le « non » apparaît, et **ce n'est pas un refus de la chose : c'est la découverte qu'il peut dire non**. Il vient de comprendre qu'il est une personne distincte de toi, avec une volonté, et il l'essaie sur tout, y compris sur ce qu'il aime. **Le plaisir est dans le mot**, pas dans l'objet de la demande, et le non précède souvent le oui de quelques secondes.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : entendre le non, garder le cap",
+        "etapes": [
+          "Sourire d'abord : ce non est un progrès, le premier d'une longue série.",
+          "Reproposer sans insister : poser l'objet à portée et attendre quelques secondes.",
+          "Donner un choix : « le rouge ou le bleu ? », il dit non à l'un, oui à l'autre.",
+          "Tenir ce qui ne se négocie pas : sécurité, siège auto, repas, sans longue discussion.",
+          "Annoncer plutôt que demander : « voilà ton manteau » au lieu de « tu veux ? »."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Jouer au non pour de rire",
+        "etapes": [
+          "Faire dire non à une peluche : elle refuse le biscuit, puis le mange.",
+          "Hocher la tête ensemble : oui, non, oui, non, en riant.",
+          "Accueillir ses non avec un grand sourire : le mot devient un jeu partagé."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Réduire les questions fermées : une annonce ou un choix appelle moins de non.",
+        "Lui laisser des décisions minuscules : le gobelet, la cuillère, le livre du soir.",
+        "Prévenir l'entourage : un non n'est pas une impolitesse.",
+        "Remarquer ses oui : il en dit autant, on les entend moins."
+      ],
+      "principe": "Le premier non n'est pas un refus de l'autre, c'est la preuve qu'il existe : l'accueillir sans s'y opposer le fait grandir.",
+      "erreurs_a_eviter": [
+        "Le prendre au premier degré : tu renonces à ce qui lui faisait plaisir.",
+        "Le gronder pour son non : il retient que dire non est dangereux et le dira plus fort.",
+        "Insister à chaque non : un bras de fer s'installe pour des broutilles.",
+        "Poser une question sur ce qui ne se négocie pas : « tu veux ton manteau ? » provoque le refus de ce qui doit se faire."
+      ],
+      "consulter_si": "Consulter si : ton enfant s'oppose à tout avec des crises très intenses plusieurs fois par jour, ne se calme dans aucun contexte, ou si tu es à bout au point de craindre de perdre ton calme → pédiatre, médecin traitant ou PMI, ou Allo Parents Bébé au 0 800 00 34 56.",
+      "source": null
+    },
+    {
+      "categorie": "emotion",
+      "situation": "La crise pour un rien / Il hurle pour une porte fermée",
+      "titre": "Prévoir le repère, nommer le changement",
+      "explication": "La porte de la salle de bains s'est fermée, il s'est effondré en hurlant, comme si le monde finissait. À 13 mois, **il a des rituels et des attentes très précises** : la porte ouverte, la lumière allumée, la cuillère rouge. Quand le monde ne ressemble pas à ce qu'il a enregistré, **il n'a pas encore le moyen de s'adapter** : la déception est totale. Ce n'est pas le détail qui le fait pleurer, c'est l'ordre qui vient d'être bousculé.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : rétablir, nommer, accueillir",
+        "etapes": [
+          "Rétablir si c'est simple : rouvrir la porte, rallumer, remettre le même verre.",
+          "Nommer ce qui a changé : « la porte s'est fermée, tu voulais qu'elle reste ouverte ».",
+          "Accueillir la déception : à sa hauteur, sans l'interrompre.",
+          "Tenir ce qui ne peut pas changer : le dire une fois, et rester près de lui.",
+          "Annoncer le prochain changement : « je ferme la porte, tu me regardes »."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Retrouver un repère",
+        "etapes": [
+          "Reprendre un rituel connu : même comptine, même doudou, même place.",
+          "Lui laisser refaire le geste : c'est lui qui ferme la porte ou éteint la lumière.",
+          "Respirer ensemble, tout près : trois grandes respirations, il cale son souffle sur le tien.",
+          "Proposer à boire dans son verre habituel : le repère et l'apaisement ensemble."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Rendre la journée prévisible : mêmes gestes, même ordre pour le bain, le repas, le coucher.",
+        "Annoncer les changements 1 minute avant : « dans un instant, on éteint ».",
+        "Garder ses objets repères : le même gobelet, la même place à table.",
+        "Prévenir ceux qui le gardent : un rituel respecté évite beaucoup de crises."
+      ],
+      "principe": "À cet âge, un enfant se repère par des habitudes : une prévisibilité douce vaut mieux que mille explications après la crise.",
+      "erreurs_a_eviter": [
+        "Dire que ce n'est rien : il apprend que son émotion ne compte pas.",
+        "Changer les rituels sans prévenir : le monde devient imprévisible et les crises se multiplient.",
+        "Expliquer longuement pendant la crise : il n'entend plus les mots.",
+        "Rendre chaque rituel rigide : tout se transforme en condition."
+      ],
+      "consulter_si": "Consulter si : ces crises surviennent plusieurs fois par jour pour des changements minimes, durent plus de 20 à 30 minutes, ne cèdent à aucun apaisement, ou s'accompagnent d'une perte de contact visuel ou de langage → pédiatre ou médecin traitant.",
+      "source": null
+    },
+    {
+      "categorie": "emotion",
+      "situation": "Le sol du magasin / Il se roule par terre en public",
+      "titre": "Rester avec lui, pas avec les regards",
+      "explication": "Au rayon des yaourts, il s'est jeté au sol, les poings serrés, et tout le monde regarde. À 13 mois, **la crise est la même qu'à la maison, mais avec un public** : un grand espace, du bruit, des lumières, des envies partout, puis un « non » devant la caisse. Il ne cherche ni à te défier ni à t'humilier : **il est débordé**, et ta gêne devant les regards s'ajoute à sa tension. Ce qui l'aide, c'est que tu restes disponible pour lui plutôt que pour les autres.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : rester avec lui",
+        "etapes": [
+          "S'accroupir près de lui : le monde se réduit à vous deux.",
+          "Sécuriser autour : caddie bloqué, rien de cassable à portée.",
+          "Dire une phrase : « je suis là », et rien de plus.",
+          "Laisser les regards : un regard pèse moins qu'un enfant seul avec sa crise.",
+          "Sortir si la crise dure : un coin calme ou dehors, il redescend plus vite."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Redescendre ensemble dehors",
+        "etapes": [
+          "Le porter vers la sortie : lentement, le visage contre ton épaule s'il l'accepte.",
+          "Respirer ensemble à l'air libre : 3 grandes respirations, bouche entrouverte.",
+          "Lui proposer de l'eau : boire ralentit le souffle.",
+          "Reprendre les courses ensuite : seulement quand il a retrouvé le calme."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Faire les courses après la sieste et le repas : la fatigue précède la plupart des crises.",
+        "Réduire la durée : liste courte, livraison ou retrait en magasin.",
+        "Lui donner un rôle : tenir la liste, poser un produit dans le caddie.",
+        "Éviter la file de caisse : choisir une caisse sans bonbons, ou y aller à deux."
+      ],
+      "principe": "Une crise en public se traite comme à la maison : l'enfant a besoin d'un adulte disponible, pas d'un adulte occupé à gérer le regard des autres.",
+      "erreurs_a_eviter": [
+        "Céder pour que cela cesse : il retient que le lieu public rapporte.",
+        "Le gronder fort pour sauver les apparences : sa détresse double.",
+        "Le relever de force : il se raidit davantage et la scène se prolonge.",
+        "Te justifier auprès des passants : ton attention quitte l'enfant au moment où il en a besoin."
+      ],
+      "consulter_si": "Consulter si : ses crises s'accompagnent de gestes dangereux (se cogner la tête volontairement, retenir son souffle jusqu'à devenir bleu), ou surviennent aussi sans raison apparente → pédiatre ou médecin traitant ; en cas de perte de connaissance, appeler le 15.",
+      "source": null
+    },
+    {
+      "categorie": "emotion",
+      "situation": "Les coups de la frustration / Il tape si je dis non",
+      "titre": "Une issue pour la colère, qui ne blesse personne",
+      "explication": "Tu viens de dire non au téléphone, sa main part et te frappe le bras, sans te regarder. À 13 mois, **la frustration monte plus vite que sa capacité à la retenir** : le geste est un débordement, pas une décision. Frapper est la décharge la plus rapide de l'énergie qui monte dans tout son corps, et **il n'a pas d'autre outil** : ni les mots, ni la respiration, ni la pause. Il ne mesure pas la douleur de l'autre, car l'empathie viendra bien plus tard.",
+      "action_immediate": {
+        "couleur_fond": "#FCEBEB",
+        "couleur_texte": "#A32D2D",
+        "titre": "Action immédiate : arrêter le geste, accueillir la colère",
+        "etapes": [
+          "Arrêter la main : la saisir doucement avant qu'elle retombe.",
+          "Dire la limite en 3 mots : « on ne tape pas », calme et net.",
+          "Nommer l'émotion : « tu es très en colère, tu voulais le téléphone ».",
+          "Offrir un autre geste : taper dans ses mains, sur un coussin ou un tambour.",
+          "Rester proche et calme : tu ne pars pas, tu ne te fâches pas."
+        ]
+      },
+      "geste_doux": {
+        "couleur_fond": "#E1F5EE",
+        "couleur_texte": "#085041",
+        "titre": "Décharger le corps",
+        "etapes": [
+          "Pousser les paumes contre les tiennes : appui ferme 5 secondes, puis relâcher.",
+          "Taper du pied ensemble : fort, en rythme, en riant si la colère retombe.",
+          "Serrer son doudou très fort : il canalise la tension dans les mains.",
+          "Souffler comme sur un moulin à vent : le souffle long fait redescendre."
+        ]
+      },
+      "pour_aller_plus_loin": [
+        "Repérer les déclencheurs : faim, fatigue, fin de journée, attente trop longue.",
+        "Annoncer le non avec une alternative : « pas le téléphone, voilà ton téléphone-jouet ».",
+        "Lui offrir des choses à frapper : tambour, casseroles, coussins.",
+        "Rester constant : la même phrase et le même geste chez tous les adultes."
+      ],
+      "principe": "Un enfant ne frappe pas pour faire mal, mais parce que sa colère n'a pas d'autre issue : on lui en donne une qui ne blesse personne.",
+      "erreurs_a_eviter": [
+        "Le frapper en retour : il apprend que frapper est un moyen, et il a mal.",
+        "L'isoler seul dans sa chambre : il ne sait pas redescendre sans un adulte.",
+        "Exiger des excuses : le mot n'a pas de sens pour lui, et la contrainte s'ajoute.",
+        "Lui faire la morale sur la douleur : il ne la perçoit pas encore."
+      ],
+      "consulter_si": "Consulter si : ton enfant frappe très souvent et violemment, se frappe lui-même, ou si ses colères durent longtemps sans pouvoir être apaisées, ou si tu crains de perdre le contrôle → pédiatre, médecin traitant ou PMI, ou Allo Parents Bébé au 0 800 00 34 56.",
+      "source": "Source : les violences éducatives, 1000-premiers-jours.fr."
+    }
+  ]
+}

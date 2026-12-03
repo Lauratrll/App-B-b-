@@ -12,8 +12,7 @@
       "categorie": "sommeil",
       "situation": "Le debout du coucher / Il ne se rallonge plus",
       "titre": "Rester neutre et répétitif",
-      "explication": "Tu le couches, il se relève. Tu le recouches, il se relève. Vingt fois. Le lit est devenu un terrain d'entraînement, et ta réaction en fait un jeu passionnant. Plus tu réagis, en parlant, en riant, en t'agaçant, plus le jeu devient intéressant. Ce qui l'épuise le plus vite, c'est l'inverse : une réponse totalement neutre et parfaitement répétitive. Le recoucher sans un mot, sans regard, sans expression, autant de fois qu'il le faudra. L'ennui a raison de ce jeu bien plus vite que l'agacement.",
-      "ancrage": "Ta réaction nourrit le jeu. Neutre et répétitif : c'est l'ennui, pas l'agacement, qui y met fin.",
+      "explication": "Tu le couches, il se relève. Tu le recouches, il se relève. Vingt fois. Le lit est devenu un terrain d'entraînement, et ta réaction en fait un jeu passionnant. Plus tu réagis, en parlant, en riant, en t'agaçant, plus le jeu devient intéressant. Ce qui l'épuise le plus vite, c'est l'inverse : **une réponse totalement neutre et parfaitement répétitive**. **L'ennui a raison de ce jeu** bien plus vite que l'agacement.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -38,11 +37,10 @@
       },
       "pour_aller_plus_loin": [
         "Entraîner la descente en journée : plier les genoux, se rasseoir, c'est ce qui règle le problème.",
-        "Descendre le matelas : au niveau le plus bas.",
         "Un lit sécurisé : matelas ferme, drap tendu, rien qui traîne.",
         "Compter en jours : un jeu qui ne produit aucune réaction s'éteint vite."
       ],
-      "principe": "Ta réaction est ce qui alimente le jeu. Une réponse neutre et strictement identique l'épuise bien plus vite que l'agacement, qui, lui, le nourrit.",
+      "principe": "Un jeu vit de la réaction qu'il provoque : sans réaction, il s'éteint de lui-même.",
       "erreurs_a_eviter": [
         "Rire, gronder ou s'agacer : toute réaction relance le jeu.",
         "Le recoucher en jouant avec lui : le lit reste un terrain de jeu.",
@@ -56,15 +54,13 @@
       "categorie": "sommeil",
       "situation": "La sieste du matin / Il la refuse certains jours",
       "titre": "Ajuster l'horaire, pas supprimer",
-      "explication": "Elle raccourcit, elle devient difficile, il la refuse certains jours. La tentation est de conclure qu'il n'en a plus besoin. C'est prématuré : le passage à une sieste unique n'arrive en général pas avant 15 à 18 mois. Ce qui s'effrite, ce n'est pas le besoin, c'est le réglage. Sa fenêtre d'éveil s'est allongée, et l'horaire de la sieste n'a pas suivi. Ce qui se change, ce sont les horaires, jamais le nombre de siestes. Supprimer trop tôt crée une dette qui hache les nuits.",
-      "ancrage": "Ce n'est pas le besoin qui s'effrite : c'est le réglage. On décale les horaires, on ne supprime pas la sieste.",
+      "explication": "Elle raccourcit, elle devient difficile, il la refuse certains jours. La tentation est de conclure qu'il n'en a plus besoin. C'est prématuré : **le passage à une sieste unique n'arrive en général pas avant 15 à 18 mois**. Ce qui s'effrite, ce n'est pas le besoin, **c'est le réglage**. Sa fenêtre d'éveil s'est allongée, et l'horaire de la sieste n'a pas suivi. Ce qui se change, ce sont les horaires, pas le nombre de siestes. Supprimer trop tôt crée une dette qui hache les nuits.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : décaler, pas supprimer",
         "etapes": [
           "Décaler la sieste du matin : de 15 à 30 minutes plus tard.",
-          "Allonger la fenêtre d'éveil du réveil : elle s'est allongée, l'horaire doit suivre.",
           "Garder une petite pénombre : un peu de lumière du jour l'aide à faire la différence avec la nuit.",
           "La proposer même s'il la refuse : un temps calme dans la chambre reste réparateur.",
           "Avancer le coucher du soir : pendant la phase, cela compense la dette."
@@ -86,7 +82,7 @@
         "Relier aux progrès moteurs : un refus passager suit souvent une nouvelle acquisition.",
         "Compter en semaines : ces phases passent, si l'on ne démonte pas le rythme."
       ],
-      "principe": "Ce qui s'effrite, c'est le réglage, pas le besoin. On ajuste les horaires, jamais le nombre de siestes, qui ne diminue pas avant 15 à 18 mois.",
+      "principe": "Un refus de sieste est d'abord une question d'horaire : le besoin, lui, reste le même.",
       "erreurs_a_eviter": [
         "Supprimer la sieste du matin après quelques refus : la dette de sommeil se paie en réveils nocturnes.",
         "Repousser le coucher du soir parce qu'il a moins dormi : la sur-fatigue rend l'endormissement plus difficile.",
@@ -100,8 +96,7 @@
       "categorie": "sommeil",
       "situation": "Le réveil à heure fixe / Toujours à la même heure",
       "titre": "L'habitude s'est installée",
-      "explication": "Toutes les nuits, à la même heure, il se réveille. Un réveil qui survient toujours au même moment signe presque toujours une habitude installée : le corps a mémorisé un rythme, souvent parce qu'une réponse agréable (une tétée, un biberon, un long câlin) a été donnée au même moment plusieurs nuits de suite. Ce n'est pas une faute, et cela ne se corrige pas en changeant l'enfant : cela se corrige en changeant la réponse. Progressivement, sans jamais le laisser pleurer seul.",
-      "ancrage": "Un réveil à heure fixe est une habitude, pas un besoin. Ce qui change, ce n'est pas l'enfant : c'est la réponse.",
+      "explication": "Toutes les nuits, à la même heure, il se réveille. Un réveil qui survient toujours au même moment signe presque toujours **une habitude installée** : le corps a mémorisé un rythme, souvent parce qu'une réponse agréable (une tétée, un biberon, un long câlin) a été donnée au même moment plusieurs nuits de suite. Ce n'est pas une faute, et cela ne se corrige pas en changeant l'enfant : cela se corrige **en changeant la réponse**. Progressivement, sans le laisser pleurer seul.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
@@ -111,7 +106,7 @@
           "Raccourcir la réponse : moins longue, moins agréable, tout en restant rassurante.",
           "Remplacer par la voix : une phrase, une main posée, sans le sortir du lit.",
           "Ne pas allumer : la pénombre du début à la fin.",
-          "Répondre s'il pleure vraiment : on ne laisse jamais un bébé pleurer seul."
+          "Répondre s'il pleure vraiment : un pleur de détresse reçoit toujours une réponse."
         ]
       },
       "geste_doux": {
@@ -125,12 +120,12 @@
         }
       },
       "pour_aller_plus_loin": [
-        "Compter en semaines : une habitude se défait progressivement, sur plusieurs semaines.",
+        "Compter en semaines : le réglage prend plusieurs semaines.",
         "Impliquer le co-parent : c'est souvent lui qui peut répondre sans le sein disponible.",
         "Vérifier la journée : sur-fatigue et fenêtres d'éveil mal calibrées entretiennent les réveils.",
         "Écarter les méthodes d'extinction : laisser pleurer seul n'a pas sa place ici."
       ],
-      "principe": "Un réveil à heure fixe est une habitude installée par une réponse agréable et répétée. Ce qui se modifie, c'est la réponse, progressivement, sans jamais laisser pleurer seul.",
+      "principe": "Une habitude se défait quand sa récompense change, pas quand on change l'enfant.",
       "erreurs_a_eviter": [
         "Supprimer brutalement la réponse habituelle : le repère disparaît d'un coup et les appels redoublent.",
         "Laisser pleurer seul pour « casser » l'habitude : il reste seul avec une détresse qu'il ne sait pas calmer.",
@@ -143,19 +138,18 @@
     {
       "categorie": "sommeil",
       "situation": "La prise de nuit / Je ne sais plus s'il a faim",
-      "titre": "Réduire au rythme qui vous convient",
-      "explication": "À 10 mois, la question revient : faut-il encore nourrir la nuit ? Le besoin nutritionnel nocturne diminue nettement à cet âge : un enfant qui mange bien en journée n'a en général plus besoin de calories la nuit. Mais cela n'oblige à rien arrêter demain. Si cette tétée ou ce biberon te convient, il n'y a rien à changer. Si cela t'épuise, la prise de nuit se réduit progressivement, en diminuant les quantités ou la durée, nuit après nuit, sans jamais laisser pleurer seul.",
-      "ancrage": "Si cela te convient, garde-le. Si cela t'épuise, cela se réduit doucement, et il n'y a aucune date limite à respecter.",
+      "titre": "Réduire au rythme qui te convient",
+      "explication": "À 10 mois, la question revient : faut-il encore nourrir la nuit ? **Le besoin nutritionnel nocturne diminue nettement** à cet âge : un enfant qui mange bien en journée n'a en général plus besoin de calories la nuit. Mais cela n'oblige à rien arrêter demain. **Si cette tétée ou ce biberon te convient, il n'y a rien à changer**. Si cela t'épuise, la prise de nuit se réduit progressivement, en diminuant les quantités ou la durée, nuit après nuit, sans le laisser pleurer seul.",
       "action_immediate": {
         "couleur_fond": "#FCEBEB",
         "couleur_texte": "#A32D2D",
         "titre": "Action immédiate : réduire progressivement",
         "etapes": [
-          "Décider d'abord si c'est un problème : si cela te convient, il n'y a rien à changer.",
+          "Décider d'abord si c'est un problème : c'est toi qui le dis.",
           "Réduire la quantité par petits paliers : un peu moins chaque nuit, au biberon.",
           "Ou raccourcir la tétée : quelques instants de moins, d'une nuit à l'autre.",
           "Remplacer par la voix et le contact : une phrase, une main posée.",
-          "Répondre s'il pleure vraiment : on ne laisse jamais un bébé pleurer seul."
+          "Répondre s'il pleure vraiment : un pleur de détresse reçoit toujours une réponse."
         ]
       },
       "geste_doux": {
@@ -174,7 +168,7 @@
         "Impliquer le co-parent : il peut répondre sans le sein disponible, ce qui facilite beaucoup la réduction.",
         "Compter en semaines : une réduction progressive prend plusieurs semaines."
       ],
-      "principe": "Le besoin nutritionnel nocturne diminue à 10 mois, mais aucune date ne s'impose. Si cela te convient, garde-le. Si cela t'épuise, réduis, doucement, jamais brutalement.",
+      "principe": "Le besoin diminue, le choix reste à toi : aucune date ne s'impose, ni pour garder la prise de nuit, ni pour la réduire.",
       "erreurs_a_eviter": [
         "Supprimer brutalement la prise de nuit : le réconfort disparaît d'un coup et les réveils se multiplient.",
         "Laisser pleurer seul pour « sevrer » la nuit : le stress s'ajoute sans rien consolider.",
