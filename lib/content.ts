@@ -67,12 +67,16 @@ export type ProtocoleGuide = {
   situation: string;
   titre: string;
   explication: string;
-  ancrage: string;
+  /** Facultatif : seulement dans Parents submergés. */
+  ancrage?: string;
   action_immediate: BlocActionne;
-  geste_doux: BlocActionne;
-  pour_aller_plus_loin: string[];
+  /** Facultatif. */
+  geste_doux?: BlocActionne;
+  /** Facultatif. */
+  pour_aller_plus_loin?: string[];
   principe: string;
-  erreurs_a_eviter: string[];
+  /** Facultatif. */
+  erreurs_a_eviter?: string[];
   consulter_si: string;
   /** Ligne de source — optionnelle, uniquement sur les sujets sensibles
    *  (nutrition, sante, corps, motricite, sommeil medicalise, post-partum).

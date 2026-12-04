@@ -237,6 +237,13 @@ function SectionsLibres({ sections }: { sections: SectionLibre[] }) {
   return (
     <>
       {sections.map((sec, i) => {
+        // Section sans texte (ex. « Pour toi, parent » vidée) : pas de case.
+        const aDuTexte = (sec.contenu ?? []).some((bloc) =>
+          Array.isArray(bloc)
+            ? bloc.some((li) => li && li.trim() !== "")
+            : bloc && bloc.trim() !== "",
+        );
+        if (!aDuTexte) return null;
         const t = THEMES_LIBRES[sec.theme];
         const cadre = sec.theme === "cadre";
         return (
@@ -345,7 +352,8 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
         <Ital texte={p.explication} />
       </EncartSimple>
 
-      {/* 2. Pour toi, parent */}
+      {/* 2. Pour toi, parent (facultatif) */}
+      {p.ancrage && p.ancrage.trim() !== "" && (
       <EncartSimple
         label="Pour toi, parent"
         color={C.pourtoiparent.label}
@@ -355,6 +363,7 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
       >
         {p.ancrage}
       </EncartSimple>
+      )}
 
       {/* 3. Action immédiate */}
       <EncartEtapes
@@ -363,7 +372,8 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
         theme={C.actionimm}
       />
 
-      {/* 4. Pour aller plus loin */}
+      {/* 4. Pour aller plus loin (facultatif) */}
+      {p.pour_aller_plus_loin && p.pour_aller_plus_loin.length > 0 && (
       <div
         style={{
           background: C.pourallerplus.bg,
@@ -390,14 +400,17 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
           </div>
         ))}
       </div>
+      )}
 
-      {/* 5. Geste doux */}
+      {/* 5. Geste doux (facultatif) */}
+      {p.geste_doux && (p.geste_doux.etapes?.length > 0 || p.geste_doux.lien_reflexologie) && (
       <EncartEtapes
         titre={p.geste_doux.titre}
         etapes={p.geste_doux.etapes}
         theme={C.gestedoux}
         lien={p.geste_doux.lien_reflexologie}
       />
+      )}
 
       {/* 6. Principe à retenir */}
       <EncartSimple
@@ -409,7 +422,8 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
         <Ital texte={p.principe} />
       </EncartSimple>
 
-      {/* 7. Erreurs à éviter — croix rouges */}
+      {/* 7. Erreurs à éviter (facultatif) */}
+      {p.erreurs_a_eviter && p.erreurs_a_eviter.length > 0 && (
       <div
         style={{
           background: C.erreurs.bg,
@@ -455,6 +469,7 @@ export function ProtocoleView({ protocole }: { protocole: ProtocoleGuide }) {
           </div>
         ))}
       </div>
+      )}
 
       {/* 8. Cadre de sécurité — cadre rouge complet */}
       <div
