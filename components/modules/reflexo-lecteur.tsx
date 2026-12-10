@@ -241,6 +241,25 @@ function nomZone(designation: string): string {
   return mots.join(" ");
 }
 
+// Titre de zone sur deux lignes : retour à la ligne imposé à l'endroit choisi
+// par Laura (10/12/2026), plutôt que là où le navigateur couperait.
+const COUPURES_TITRE = [" et le nerf vague"];
+function titreAvecCoupure(titre: string): React.ReactNode {
+  for (const c of COUPURES_TITRE) {
+    const i = titre.indexOf(c);
+    if (i > 0) {
+      return (
+        <>
+          {titre.slice(0, i)}
+          <br />
+          {titre.slice(i + 1)}
+        </>
+      );
+    }
+  }
+  return titre;
+}
+
 type Point = { cx: number; cy: number; r: number; fill: string };
 type CibleInfo = {
   el: SVGGraphicsElement;
@@ -2210,7 +2229,11 @@ export function ReflexoLecteur({
               lineHeight: 1.2,
             }}
           >
-            {conclusion ? "Termine en douceur" : s?.horsPied ? s.designation : nomZone(s?.designation ?? "")}
+            {conclusion
+              ? "Termine en douceur"
+              : s?.horsPied
+                ? s.designation
+                : titreAvecCoupure(nomZone(s?.designation ?? ""))}
           </h2>
           {/* Le pourquoi + le geste. Une étape à gestes enchaînés (bassin, dents,
               cardia/pylore) porte deux zones : on montre les deux, dans l'ordre
