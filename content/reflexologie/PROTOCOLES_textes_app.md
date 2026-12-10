@@ -159,13 +159,13 @@ _Ses pleurs au moment de partir ne disent pas que tu t'y prends mal : ils disent
 
 _Sous-titre (liste) : Soulager le ventre noué en suivant le trajet de la digestion._
 
-Les coliques éprouvent bébé, et **elles t'éprouvent aussi**. Son système digestif est encore tout jeune : il apprend son métier, souvent bruyamment. La séquence détend d'abord le bas du dos et le diaphragme, puis **descend tout le trajet digestif**, de l'œsophage au gros intestin, dans l'ordre où la digestion se fait. On dénoue, on n'appuie jamais.
+Les coliques éprouvent bébé, et **elles t'éprouvent aussi**. Son système digestif est encore tout jeune : il apprend son métier, souvent bruyamment. La séquence détend d'abord l'axe du dos et le diaphragme, puis **descend tout le trajet digestif**, de l'œsophage au gros intestin, dans l'ordre où la digestion se fait. On dénoue, on n'appuie jamais.
 
 _Ton calme compte autant que ton geste._
 
 **Séquence :**
 
-1. **le sacrum et les lombaires** · _Pression glissée, 3 répétitions._ → Détend le bas du dos et le bassin. (Physio)
+1. **la colonne vertébrale et le nerf vague** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif. (sur-mesure)
 2. **le diaphragme** · _Pression glissée, 3 répétitions._ → Relâche et déplie la respiration. (Physio)
 3. **le plexus solaire** · _Pression maintenue, 3 répétitions._ → Dénoue les tensions du ventre et du souffle. (Physio)
 4. **l'œsophage** · _Pression glissée, 3 répétitions._ → Accueille le passage des aliments. (Physio)
@@ -180,11 +180,11 @@ _Ton calme compte autant que ton geste._
 
 _Sous-titre (liste) : Apaiser le ventre quand la digestion gêne bébé._
 
-Entre deux nouvelles saveurs, **la digestion de bébé se cherche encore**. Le parcours reprend l'ordre de la digestion : on relâche d'abord le bas du dos, le diaphragme et **le plexus solaire**, puis on accompagne le passage des aliments, de l'entrée de l'estomac jusqu'à l'élimination. **Va lentement** : c'est la lenteur du geste qui détend, pas la force.
+Entre deux nouvelles saveurs, **la digestion de bébé se cherche encore**. Le parcours reprend l'ordre de la digestion : on relâche d'abord l'axe du dos, le diaphragme et **le plexus solaire**, puis on accompagne le passage des aliments, de l'entrée de l'estomac jusqu'à l'élimination. **Va lentement** : c'est la lenteur du geste qui détend, pas la force.
 
 **Séquence :**
 
-1. **le sacrum et les lombaires** · _Pression glissée, 3 répétitions._ → Détend le bas du dos et le bassin. (Physio)
+1. **la colonne vertébrale et le nerf vague** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif. (sur-mesure)
 2. **le diaphragme** · _Pression glissée, 3 répétitions._ → Relâche et déplie la respiration. (Physio)
 3. **le plexus solaire** · _Pression maintenue, 3 répétitions._ → Dénoue les tensions du ventre et du souffle. (Physio)
 4. **l'œsophage** · _Pression glissée, 3 répétitions._ → Accueille le passage des aliments. (Physio)
@@ -225,7 +225,7 @@ Les remontées sont fréquentes chez les tout-petits : **le haut de leur ventre 
 
 **Séquence :**
 
-1. **la colonne vertébrale** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, calme le système nerveux. (Physio)
+1. **la colonne vertébrale et le nerf vague** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif. (sur-mesure)
 2. **le diaphragme** · _Pression glissée, 3 répétitions._ → Relâche et déplie la respiration. (Physio)
 3. **la tête** · _Pression circulaire, 3 répétitions._ → Apaise la tête, accueille bébé entier. (Physio)
 4. **la bouche** · _Pression maintenue, 3 répétitions._ → Apaise la bouche dans sa gloabilté. (sur-mesure)
@@ -267,7 +267,7 @@ Le ventre de bébé se noue parfois, au fil des **changements d'alimentation ou 
 
 **Séquence :**
 
-1. **la colonne vertébrale** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, calme le système nerveux. (Physio)
+1. **la colonne vertébrale et le nerf vague** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif. (sur-mesure)
 2. **l'hypophyse** · _Pression maintenue, 3 répétitions._ → Harmonise la régulation des hormones. (Physio)
 3. **les poumons** · _Pression rotative, 3 répétitions._ → Aide à lâcher prise, apaise la tristesse. (Énergie)
 4. **le thymus** · _Pression maintenue, 3 répétitions._ → Régule le stress en soutenant les défenses. (sur-mesure)
@@ -289,7 +289,7 @@ Quand le transit s'emballe, le ventre de bébé travaille beaucoup et **le fatig
 
 **Séquence :**
 
-1. **la colonne vertébrale** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, calme le système nerveux. (Physio)
+1. **la colonne vertébrale et le nerf vague** · _Pression glissée, 3 répétitions._ → Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif. (sur-mesure)
 2. **l'hypophyse** · _Pression maintenue, 3 répétitions._ → Harmonise la régulation des hormones. (Physio)
 3. **les poumons** · _Pression rotative, 3 répétitions._ → Aide à lâcher prise, apaise la tristesse. (Énergie)
 4. **le thymus** · _Pression maintenue, 3 répétitions._ → Régule le stress. (Énergie)

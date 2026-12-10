@@ -4,7 +4,7 @@
   "accroche": "Apaiser le ventre quand la digestion gêne bébé.",
   "categorie_guide_moi": null,
   "lien_pathologie": false,
-  "intro": "Entre deux nouvelles saveurs, **la digestion de bébé se cherche encore**. Le parcours reprend l'ordre de la digestion : on relâche d'abord le bas du dos, le diaphragme et **le plexus solaire**, puis on accompagne le passage des aliments, de l'entrée de l'estomac jusqu'à l'élimination. **Va lentement** : c'est la lenteur du geste qui détend, pas la force.",
+  "intro": "Entre deux nouvelles saveurs, **la digestion de bébé se cherche encore**. Le parcours reprend l'ordre de la digestion : on relâche d'abord l'axe du dos, le diaphragme et **le plexus solaire**, puis on accompagne le passage des aliments, de l'entrée de l'estomac jusqu'à l'élimination. **Va lentement** : c'est la lenteur du geste qui détend, pas la force.",
   "ouverture": {
     "titre": "Avant de commencer",
     "etapes": [
@@ -18,16 +18,16 @@
   "sequence": [
     {
       "ordre": 1,
-      "designation": "le sacrum et les lombaires",
-      "intention": "Détend le bas du dos et le bassin.",
+      "designation": "la colonne vertébrale et le nerf vague",
+      "intention": "Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif.",
       "zones": [
         {
-          "zone": "sacrum-lombaire",
-          "designation": "le sacrum et les lombaires",
+          "zone": "colonne-nerf-vague",
+          "designation": "la colonne vertébrale et le nerf vague",
           "mouvement": "pression-glissee",
-          "description_mouvement": "Faites glisser le pouce le long de la zone",
-          "phrase": "Détend le bas du dos et le bassin.",
-          "choix": "Physio"
+          "description_mouvement": "Faites glisser le pouce le long de la colonne, en intégrant le nerf vague",
+          "phrase": "Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif.",
+          "choix": "sur-mesure"
         }
       ]
     },

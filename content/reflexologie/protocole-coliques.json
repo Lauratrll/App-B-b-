@@ -4,7 +4,7 @@
   "accroche": "Soulager le ventre noué en suivant le trajet de la digestion.",
   "categorie_guide_moi": null,
   "lien_pathologie": false,
-  "intro": "Les coliques éprouvent bébé, et **elles t'éprouvent aussi**. Son système digestif est encore tout jeune : il apprend son métier, souvent bruyamment. La séquence détend d'abord le bas du dos et le diaphragme, puis **descend tout le trajet digestif**, de l'œsophage au gros intestin, dans l'ordre où la digestion se fait. On dénoue, on n'appuie jamais.",
+  "intro": "Les coliques éprouvent bébé, et **elles t'éprouvent aussi**. Son système digestif est encore tout jeune : il apprend son métier, souvent bruyamment. La séquence détend d'abord l'axe du dos et le diaphragme, puis **descend tout le trajet digestif**, de l'œsophage au gros intestin, dans l'ordre où la digestion se fait. On dénoue, on n'appuie jamais.",
   "intro_note": "Ton calme compte autant que ton geste.",
   "ouverture": {
     "titre": "Avant de commencer",
@@ -19,16 +19,16 @@
   "sequence": [
     {
       "ordre": 1,
-      "designation": "le sacrum et les lombaires",
-      "intention": "Détend le bas du dos et le bassin.",
+      "designation": "la colonne vertébrale et le nerf vague",
+      "intention": "Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif.",
       "zones": [
         {
-          "zone": "sacrum-lombaire",
-          "designation": "le sacrum et les lombaires",
+          "zone": "colonne-nerf-vague",
+          "designation": "la colonne vertébrale et le nerf vague",
           "mouvement": "pression-glissee",
-          "description_mouvement": "Faites glisser le pouce le long de la zone",
-          "phrase": "Détend le bas du dos et le bassin.",
-          "choix": "Physio"
+          "description_mouvement": "Faites glisser le pouce le long de la colonne, en intégrant le nerf vague",
+          "phrase": "Détend l'axe du dos, stimule la communication entre le cerveau et le système digestif.",
+          "choix": "sur-mesure"
         }
       ]
     },
